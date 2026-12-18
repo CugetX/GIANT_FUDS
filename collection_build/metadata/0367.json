@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0367",
+  "edition": 367,
+  "dna": "S01-E04-M06-O02-SP00-T06-K02-A00-P03-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 790,
+  "image": "ipfs://SURREAL_FUDS_V3/0367.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Classic Mint Vinyl"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Live FUD Candles"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

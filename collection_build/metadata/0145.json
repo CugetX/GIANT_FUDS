@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0145",
+  "edition": 145,
+  "dna": "S08-E23-M04-O03-SP07-T01-K04-A02-P14-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1480,
+  "image": "ipfs://SURREAL_FUDS_V3/0145.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Toxic Acid Slime"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Stitched / Wide Open"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cabal All-Seeing Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

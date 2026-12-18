@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0440",
+  "edition": 440,
+  "dna": "S15-E17-M01-O04-SP02-T04-K00-A07-P02-BG08",
+  "rarity_tier": "RARE",
+  "rarity_score": 905,
+  "image": "ipfs://SURREAL_FUDS_V3/0440.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Neon Tattoo Latex"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Triple Reptile Stack"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1929 Dada Newsprint Trench"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cellarius 1660 × Pixel-Sort"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

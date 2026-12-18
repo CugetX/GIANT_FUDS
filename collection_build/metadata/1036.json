@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1036",
+  "edition": 1036,
+  "dna": "S14-E02-M02-O01-SP00-T06-K00-A05-P09-BG24",
+  "rarity_tier": "RARE",
+  "rarity_score": 850,
+  "image": "ipfs://SURREAL_FUDS_V3/1036.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Aquarium of Doubt"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

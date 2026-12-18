@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0987",
+  "edition": 987,
+  "dna": "S20-E09-M00-O08-SP07-T06-K04-A08-P02-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1230,
+  "image": "ipfs://SURREAL_FUDS_V3/0987.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Wall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Magritte Cloud Collage"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cabal All-Seeing Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

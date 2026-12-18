@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0191",
+  "edition": 191,
+  "dna": "S05-E08-M00-O06-SP06-T07-K02-A03-P01-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
+  "image": "ipfs://SURREAL_FUDS_V3/0191.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Volcanic Basalt & Magma"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Caravaggio Oil Collage"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1984 Mac CRT Chassis"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "FUD-27 Panoramic Brain Tank"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Sherwood Emerald Dragon-Fire"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "CGA Bayer Turner × ASCII Rain"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

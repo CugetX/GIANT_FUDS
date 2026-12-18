@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0628",
+  "edition": 628,
+  "dna": "S18-E13-M01-O02-SP05-T01-K02-A05-P07-BG09",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1235,
+  "image": "ipfs://SURREAL_FUDS_V3/0628.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Storm Cloud Cotton"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Zipper Peek"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Marble Kintsugi Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Turner 1835 × Bruegel Tear"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

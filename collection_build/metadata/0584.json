@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0584",
+  "edition": 584,
+  "dna": "S08-E19-M05-O00-SP03-T00-K02-A07-P07-BG08",
+  "rarity_tier": "RARE",
+  "rarity_score": 950,
+  "image": "ipfs://SURREAL_FUDS_V3/0584.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Toxic Acid Slime"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Spore Lids"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cellarius 1660 × Pixel-Sort"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

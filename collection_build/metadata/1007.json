@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1007",
+  "edition": 1007,
+  "dna": "S10-E04-M01-O10-SP03-T08-K02-A04-P07-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1495,
+  "image": "ipfs://SURREAL_FUDS_V3/1007.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Stained Glass / Newspaper"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sherwood Outlaw Archer Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Interstellar Black-Hole"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

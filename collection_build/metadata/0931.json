@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0931",
+  "edition": 931,
+  "dna": "S08-E02-M00-O00-SP03-T10-K00-A02-P03-BG19",
+  "rarity_tier": "COMMON",
+  "rarity_score": 735,
+  "image": "ipfs://SURREAL_FUDS_V3/0931.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Toxic Acid Slime"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Live FUD Candles"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Amber ASCII Cellarius × BIOS"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "COMMON"
+    }
+  ]
+}

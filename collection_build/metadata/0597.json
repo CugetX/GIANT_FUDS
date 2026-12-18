@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0597",
+  "edition": 597,
+  "dna": "S06-E12-M06-O06-SP00-T01-K02-A08-P12-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1360,
+  "image": "ipfs://SURREAL_FUDS_V3/0597.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lip Gaze"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1984 Mac CRT Chassis"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Cabal Secret Alpha Chat"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

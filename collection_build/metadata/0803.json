@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0803",
+  "edition": 803,
+  "dna": "S06-E04-M06-O05-SP05-T11-K02-A03-P02-BG08",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1560,
+  "image": "ipfs://SURREAL_FUDS_V3/0803.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Marble Kintsugi Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Sherwood Emerald Dragon-Fire"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cellarius 1660 × Pixel-Sort"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

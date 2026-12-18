@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0177",
+  "edition": 177,
+  "dna": "S15-E19-M05-O04-SP06-T05-K03-A08-P02-BG14",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1525,
+  "image": "ipfs://SURREAL_FUDS_V3/0177.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Neon Tattoo Latex"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Spore Lids"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1929 Dada Newsprint Trench"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Dalí Clock & Magritte Dome"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hiroshige Rain × Cyber Noir"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

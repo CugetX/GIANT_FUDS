@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0409",
+  "edition": 409,
+  "dna": "S17-E07-M07-O00-SP08-T00-K07-A03-P04-BG16",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1700,
+  "image": "ipfs://SURREAL_FUDS_V3/0409.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Receipt Ghost"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "FUD Pixel-LED Matrix Bar"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "God-Candle Rocket Jetpack"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Sherwood Emerald Dragon-Fire"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Hokusai × Win95 FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

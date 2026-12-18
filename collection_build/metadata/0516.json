@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0516",
+  "edition": 516,
+  "dna": "S14-E14-M04-O02-SP06-T06-K04-A06-P01-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 960,
+  "image": "ipfs://SURREAL_FUDS_V3/0516.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Aquarium of Doubt"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

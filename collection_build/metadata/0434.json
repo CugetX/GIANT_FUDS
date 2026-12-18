@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0434",
+  "edition": 434,
+  "dna": "S17-E20-M01-O01-SP03-T10-K08-A07-P13-BG18",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1135,
+  "image": "ipfs://SURREAL_FUDS_V3/0434.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Receipt Ghost"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pitchfork Mob Iris"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Chain 4663 RWA × Meme Feed"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BSOD Panic × Bayer Roman Bust"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

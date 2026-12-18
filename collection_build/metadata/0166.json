@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0166",
+  "edition": 166,
+  "dna": "S12-E03-M02-O03-SP06-T06-K05-A04-P09-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1625,
+  "image": "ipfs://SURREAL_FUDS_V3/0166.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Knitted Wool / TV Static"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Leica Sapphire Camera Lenses"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Interstellar Black-Hole"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

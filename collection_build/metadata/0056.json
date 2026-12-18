@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0056",
+  "edition": 56,
+  "dna": "S12-E04-M04-O05-SP02-T04-K04-A08-P09-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1545,
+  "image": "ipfs://SURREAL_FUDS_V3/0056.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Knitted Wool / TV Static"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cabal Vault × Redacted Alpha"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

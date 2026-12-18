@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0485",
+  "edition": 485,
+  "dna": "S18-E13-M01-O01-SP03-T00-K07-A07-P01-BG12",
+  "rarity_tier": "COMMON",
+  "rarity_score": 725,
+  "image": "ipfs://SURREAL_FUDS_V3/0485.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Storm Cloud Cotton"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Zipper Peek"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "God-Candle Rocket Jetpack"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "COMMON"
+    }
+  ]
+}

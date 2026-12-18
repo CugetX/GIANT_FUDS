@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0165",
+  "edition": 165,
+  "dna": "S19-E09-M04-O08-SP00-T00-K05-A07-P01-BG21",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1065,
+  "image": "ipfs://SURREAL_FUDS_V3/0165.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Magritte Cloud Collage"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "CGA Bayer Turner × ASCII Rain"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

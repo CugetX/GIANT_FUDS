@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0961",
+  "edition": 961,
+  "dna": "S18-E02-M05-O02-SP02-T09-K00-A05-P07-BG24",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1150,
+  "image": "ipfs://SURREAL_FUDS_V3/0961.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Storm Cloud Cotton"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Cabal All-Seeing Pyramid"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

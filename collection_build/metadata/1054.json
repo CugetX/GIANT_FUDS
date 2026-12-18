@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1054",
+  "edition": 1054,
+  "dna": "S20-E22-M02-O00-SP00-T11-K04-A05-P05-BG17",
+  "rarity_tier": "RARE",
+  "rarity_score": 965,
+  "image": "ipfs://SURREAL_FUDS_V3/1054.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Wall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "ASCII Bosch × Bloomberg FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

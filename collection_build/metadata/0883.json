@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0883",
+  "edition": 883,
+  "dna": "S04-E14-M00-O00-SP00-T06-K04-A08-P04-BG11",
+  "rarity_tier": "RARE",
+  "rarity_score": 915,
+  "image": "ipfs://SURREAL_FUDS_V3/0883.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Carrara Marble Kintsugi"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Bosch 1500 × VHS Datamosh"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

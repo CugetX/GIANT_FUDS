@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0682",
+  "edition": 682,
+  "dna": "S20-E01-M02-O05-SP03-T03-K08-A08-P04-BG13",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1395,
+  "image": "ipfs://SURREAL_FUDS_V3/0682.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Wall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Molten 24K Graffiti Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

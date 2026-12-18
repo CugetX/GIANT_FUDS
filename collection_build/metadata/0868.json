@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0868",
+  "edition": 868,
+  "dna": "S15-E14-M05-O02-SP02-T02-K06-A02-P08-BG10",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1640,
+  "image": "ipfs://SURREAL_FUDS_V3/0868.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Neon Tattoo Latex"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cabal Golden Puppeteer Cross"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hokusai Wave × Acid Riso"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

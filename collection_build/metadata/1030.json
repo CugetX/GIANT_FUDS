@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1030",
+  "edition": 1030,
+  "dna": "S06-E10-M01-O06-SP06-T10-K08-A05-P07-BG17",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1545,
+  "image": "ipfs://SURREAL_FUDS_V3/1030.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Cabal Emerald Lasers"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1984 Mac CRT Chassis"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "ASCII Bosch × Bloomberg FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

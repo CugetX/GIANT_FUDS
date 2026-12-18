@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0033",
+  "edition": 33,
+  "dna": "S14-E02-M03-O02-SP01-T10-K00-A04-P14-BG13",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1265,
+  "image": "ipfs://SURREAL_FUDS_V3/0033.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Aquarium of Doubt"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Baroque 24K Lion Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Interstellar Black-Hole"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1047",
+  "edition": 1047,
+  "dna": "S05-E13-M08-O10-SP02-T04-K05-A00-P01-BG17",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1215,
+  "image": "ipfs://SURREAL_FUDS_V3/1047.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Volcanic Basalt & Magma"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Zipper Peek"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Iced-Out VVS Diamond Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "ASCII Bosch × Bloomberg FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

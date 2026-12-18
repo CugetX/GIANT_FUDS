@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0872",
+  "edition": 872,
+  "dna": "S13-E22-M03-O01-SP03-T01-K05-A00-P01-BG12",
+  "rarity_tier": "RARE",
+  "rarity_score": 885,
+  "image": "ipfs://SURREAL_FUDS_V3/0872.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Candle"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

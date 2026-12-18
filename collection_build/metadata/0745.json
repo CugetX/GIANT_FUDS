@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0745",
+  "edition": 745,
+  "dna": "S01-E08-M05-O05-SP06-T04-K04-A05-P07-BG15",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1185,
+  "image": "ipfs://SURREAL_FUDS_V3/0745.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Classic Mint Vinyl"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Caravaggio Oil Collage"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Editorial Dada × Fog Zine"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

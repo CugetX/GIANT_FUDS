@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0804",
+  "edition": 804,
+  "dna": "S06-E13-M08-O04-SP00-T00-K00-A07-P07-BG20",
+  "rarity_tier": "RARE",
+  "rarity_score": 950,
+  "image": "ipfs://SURREAL_FUDS_V3/0804.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Zipper Peek"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Iced-Out VVS Diamond Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1929 Dada Newsprint Trench"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

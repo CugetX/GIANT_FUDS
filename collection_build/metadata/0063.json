@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0063",
+  "edition": 63,
+  "dna": "S16-E02-M03-O01-SP00-T00-K03-A09-P02-BG20",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1095,
+  "image": "ipfs://SURREAL_FUDS_V3/0063.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Melting Verdigris Clocks"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Cabal 24K Runic Eclipse"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

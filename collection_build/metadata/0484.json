@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0484",
+  "edition": 484,
+  "dna": "S20-E01-M01-O01-SP08-T02-K00-A07-P04-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 805,
+  "image": "ipfs://SURREAL_FUDS_V3/0484.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Wall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

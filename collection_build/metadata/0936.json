@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0936",
+  "edition": 936,
+  "dna": "S07-E01-M00-O10-SP03-T09-K06-A04-P12-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1605,
+  "image": "ipfs://SURREAL_FUDS_V3/0936.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Mercury Chrome"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Cabal All-Seeing Pyramid"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cabal Golden Puppeteer Cross"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Interstellar Black-Hole"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Cabal Secret Alpha Chat"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

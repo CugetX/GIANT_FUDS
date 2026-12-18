@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0679",
+  "edition": 679,
+  "dna": "S08-E03-M08-O02-SP07-T11-K05-A00-P08-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1750,
+  "image": "ipfs://SURREAL_FUDS_V3/0679.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Toxic Acid Slime"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Leica Sapphire Camera Lenses"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Iced-Out VVS Diamond Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cabal All-Seeing Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "CGA Bayer Turner × ASCII Rain"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0204",
+  "edition": 204,
+  "dna": "S04-E14-M06-O00-SP06-T08-K01-A00-P07-BG13",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1035,
+  "image": "ipfs://SURREAL_FUDS_V3/0204.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Carrara Marble Kintsugi"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sherwood Outlaw Archer Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Copperplate Seraphim Wings"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

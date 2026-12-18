@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0015",
+  "edition": 15,
+  "dna": "S19-E03-M04-O07-SP02-T10-K05-A06-P14-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1365,
+  "image": "ipfs://SURREAL_FUDS_V3/0015.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Leica Sapphire Camera Lenses"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Server-Rack Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

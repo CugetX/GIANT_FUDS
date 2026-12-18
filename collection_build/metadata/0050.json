@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0050",
+  "edition": 50,
+  "dna": "S16-E18-M07-O03-SP04-T10-K03-A04-P14-BG19",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1640,
+  "image": "ipfs://SURREAL_FUDS_V3/0050.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Melting Verdigris Clocks"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Panic Sprinters"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Interstellar Black-Hole"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Amber ASCII Cellarius × BIOS"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

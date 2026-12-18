@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0891",
+  "edition": 891,
+  "dna": "S19-E01-M06-O01-SP06-T10-K02-A06-P04-BG22",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1185,
+  "image": "ipfs://SURREAL_FUDS_V3/0891.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

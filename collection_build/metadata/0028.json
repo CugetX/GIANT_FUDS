@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0028",
+  "edition": 28,
+  "dna": "S17-E02-M07-O01-SP04-T04-K08-A00-P07-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1280,
+  "image": "ipfs://SURREAL_FUDS_V3/0028.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Receipt Ghost"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cabal Vault × Redacted Alpha"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

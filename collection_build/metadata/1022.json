@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1022",
+  "edition": 1022,
+  "dna": "S01-E14-M07-O00-SP08-T07-K07-A02-P13-BG19",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1390,
+  "image": "ipfs://SURREAL_FUDS_V3/1022.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Classic Mint Vinyl"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "FUD-27 Panoramic Brain Tank"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "God-Candle Rocket Jetpack"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Chain 4663 RWA × Meme Feed"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Amber ASCII Cellarius × BIOS"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

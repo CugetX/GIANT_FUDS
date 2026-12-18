@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0958",
+  "edition": 958,
+  "dna": "S01-E15-M07-O10-SP00-T04-K00-A02-P07-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 935,
+  "image": "ipfs://SURREAL_FUDS_V3/0958.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Classic Mint Vinyl"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Drowning Window"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0317",
+  "edition": 317,
+  "dna": "S04-E22-M01-O00-SP02-T06-K03-A02-P11-BG15",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1100,
+  "image": "ipfs://SURREAL_FUDS_V3/0317.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Carrara Marble Kintsugi"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "BUY DISABLED // Robinhood Halt"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Editorial Dada × Fog Zine"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0262",
+  "edition": 262,
+  "dna": "S18-E01-M09-O00-SP00-T01-K00-A02-P05-BG21",
+  "rarity_tier": "RARE",
+  "rarity_score": 980,
+  "image": "ipfs://SURREAL_FUDS_V3/0262.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Storm Cloud Cotton"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Robinhood +4663% LED Ticker"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "CGA Bayer Turner × ASCII Rain"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

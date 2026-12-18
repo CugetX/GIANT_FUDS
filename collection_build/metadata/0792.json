@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0792",
+  "edition": 792,
+  "dna": "S17-E08-M06-O01-SP06-T08-K08-A00-P02-BG20",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1150,
+  "image": "ipfs://SURREAL_FUDS_V3/0792.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Receipt Ghost"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Caravaggio Oil Collage"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sherwood Outlaw Archer Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

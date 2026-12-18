@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0346",
+  "edition": 346,
+  "dna": "S06-E19-M01-O03-SP02-T06-K08-A00-P03-BG23",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1105,
+  "image": "ipfs://SURREAL_FUDS_V3/0346.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Spore Lids"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Live FUD Candles"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cabal Vault × Redacted Alpha"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

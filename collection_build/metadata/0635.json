@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0635",
+  "edition": 635,
+  "dna": "S07-E22-M08-O02-SP00-T02-K00-A01-P13-BG08",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1455,
+  "image": "ipfs://SURREAL_FUDS_V3/0635.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Mercury Chrome"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Iced-Out VVS Diamond Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Chain 4663 RWA × Meme Feed"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cellarius 1660 × Pixel-Sort"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

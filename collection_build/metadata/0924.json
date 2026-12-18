@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0924",
+  "edition": 924,
+  "dna": "S20-E02-M07-O10-SP08-T02-K02-A02-P13-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1425,
+  "image": "ipfs://SURREAL_FUDS_V3/0924.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Wall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Chain 4663 RWA × Meme Feed"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

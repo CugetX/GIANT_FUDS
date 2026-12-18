@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0629",
+  "edition": 629,
+  "dna": "S01-E06-M02-O08-SP00-T10-K03-A06-P08-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1260,
+  "image": "ipfs://SURREAL_FUDS_V3/0629.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Classic Mint Vinyl"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Cyber Neon Visor"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BSOD Panic × Bayer Roman Bust"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0752",
+  "edition": 752,
+  "dna": "S07-E18-M01-O01-SP08-T06-K02-A06-P02-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1460,
+  "image": "ipfs://SURREAL_FUDS_V3/0752.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Mercury Chrome"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Panic Sprinters"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cabal Vault × Redacted Alpha"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

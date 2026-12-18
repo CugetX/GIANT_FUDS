@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0731",
+  "edition": 731,
+  "dna": "S08-E20-M09-O01-SP00-T05-K00-A09-P01-BG14",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1290,
+  "image": "ipfs://SURREAL_FUDS_V3/0731.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Toxic Acid Slime"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pitchfork Mob Iris"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Robinhood +4663% LED Ticker"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Dalí Clock & Magritte Dome"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Cabal 24K Runic Eclipse"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hiroshige Rain × Cyber Noir"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

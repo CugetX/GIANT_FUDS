@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0270",
+  "edition": 270,
+  "dna": "S18-E18-M02-O04-SP08-T06-K03-A00-P01-BG18",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1065,
+  "image": "ipfs://SURREAL_FUDS_V3/0270.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Storm Cloud Cotton"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Panic Sprinters"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1929 Dada Newsprint Trench"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BSOD Panic × Bayer Roman Bust"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

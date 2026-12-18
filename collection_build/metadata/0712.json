@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0712",
+  "edition": 712,
+  "dna": "S19-E12-M08-O08-SP00-T10-K00-A05-P14-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1425,
+  "image": "ipfs://SURREAL_FUDS_V3/0712.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lip Gaze"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Iced-Out VVS Diamond Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

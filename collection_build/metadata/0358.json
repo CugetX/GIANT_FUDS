@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0358",
+  "edition": 358,
+  "dna": "S13-E11-M02-O07-SP06-T04-K04-A01-P07-BG12",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1495,
+  "image": "ipfs://SURREAL_FUDS_V3/0358.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Candle"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sherwood 24K Monocle & Skull"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Server-Rack Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0427",
+  "edition": 427,
+  "dna": "S19-E22-M00-O08-SP00-T04-K04-A02-P08-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 820,
+  "image": "ipfs://SURREAL_FUDS_V3/0427.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Ruisdael Sky × Gold Glitch"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

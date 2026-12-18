@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1051",
+  "edition": 1051,
+  "dna": "S16-E02-M06-O05-SP00-T01-K04-A01-P09-BG15",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1265,
+  "image": "ipfs://SURREAL_FUDS_V3/1051.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Melting Verdigris Clocks"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Editorial Dada × Fog Zine"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

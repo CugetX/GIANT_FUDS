@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1075",
+  "edition": 1075,
+  "dna": "S15-E22-M02-O06-SP06-T10-K00-A07-P11-BG16",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1215,
+  "image": "ipfs://SURREAL_FUDS_V3/1075.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Neon Tattoo Latex"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "1984 Mac CRT Chassis"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "BUY DISABLED // Robinhood Halt"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Hokusai × Win95 FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1029",
+  "edition": 1029,
+  "dna": "S13-E17-M02-O05-SP03-T04-K08-A00-P01-BG09",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1230,
+  "image": "ipfs://SURREAL_FUDS_V3/1029.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Candle"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Triple Reptile Stack"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Turner 1835 × Bruegel Tear"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

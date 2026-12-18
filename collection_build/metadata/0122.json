@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0122",
+  "edition": 122,
+  "dna": "S13-E04-M01-O01-SP00-T04-K03-A06-P02-BG20",
+  "rarity_tier": "RARE",
+  "rarity_score": 935,
+  "image": "ipfs://SURREAL_FUDS_V3/0122.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Candle"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

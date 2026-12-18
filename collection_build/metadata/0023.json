@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0023",
+  "edition": 23,
+  "dna": "S06-E22-M08-O10-SP05-T11-K00-A07-P07-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1265,
+  "image": "ipfs://SURREAL_FUDS_V3/0023.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Iced-Out VVS Diamond Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Marble Kintsugi Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "CGA Bayer Turner × ASCII Rain"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

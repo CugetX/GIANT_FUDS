@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0162",
+  "edition": 162,
+  "dna": "S06-E13-M04-O03-SP04-T00-K02-A01-P01-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1265,
+  "image": "ipfs://SURREAL_FUDS_V3/0162.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Delft Porcelain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Zipper Peek"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

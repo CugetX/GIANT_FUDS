@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0651",
+  "edition": 651,
+  "dna": "S19-E04-M00-O02-SP06-T00-K08-A01-P08-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1230,
+  "image": "ipfs://SURREAL_FUDS_V3/0651.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BSOD Panic × Bayer Roman Bust"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

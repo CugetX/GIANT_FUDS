@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0068",
+  "edition": 68,
+  "dna": "S02-E03-M01-O10-SP03-T07-K00-A02-P01-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 935,
+  "image": "ipfs://SURREAL_FUDS_V3/0068.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Obsidian Matte"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Leica Sapphire Camera Lenses"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "FUD-27 Panoramic Brain Tank"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

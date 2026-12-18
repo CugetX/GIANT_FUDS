@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0425",
+  "edition": 425,
+  "dna": "S19-E22-M06-O00-SP00-T04-K02-A02-P05-BG12",
+  "rarity_tier": "RARE",
+  "rarity_score": 900,
+  "image": "ipfs://SURREAL_FUDS_V3/0425.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Swiss Cheese Conspiracy"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

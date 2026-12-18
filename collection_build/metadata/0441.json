@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0441",
+  "edition": 441,
+  "dna": "S03-E07-M05-O01-SP00-T04-K03-A07-P03-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1295,
+  "image": "ipfs://SURREAL_FUDS_V3/0441.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Gold Bullion"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "FUD Pixel-LED Matrix Bar"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Live FUD Candles"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

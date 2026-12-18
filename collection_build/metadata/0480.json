@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0480",
+  "edition": 480,
+  "dna": "S03-E12-M04-O07-SP03-T00-K04-A04-P09-BG12",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1655,
+  "image": "ipfs://SURREAL_FUDS_V3/0480.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Gold Bullion"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lip Gaze"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Server-Rack Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Interstellar Black-Hole"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

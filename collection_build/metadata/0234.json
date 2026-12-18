@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0234",
+  "edition": 234,
+  "dna": "S17-E10-M07-O01-SP04-T04-K07-A03-P02-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1690,
+  "image": "ipfs://SURREAL_FUDS_V3/0234.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Receipt Ghost"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Cabal Emerald Lasers"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "God-Candle Rocket Jetpack"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Sherwood Emerald Dragon-Fire"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

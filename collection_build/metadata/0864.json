@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0864",
+  "edition": 864,
+  "dna": "S02-E01-M05-O10-SP00-T05-K04-A01-P10-BG12",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1460,
+  "image": "ipfs://SURREAL_FUDS_V3/0864.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Obsidian Matte"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Dalí Clock & Magritte Dome"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Eclipse All-Seeing Eye"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

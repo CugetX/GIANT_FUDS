@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1083",
+  "edition": 1083,
+  "dna": "S13-E04-M02-O01-SP00-T06-K02-A07-P04-BG14",
+  "rarity_tier": "RARE",
+  "rarity_score": 985,
+  "image": "ipfs://SURREAL_FUDS_V3/1083.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Candle"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Obsidian-Brow Furious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hiroshige Rain × Cyber Noir"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

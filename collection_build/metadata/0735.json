@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0735",
+  "edition": 735,
+  "dna": "S14-E14-M06-O08-SP00-T01-K00-A00-P02-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 835,
+  "image": "ipfs://SURREAL_FUDS_V3/0735.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Aquarium of Doubt"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

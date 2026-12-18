@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0155",
+  "edition": 155,
+  "dna": "S02-E06-M02-O02-SP04-T00-K00-A05-P12-BG17",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1260,
+  "image": "ipfs://SURREAL_FUDS_V3/0155.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Obsidian Matte"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Cyber Neon Visor"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Cabal Secret Alpha Chat"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "ASCII Bosch × Bloomberg FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0704",
+  "edition": 704,
+  "dna": "S05-E17-M00-O01-SP05-T11-K06-A02-P08-BG17",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
+  "image": "ipfs://SURREAL_FUDS_V3/0704.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Volcanic Basalt & Magma"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Triple Reptile Stack"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Marble Kintsugi Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cabal Golden Puppeteer Cross"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "ASCII Bosch × Bloomberg FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

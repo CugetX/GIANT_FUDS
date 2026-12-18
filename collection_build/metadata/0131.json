@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0131",
+  "edition": 131,
+  "dna": "S08-E02-M03-O09-SP00-T06-K03-A07-P14-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
+  "image": "ipfs://SURREAL_FUDS_V3/0131.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Toxic Acid Slime"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cabal Velvet Robe & Gold Chains"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Retro CRT Rabbit-Ear Halo"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cabal Vault × Redacted Alpha"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

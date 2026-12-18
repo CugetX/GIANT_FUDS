@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0851",
+  "edition": 851,
+  "dna": "S20-E02-M01-O02-SP02-T10-K04-A07-P05-BG18",
+  "rarity_tier": "RARE",
+  "rarity_score": 860,
+  "image": "ipfs://SURREAL_FUDS_V3/0851.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Panic Wall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BSOD Panic × Bayer Roman Bust"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

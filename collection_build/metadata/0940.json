@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0940",
+  "edition": 940,
+  "dna": "S01-E15-M03-O03-SP03-T02-K08-A08-P08-BG08",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1425,
+  "image": "ipfs://SURREAL_FUDS_V3/0940.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Classic Mint Vinyl"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Drowning Window"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Illuminati Cabal Cipher Halo"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Diamond Prism Caustics"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Baroque Sun × VHS Static"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cellarius 1660 × Pixel-Sort"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

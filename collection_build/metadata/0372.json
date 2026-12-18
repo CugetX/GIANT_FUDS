@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0372",
+  "edition": 372,
+  "dna": "S07-E22-M03-O08-SP07-T05-K00-A02-P02-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1620,
+  "image": "ipfs://SURREAL_FUDS_V3/0372.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Mercury Chrome"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cabal All-Seeing Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Dalí Clock & Magritte Dome"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

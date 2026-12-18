@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0684",
+  "edition": 684,
+  "dna": "S18-E03-M09-O03-SP00-T05-K01-A00-P05-BG10",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
+  "image": "ipfs://SURREAL_FUDS_V3/0684.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Storm Cloud Cotton"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Leica Sapphire Camera Lenses"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Robinhood +4663% LED Ticker"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Dalí Clock & Magritte Dome"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Copperplate Seraphim Wings"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hokusai Wave × Acid Riso"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

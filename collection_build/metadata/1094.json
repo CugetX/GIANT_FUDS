@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1094",
+  "edition": 1094,
+  "dna": "S15-E00-M04-O02-SP08-T01-K03-A01-P03-BG12",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1280,
+  "image": "ipfs://SURREAL_FUDS_V3/1094.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Neon Tattoo Latex"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Faceless Blank"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "24K Cuban Chain & Tactical Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Sherwood Outlaw Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Live FUD Candles"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Piranesi × Roman Bust Dada"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

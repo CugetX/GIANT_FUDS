@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0777",
+  "edition": 777,
+  "dna": "S02-E22-M09-O08-SP07-T01-K01-A10-P02-BG10",
+  "rarity_tier": "MYTHIC",
+  "rarity_score": 1960,
+  "image": "ipfs://SURREAL_FUDS_V3/0777.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Obsidian Matte"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Robinhood +4663% LED Ticker"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Sherwood Outlaw Emerald Tunic"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cabal All-Seeing Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Copperplate Seraphim Wings"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "MYTHIC COSMIC SINGULARITY"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hokusai Wave × Acid Riso"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "MYTHIC"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0743",
+  "edition": 743,
+  "dna": "S14-E18-M02-O01-SP00-T03-K04-A09-P07-BG08",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1295,
+  "image": "ipfs://SURREAL_FUDS_V3/0743.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Aquarium of Doubt"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Panic Sprinters"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Molten 24K Graffiti Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Cabal 24K Runic Eclipse"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "FUD -99.9% Crash Ticker"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cellarius 1660 × Pixel-Sort"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0658",
+  "edition": 658,
+  "dna": "S10-E16-M05-O10-SP04-T00-K00-A02-P05-BG15",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1390,
+  "image": "ipfs://SURREAL_FUDS_V3/0658.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Stained Glass / Newspaper"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Saturn Ring Doubt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Heavy Chrome Zipper"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "WAGIE Fast-Food Apron (NGMI)"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Bare Head"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Editorial Dada × Fog Zine"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

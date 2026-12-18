@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0972",
+  "edition": 972,
+  "dna": "S11-E19-M04-O07-SP06-T04-K03-A02-P14-BG14",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1430,
+  "image": "ipfs://SURREAL_FUDS_V3/0972.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Gummy / Rust"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Spore Lids"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Server-Rack Rig"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "High-Voltage Tesla Storm"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hiroshige Rain × Cyber Noir"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1077",
+  "edition": 1077,
+  "dna": "S11-E18-M02-O03-SP03-T04-K06-A07-P06-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1445,
+  "image": "ipfs://SURREAL_FUDS_V3/1077.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Gummy / Rust"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Panic Sprinters"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cabal Golden Puppeteer Cross"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Hypno Op-Art Spiral"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

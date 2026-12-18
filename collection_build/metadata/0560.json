@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0560",
+  "edition": 560,
+  "dna": "S04-E01-M04-O01-SP04-T08-K05-A00-P13-BG25",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1145,
+  "image": "ipfs://SURREAL_FUDS_V3/0560.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Carrara Marble Kintsugi"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Ceramic Glass Alert"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sherwood Outlaw Archer Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Chain 4663 RWA × Meme Feed"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

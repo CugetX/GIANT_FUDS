@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0481",
+  "edition": 481,
+  "dna": "S16-E12-M02-O01-SP00-T05-K04-A07-P04-BG15",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1215,
+  "image": "ipfs://SURREAL_FUDS_V3/0481.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Melting Verdigris Clocks"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Lip Gaze"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Dalí Clock & Magritte Dome"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Cyber-Baroque Plasma Katana"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "ASCII Matrix Rain"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Editorial Dada × Fog Zine"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

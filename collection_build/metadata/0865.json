@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0865",
+  "edition": 865,
+  "dna": "S05-E14-M04-O00-SP00-T02-K00-A06-P09-BG20",
+  "rarity_tier": "RARE",
+  "rarity_score": 995,
+  "image": "ipfs://SURREAL_FUDS_V3/0865.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Volcanic Basalt & Magma"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Lit Stogie Cigar Grin"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

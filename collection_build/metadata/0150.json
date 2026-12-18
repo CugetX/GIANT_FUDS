@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0150",
+  "edition": 150,
+  "dna": "S03-E18-M02-O00-SP00-T08-K00-A01-P02-BG19",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1175,
+  "image": "ipfs://SURREAL_FUDS_V3/0150.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Gold Bullion"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Panic Sprinters"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sherwood Outlaw Archer Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Amber ASCII Cellarius × BIOS"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

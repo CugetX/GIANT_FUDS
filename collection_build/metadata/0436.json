@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0436",
+  "edition": 436,
+  "dna": "S04-E14-M00-O01-SP06-T02-K00-A07-P01-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 820,
+  "image": "ipfs://SURREAL_FUDS_V3/0436.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Carrara Marble Kintsugi"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Server Heat-Sink Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "God-Candle Spire × Cellarius"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

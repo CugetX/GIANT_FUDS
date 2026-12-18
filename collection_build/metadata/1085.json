@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1085",
+  "edition": 1085,
+  "dna": "S12-E14-M02-O01-SP03-T11-K00-A07-P03-BG22",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1085,
+  "image": "ipfs://SURREAL_FUDS_V3/1085.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Knitted Wool / TV Static"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Square Pupil Stare"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Live FUD Candles"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Sherwood 4663 Circuit × Ruins"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "EPIC"
+    }
+  ]
+}

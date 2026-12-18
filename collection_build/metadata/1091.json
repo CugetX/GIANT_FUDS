@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1091",
+  "edition": 1091,
+  "dna": "S03-E20-M00-O05-SP04-T04-K03-A05-P02-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
+  "image": "ipfs://SURREAL_FUDS_V3/1091.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Gold Bullion"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Pitchfork Mob Iris"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "No Mouth (Blank)"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Wall St Bull-Horn Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Tin-Foil -99% FUD Ticker"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Baroque Cathedral Halo"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

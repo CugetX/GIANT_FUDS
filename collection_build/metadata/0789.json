@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0789",
+  "edition": 789,
+  "dna": "S11-E16-M02-O05-SP02-T10-K02-A07-P06-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1740,
+  "image": "ipfs://SURREAL_FUDS_V3/0789.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Gummy / Rust"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Saturn Ring Doubt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "1984 Mac Cooling Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Brass Astrolabe Sunburst"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Hypno Op-Art Spiral"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Mac OS × Turner Fire"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

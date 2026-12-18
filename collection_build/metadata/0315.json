@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0315",
+  "edition": 315,
+  "dna": "S16-E06-M01-O03-SP03-T11-K01-A07-P09-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1460,
+  "image": "ipfs://SURREAL_FUDS_V3/0315.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Melting Verdigris Clocks"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Cyber Neon Visor"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "OG Snaggletooth"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cyber FUD Caution Vest"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Copperplate Seraphim Wings"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Volcanic Magma Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Liquid Mercury Lava Lamp"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

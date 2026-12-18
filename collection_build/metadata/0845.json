@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0845",
+  "edition": 845,
+  "dna": "S11-E05-M02-O00-SP00-T01-K00-A00-P02-BG24",
+  "rarity_tier": "RARE",
+  "rarity_score": 815,
+  "image": "ipfs://SURREAL_FUDS_V3/0845.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Gummy / Rust"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Crystal Hypno Orbs"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Deadpan Chrome Bar"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Bare Vinyl"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Magritte Bowler & Apple"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Clean Silhouette"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Clean Gallery Air"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Rising $TEARDROPS"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "BUY DISABLED × Baroque Storm"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "RARE"
+    }
+  ]
+}

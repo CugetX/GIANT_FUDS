@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #1111",
+  "edition": 1111,
+  "dna": "S12-E16-M07-O05-SP03-T11-K05-A10-P14-BG10",
+  "rarity_tier": "MYTHIC",
+  "rarity_score": 2350,
+  "image": "ipfs://SURREAL_FUDS_V3/1111.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Knitted Wool / TV Static"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Saturn Ring Doubt"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Cabal NDA Wax Seal"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Baroque Louvre Gold Armor"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Cyber FUD Hazard Pauldrons"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "BUY-REMOVED Halt Siren"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Sherwood Emerald Longbow"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "MYTHIC COSMIC SINGULARITY"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "WEN AIRDROP Rug-Pull Chart"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Hokusai Wave × Acid Riso"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "MYTHIC"
+    }
+  ]
+}

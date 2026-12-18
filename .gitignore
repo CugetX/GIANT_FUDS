@@ -1,0 +1,37 @@
+# OS & Python
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Vercel & local deploy mirror (repo root is directly deployable)
+.vercel/
+deploy_web/
+
+# Legacy V1/V2 backups, QA renders & staging folders
+qa_sheets/
+sneak_peek_v2/
+teaser_carol_traits/
+templates/
+traits_v1_backup/
+traits_v2_pre_*
+v2_traits_staging/
+traits_manifest_v2_backup.*
+
+# Legacy V1/V2 trait folders (V5.7 runtime uses traits/v3/ exclusively)
+traits/auras/
+traits/back/
+traits/bodies/
+traits/eyes/
+traits/gear/
+traits/hats/
+traits/heads/
+traits/rig/
+traits/thumbs/
+
+# Legacy V1/V2 asset generation scripts (keep active studio & forge tools)
+/*.py
+!forge_1111_collection.py
+!serve.py

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0269",
+  "edition": 269,
+  "dna": "S09-E02-M06-O09-SP00-T10-K07-A06-P05-BG16",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1540,
+  "image": "ipfs://SURREAL_FUDS_V3/0269.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Ice / Cardboard"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "3D Heavy-Lidded Deadpan"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Tactical COPIUM Respirator"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Cabal Velvet Robe & Gold Chains"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "WAGIE Apply-Now Fast-Food Cap"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "God-Candle Rocket Jetpack"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Abyssal Biolum Nebula"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "CRT Signal & Bars"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "1-Bit Hokusai × Win95 FUD"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SURREAL FUD #0248",
+  "edition": 248,
+  "dna": "S07-E22-M03-O01-SP00-T02-K03-A01-P01-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1440,
+  "image": "ipfs://SURREAL_FUDS_V3/0248.png",
+  "attributes": [
+    {
+      "trait_type": "Skin",
+      "value": "Liquid Mercury Chrome"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Sunny-Side Panic"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "24K Molten Gold Grill"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Wall St Square-Frame Blazer"
+    },
+    {
+      "trait_type": "Shoulderpads",
+      "value": "Bare Shoulders"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Baroque Kintsugi Crown"
+    },
+    {
+      "trait_type": "Back Relic",
+      "value": "Abyssal Kraken Tentacles"
+    },
+    {
+      "trait_type": "VFX Aura",
+      "value": "Supernova Solar Corona"
+    },
+    {
+      "trait_type": "Chest Monitor Portal",
+      "value": "Magritte Clouds & Grid"
+    },
+    {
+      "trait_type": "Collage Backdrop",
+      "value": "Cabal Vault × Redacted Alpha"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "LEGENDARY"
+    }
+  ]
+}
