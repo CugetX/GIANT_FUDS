@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0917",
   "edition": 917,
-  "dna": "S06-E13-M03-O03-SP02-T06-K06-A00-P02-BG13",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1040,
+  "dna": "S14-E22-M06-O06-SP00-T06-K06-A00-P02-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 985,
   "image": "ipfs://SURREAL_FUDS_V3/0917.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Aquarium of Doubt"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "RARE"
     }
   ]
 }

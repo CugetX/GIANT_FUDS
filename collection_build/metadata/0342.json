@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0342",
   "edition": 342,
-  "dna": "S01-E01-M05-O03-SP04-T11-K07-A08-P07-BG17",
+  "dna": "S11-E09-M04-O03-SP00-T01-K05-A05-P13-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "rarity_score": 1360,
   "image": "ipfs://SURREAL_FUDS_V3/0342.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Gummy / Rust"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
@@ -24,27 +24,27 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

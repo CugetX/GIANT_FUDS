@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0362",
   "edition": 362,
-  "dna": "S18-E19-M05-O06-SP06-T01-K05-A08-P05-BG13",
+  "dna": "S01-E20-M17-O05-SP03-T00-K04-A02-P04-BG09",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1250,
+  "rarity_score": 1295,
   "image": "ipfs://SURREAL_FUDS_V3/0362.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "Turner 1835 × Bruegel Tear"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0355",
   "edition": 355,
-  "dna": "S05-E04-M04-O10-SP04-T05-K03-A02-P07-BG18",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1445,
+  "dna": "S18-E00-M21-O10-SP03-T04-K04-A08-P09-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 855,
   "image": "ipfs://SURREAL_FUDS_V3/0355.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Dalí Clock & Magritte Dome"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

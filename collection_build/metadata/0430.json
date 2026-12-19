@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0430",
   "edition": 430,
-  "dna": "S16-E22-M02-O04-SP00-T00-K05-A03-P14-BG10",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1210,
+  "dna": "S16-E22-M05-O04-SP00-T00-K05-A03-P14-BG10",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1340,
   "image": "ipfs://SURREAL_FUDS_V3/0430.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

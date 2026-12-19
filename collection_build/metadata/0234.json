@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0234",
   "edition": 234,
-  "dna": "S17-E10-M07-O01-SP04-T04-K07-A03-P02-BG22",
+  "dna": "S17-E10-M20-O01-SP04-T04-K07-A03-P02-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1690,
+  "rarity_score": 1495,
   "image": "ipfs://SURREAL_FUDS_V3/0234.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",

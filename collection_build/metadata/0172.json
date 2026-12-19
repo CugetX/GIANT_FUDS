@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0172",
   "edition": 172,
-  "dna": "S08-E13-M02-O10-SP00-T06-K03-A02-P13-BG16",
+  "dna": "S08-E13-M06-O10-SP00-T06-K03-A02-P13-BG16",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1230,
+  "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/0172.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",

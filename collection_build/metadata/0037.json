@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0037",
   "edition": 37,
-  "dna": "S11-E00-M01-O10-SP04-T04-K04-A04-P03-BG18",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1215,
+  "dna": "S11-E00-M03-O10-SP04-T04-K04-A04-P03-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0037.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

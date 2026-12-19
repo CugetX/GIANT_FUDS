@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0892",
   "edition": 892,
-  "dna": "S02-E19-M06-O03-SP06-T10-K00-A08-P08-BG20",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1005,
+  "dna": "S15-E02-M19-O08-SP03-T08-K07-A00-P03-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 985,
   "image": "ipfs://SURREAL_FUDS_V3/0892.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "RARE"
     }
   ]
 }

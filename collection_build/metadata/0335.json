@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0335",
   "edition": 335,
-  "dna": "S20-E22-M02-O03-SP04-T02-K06-A00-P08-BG17",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1245,
+  "dna": "S09-E17-M13-O03-SP03-T10-K08-A00-P02-BG15",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1185,
   "image": "ipfs://SURREAL_FUDS_V3/0335.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
@@ -24,15 +24,15 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

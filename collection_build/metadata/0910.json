@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0910",
   "edition": 910,
-  "dna": "S19-E16-M03-O04-SP04-T01-K00-A03-P03-BG01",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "dna": "S13-E15-M13-O02-SP04-T10-K00-A00-P14-BG17",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1195,
   "image": "ipfs://SURREAL_FUDS_V3/0910.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Saturn Ring Doubt"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Obsidian Gallery"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

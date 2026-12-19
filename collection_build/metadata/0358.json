@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0358",
   "edition": 358,
-  "dna": "S13-E11-M02-O07-SP06-T04-K04-A01-P07-BG12",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1495,
+  "dna": "S20-E17-M21-O10-SP00-T10-K04-A00-P05-BG16",
+  "rarity_tier": "RARE",
+  "rarity_score": 855,
   "image": "ipfs://SURREAL_FUDS_V3/0358.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sherwood 24K Monocle & Skull"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "1-Bit Hokusai × Win95 FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

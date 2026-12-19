@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #1029",
   "edition": 1029,
-  "dna": "S13-E17-M02-O05-SP03-T04-K08-A00-P01-BG09",
+  "dna": "S13-E17-M04-O05-SP03-T04-K08-A00-P01-BG09",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1230,
+  "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/1029.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",

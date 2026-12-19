@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0524",
   "edition": 524,
-  "dna": "S20-E11-M04-O08-SP05-T00-K00-A07-P03-BG19",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1065,
+  "dna": "S20-E11-M12-O08-SP05-T00-K00-A07-P03-BG19",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1260,
   "image": "ipfs://SURREAL_FUDS_V3/0524.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Mutant Eye Teeth Maw"
     },
     {
       "trait_type": "Outfit",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

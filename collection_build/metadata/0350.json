@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0350",
   "edition": 350,
-  "dna": "S03-E19-M01-O04-SP06-T10-K03-A02-P05-BG20",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "dna": "S01-E08-M00-O03-SP00-T10-K02-A06-P14-BG13",
+  "rarity_tier": "RARE",
+  "rarity_score": 870,
   "image": "ipfs://SURREAL_FUDS_V3/0350.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Gold Bullion"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Caravaggio Oil Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

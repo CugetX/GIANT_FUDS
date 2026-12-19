@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0354",
   "edition": 354,
-  "dna": "S06-E20-M03-O06-SP00-T02-K04-A02-P09-BG16",
+  "dna": "S06-E12-M02-O09-SP07-T07-K02-A07-P03-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1440,
+  "rarity_score": 1625,
   "image": "ipfs://SURREAL_FUDS_V3/0354.png",
   "attributes": [
     {
@@ -12,39 +12,39 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Pitchfork Mob Iris"
+      "value": "Lip Gaze"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Cabal Velvet Robe & Gold Chains"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

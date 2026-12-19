@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0390",
   "edition": 390,
-  "dna": "S17-E19-M04-O00-SP07-T00-K07-A07-P13-BG15",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1035,
+  "dna": "S17-E19-M11-O00-SP07-T00-K07-A07-P13-BG15",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1230,
   "image": "ipfs://SURREAL_FUDS_V3/0390.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Atomic Disco Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0113",
   "edition": 113,
-  "dna": "S15-E17-M06-O02-SP00-T06-K07-A09-P13-BG24",
+  "dna": "S15-E17-M18-O02-SP00-T06-K07-A09-P13-BG24",
   "rarity_tier": "LEGENDARY",
   "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/0113.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",

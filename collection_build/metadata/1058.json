@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #1058",
   "edition": 1058,
-  "dna": "S14-E02-M07-O09-SP00-T00-K00-A03-P01-BG13",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1160,
+  "dna": "S14-E02-M20-O09-SP00-T00-K00-A03-P01-BG13",
+  "rarity_tier": "EPIC",
+  "rarity_score": 965,
   "image": "ipfs://SURREAL_FUDS_V3/1058.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

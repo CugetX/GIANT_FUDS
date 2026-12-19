@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0337",
   "edition": 337,
-  "dna": "S19-E08-M04-O07-SP00-T02-K05-A08-P03-BG16",
+  "dna": "S20-E11-M02-O08-SP05-T06-K03-A03-P02-BG10",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1475,
+  "rarity_score": 1575,
   "image": "ipfs://SURREAL_FUDS_V3/0337.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Sherwood 24K Monocle & Skull"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",

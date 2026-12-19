@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0890",
   "edition": 890,
-  "dna": "S01-E01-M09-O00-SP04-T11-K01-A02-P01-BG21",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1325,
+  "dna": "S20-E02-M07-O10-SP05-T06-K00-A08-P14-BG08",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1100,
   "image": "ipfs://SURREAL_FUDS_V3/0890.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Robinhood +4663% LED Ticker"
+      "value": "Cabal NDA Wax Seal"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

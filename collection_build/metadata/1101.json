@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #1101",
   "edition": 1101,
-  "dna": "S01-E02-M05-O10-SP00-T04-K04-A07-P03-BG19",
+  "dna": "S01-E02-M16-O10-SP00-T04-K04-A07-P03-BG19",
   "rarity_tier": "COMMON",
   "rarity_score": 775,
   "image": "ipfs://SURREAL_FUDS_V3/1101.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",

@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0345",
   "edition": 345,
-  "dna": "S01-E01-M04-O08-SP00-T03-K00-A07-P02-BG21",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1050,
+  "dna": "S06-E15-M20-O03-SP08-T00-K01-A07-P05-BG08",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/0345.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

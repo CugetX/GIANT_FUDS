@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #1024",
   "edition": 1024,
-  "dna": "S15-E02-M05-O08-SP05-T03-K05-A10-P10-BG12",
+  "dna": "S15-E02-M09-O08-SP05-T03-K05-A10-P10-BG12",
   "rarity_tier": "MYTHIC",
   "rarity_score": 2085,
   "image": "ipfs://SURREAL_FUDS_V3/1024.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Robinhood +4663% LED Ticker"
     },
     {
       "trait_type": "Outfit",

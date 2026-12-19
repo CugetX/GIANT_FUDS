@@ -1,46 +1,46 @@
 {
   "name": "SURREAL FUD #0372",
   "edition": 372,
-  "dna": "S07-E22-M03-O08-SP07-T05-K00-A02-P02-BG25",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1620,
+  "dna": "S02-E04-M20-O02-SP03-T04-K03-A09-P05-BG25",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1185,
   "image": "ipfs://SURREAL_FUDS_V3/0372.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Mercury Chrome"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Dalí Clock & Magritte Dome"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

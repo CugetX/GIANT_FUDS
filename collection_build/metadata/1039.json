@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #1039",
   "edition": 1039,
-  "dna": "S19-E19-M08-O10-SP00-T02-K01-A03-P09-BG16",
+  "dna": "S19-E19-M20-O10-SP00-T02-K01-A03-P09-BG16",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1705,
+  "rarity_score": 1510,
   "image": "ipfs://SURREAL_FUDS_V3/1039.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",

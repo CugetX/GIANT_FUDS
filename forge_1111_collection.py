@@ -782,7 +782,7 @@ def render_token_png(token, manifest):
     d.text((848, 4), "FUD[███████░] -99.9%", fill=(255, 76, 108, 240), font=get_font(12, True))
     d.rectangle([0, 1002, 1024, 1024], fill=(5, 8, 14, 192))
     d.line([(0, 1001), (1024, 1001)], fill=(0, 240, 255, 110), width=1)
-    d.text((14, 1006), f"0xFUD{token['edition']:04X} · DNA:{token['dna']} · SURREAL FUDS V5.7", fill=(110, 244, 255, 225), font=get_font(11, True))
+    d.text((14, 1006), f"0xFUD{token['edition']:04X} · DNA:{token['dna']} · SURREAL FUDS V5.8", fill=(110, 244, 255, 225), font=get_font(11, True))
     return canvas.convert("RGB")
 
 
@@ -817,7 +817,7 @@ def main():
 
     index_path = os.path.join(OUT_DIR, "_collection_1111_index.json")
     with open(index_path, "w", encoding="utf-8") as f:
-        json.dump({"collection": "SURREAL FUDS V5.7", "seed": args.seed, "supply": 1111, "tiers": tier_counts, "tokens": tokens}, f, indent=2, ensure_ascii=False)
+        json.dump({"collection": "SURREAL FUDS V5.8", "seed": args.seed, "supply": 1111, "tiers": tier_counts, "tokens": tokens}, f, indent=2, ensure_ascii=False)
 
     print(f"[FORGE] Forged 1,111/1,111 ZERO-DUPLICATE NFT metadata files -> {META_DIR}")
     print(f"[FORGE] Tier breakdown: {tier_counts}")

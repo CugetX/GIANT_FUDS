@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0199",
   "edition": 199,
-  "dna": "S07-E22-M02-O04-SP02-T01-K05-A07-P07-BG22",
+  "dna": "S07-E22-M05-O04-SP02-T01-K05-A07-P07-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1300,
+  "rarity_score": 1430,
   "image": "ipfs://SURREAL_FUDS_V3/0199.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",

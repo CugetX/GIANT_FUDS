@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0291",
   "edition": 291,
-  "dna": "S19-E01-M06-O02-SP03-T00-K07-A07-P03-BG18",
+  "dna": "S19-E01-M17-O02-SP03-T00-K07-A07-P03-BG18",
   "rarity_tier": "RARE",
   "rarity_score": 825,
   "image": "ipfs://SURREAL_FUDS_V3/0291.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",

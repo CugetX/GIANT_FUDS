@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0888",
   "edition": 888,
-  "dna": "S10-E15-M07-O05-SP01-T04-K05-A10-P11-BG16",
+  "dna": "S10-E15-M21-O10-SP07-T11-K05-A10-P14-BG22",
   "rarity_tier": "MYTHIC",
-  "rarity_score": 2545,
+  "rarity_score": 2040,
   "image": "ipfs://SURREAL_FUDS_V3/0888.png",
   "attributes": [
     {
@@ -16,19 +16,19 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "BUY DISABLED // Robinhood Halt"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

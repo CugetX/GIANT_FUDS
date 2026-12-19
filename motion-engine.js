@@ -7272,6 +7272,192 @@ class SurrealMotionEngine {
       // ROBINHOOD 4663 TICKER TAPE: Neon-lime green arrow pulse on receipt!
       const p = Math.pow(0.5 + 0.5 * Math.sin(t * 3.2), 3);
       this.drawCinemaStarGlint(ctx, 616, 474, 24 * (0.4 + p), 0.25 + 0.70 * p, "204, 255, 60");
+    } else if (mouthId === "M10") {
+      // FALLOUT TUNNEL: Pulsing radioactive trefoil core + glowing motes sucked inward into the black hole!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const pulse = 0.55 + 0.45 * Math.sin(t * 3.4);
+      const rg = ctx.createRadialGradient(578, 468, 2, 578, 468, 52);
+      rg.addColorStop(0, `rgba(180, 255, 90, ${(0.42 * pulse).toFixed(3)})`);
+      rg.addColorStop(0.5, `rgba(70, 235, 60, ${(0.20 * pulse).toFixed(3)})`);
+      rg.addColorStop(1, "rgba(20, 180, 30, 0)");
+      ctx.fillStyle = rg;
+      ctx.beginPath(); ctx.arc(578, 468, 52, 0, Math.PI * 2); ctx.fill();
+      for (let i = 0; i < 8; i++) {
+        const prog = (t * 0.55 + i / 8.0) % 1.0;
+        const ang = i * 0.785 + t * 0.9;
+        const rad = (1.0 - prog) * 56;
+        const mx = 578 + Math.cos(ang) * rad * 1.45;
+        const my = 468 + Math.sin(ang) * rad * 0.55;
+        const ma = Math.sin(prog * Math.PI) * 0.82;
+        ctx.fillStyle = `rgba(195, 255, 110, ${ma.toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(mx, my, 1.5 + (1 - prog) * 1.6, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (mouthId === "M11") {
+      // ATOMIC DISCO MOUTH: Twinkling silver mirror-ball disco glints + radioactive planet pulse!
+      const p1 = Math.pow(0.5 + 0.5 * Math.sin(t * 4.2), 5);
+      const p2 = Math.pow(0.5 + 0.5 * Math.sin(t * 3.6 + 1.8), 4);
+      this.drawCinemaStarGlint(ctx, 578, 464, 24 * (0.35 + p1), 0.25 + 0.75 * p1, "235, 250, 255", t * 0.5);
+      this.drawCinemaStarGlint(ctx, 622, 468, 18 * (0.35 + p2), 0.20 + 0.70 * p2, "145, 255, 95", -0.3);
+    } else if (mouthId === "M12") {
+      // MUTANT EYE TEETH MAW: Tiny dark flies buzzing & darting around mouth corners!
+      ctx.save();
+      const corners = [[466, 442], [712, 434], [472, 496], [708, 488]];
+      for (let i = 0; i < corners.length; i++) {
+        const [bx, by] = corners[i];
+        const fx = bx + Math.sin(t * (7.2 + i * 1.1) + i * 2.1) * 9;
+        const fy = by + Math.cos(t * (8.5 + i * 0.9) + i) * 6;
+        ctx.fillStyle = "rgba(18, 20, 18, 0.85)";
+        ctx.beginPath(); ctx.ellipse(fx, fy, 3.2, 2.0, Math.sin(t * 9 + i) * 0.4, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "rgba(215, 235, 220, 0.55)";
+        const wing = Math.sin(t * 46 + i * 3) * 1.8;
+        ctx.beginPath(); ctx.ellipse(fx - 1.5, fy - 2.0 + wing * 0.3, 2.6, 1.1, -0.5, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(fx + 1.5, fy - 2.0 - wing * 0.3, 2.6, 1.1, 0.5, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (mouthId === "M13") {
+      // TOXIC TAPE OCEAN: Rising yellow-green radioactive foam micro-bubbles inside the wave trough!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = 0; i < 7; i++) {
+        const prog = (t * 0.48 + i / 7.0) % 1.0;
+        const bx = 508 + ((i * 29) % 146) + Math.sin(t * 3.0 + i) * 5;
+        const by = 500 - prog * 34;
+        const br = 1.6 + Math.sin(prog * Math.PI) * 2.4;
+        const ba = Math.sin(prog * Math.PI) * 0.72;
+        ctx.fillStyle = `rgba(210, 255, 85, ${ba.toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (mouthId === "M14") {
+      // FLY SWARM EYE MOUTH: Geiger-green iris pulse + darting miniature buzzing flies!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const gp = 0.45 + 0.55 * Math.sin(t * 3.1);
+      const ig = ctx.createRadialGradient(586, 456, 2, 586, 456, 30);
+      ig.addColorStop(0, `rgba(170, 255, 80, ${(0.34 * gp).toFixed(3)})`);
+      ig.addColorStop(1, "rgba(70, 220, 40, 0)");
+      ctx.fillStyle = ig;
+      ctx.beginPath(); ctx.arc(586, 456, 30, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      ctx.save();
+      for (let i = 0; i < 5; i++) {
+        const ang = t * (1.8 + (i % 2) * 0.6) + i * 1.25;
+        const fx = 586 + Math.cos(ang) * (88 + Math.sin(t * 4.5 + i) * 10);
+        const fy = 456 + Math.sin(ang) * (54 + Math.cos(t * 5.2 + i) * 8);
+        ctx.fillStyle = "rgba(18, 20, 18, 0.88)";
+        ctx.beginPath(); ctx.ellipse(fx, fy, 3.0, 1.9, ang, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "rgba(215, 240, 215, 0.50)";
+        ctx.beginPath(); ctx.ellipse(fx, fy - 2.2, 2.8, 1.0, 0.3, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (mouthId === "M15") {
+      // MUTANT HAND ESCALATOR: Glossy thick yellow-green pus droplets forming & falling from fingertips!
+      ctx.save();
+      const tips = [[698, 566], [719, 578], [628, 514]];
+      for (let i = 0; i < tips.length; i++) {
+        const [tx, ty] = tips[i];
+        const prog = (t * 0.44 + i * 0.33) % 1.0;
+        const dy = prog < 0.35 ? prog * 14 : 4.9 + Math.pow((prog - 0.35) / 0.65, 2) * 46;
+        const da = prog < 0.85 ? 0.88 : (1.0 - prog) / 0.15 * 0.88;
+        ctx.fillStyle = `rgba(192, 224, 58, ${da.toFixed(3)})`;
+        ctx.beginPath(); ctx.ellipse(tx, ty + dy, 2.8, 4.4, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = `rgba(248, 255, 190, ${(da * 0.75).toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(tx - 0.9, ty + dy - 1.3, 1.0, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (mouthId === "M16") {
+      // HAZARD MEGAPHONE PILE: Pulsing translucent hazard-yellow acoustic shockwave rings!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = 0; i < 3; i++) {
+        const prog = (t * 0.75 + i / 3.0) % 1.0;
+        const rx = 24 + prog * 42;
+        const ry = 28 + prog * 48;
+        const sa = Math.sin(prog * Math.PI) * 0.38;
+        ctx.strokeStyle = `rgba(255, 225, 48, ${sa.toFixed(3)})`;
+        ctx.lineWidth = 2.4 * (1 - prog * 0.5);
+        ctx.beginPath();
+        ctx.ellipse(638 + prog * 34, 456 + prog * 8, rx * 0.62, ry, -0.18, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
+    } else if (mouthId === "M17") {
+      // OUT-OF-HOPE VOID: Subtle fluorescent vending-window flicker + radiation sticker sheen!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const flk = (Math.sin(t * 23.0) > 0.92) ? 0.22 : (0.06 + 0.04 * Math.sin(t * 4.0));
+      ctx.fillStyle = `rgba(230, 255, 245, ${flk.toFixed(3)})`;
+      ctx.fillRect(508, 444, 152, 46);
+      ctx.restore();
+      const sp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.6), 4);
+      this.drawCinemaStarGlint(ctx, 694, 492, 18 * (0.35 + sp), 0.18 + 0.62 * sp, "255, 232, 70", 0.2);
+    } else if (mouthId === "M18") {
+      // ROTTEN BIRTHDAY BALLOON: Live flickering bright toxic-green candle flame tips!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const candles = [516, 535, 554, 573, 592, 611, 630];
+      for (let i = 0; i < candles.length; i++) {
+        const cx = candles[i];
+        const cy = 468 + Math.sin(i * 0.8) * 3;
+        const fl = 0.6 + 0.4 * Math.sin(t * (11.0 + i * 1.7) + i * 2.3);
+        const fg = ctx.createRadialGradient(cx, cy - 4, 1, cx, cy - 4, 10 * fl);
+        fg.addColorStop(0, `rgba(235, 255, 195, ${(0.72 * fl).toFixed(3)})`);
+        fg.addColorStop(0.5, `rgba(110, 255, 70, ${(0.46 * fl).toFixed(3)})`);
+        fg.addColorStop(1, "rgba(40, 220, 30, 0)");
+        ctx.fillStyle = fg;
+        ctx.beginPath(); ctx.arc(cx, cy - 4, 10 * fl, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (mouthId === "M19") {
+      // QUARANTINE LETTERBOX: Glowing radioactive green stain pulse + slow toxic drip from envelope corner!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const gp = 0.45 + 0.55 * Math.sin(t * 2.8);
+      const sg = ctx.createRadialGradient(692, 502, 2, 692, 502, 26);
+      sg.addColorStop(0, `rgba(160, 255, 80, ${(0.38 * gp).toFixed(3)})`);
+      sg.addColorStop(1, "rgba(60, 220, 40, 0)");
+      ctx.fillStyle = sg;
+      ctx.beginPath(); ctx.arc(692, 502, 26, 0, Math.PI * 2); ctx.fill();
+      const prog = (t * 0.36) % 1.0;
+      const dy = prog < 0.45 ? prog * 10 : 4.5 + Math.pow((prog - 0.45) / 0.55, 2) * 28;
+      const da = prog < 0.86 ? 0.86 : (1.0 - prog) / 0.14 * 0.86;
+      ctx.fillStyle = `rgba(145, 255, 72, ${da.toFixed(3)})`;
+      ctx.beginPath(); ctx.ellipse(706, 514 + dy, 2.6, 4.0, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    } else if (mouthId === "M20") {
+      // RADIOACTIVE CURTAIN CLAM: Breathing theatrical spotlight beam + glowing green pearl aura!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const pp = 0.52 + 0.48 * Math.sin(t * 2.6);
+      const pg = ctx.createRadialGradient(581, 466, 2, 581, 466, 30);
+      pg.addColorStop(0, `rgba(170, 255, 110, ${(0.50 * pp).toFixed(3)})`);
+      pg.addColorStop(0.55, `rgba(60, 235, 80, ${(0.24 * pp).toFixed(3)})`);
+      pg.addColorStop(1, "rgba(20, 180, 40, 0)");
+      ctx.fillStyle = pg;
+      ctx.beginPath(); ctx.arc(581, 466, 30, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      this.drawCinemaStarGlint(ctx, 581, 462, 18 * (0.4 + pp * 0.6), 0.22 + 0.55 * pp, "165, 255, 120", 0.1);
+    } else if (mouthId === "M21") {
+      // PUTRID PACIFIER: Glistening glowing toxic-green teardrop pulse + tiny circling fly!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const dp = 0.5 + 0.5 * Math.sin(t * 2.9);
+      const dg = ctx.createRadialGradient(548, 502, 1, 548, 502, 16);
+      dg.addColorStop(0, `rgba(165, 255, 80, ${(0.45 * dp).toFixed(3)})`);
+      dg.addColorStop(1, "rgba(60, 220, 40, 0)");
+      ctx.fillStyle = dg;
+      ctx.beginPath(); ctx.arc(548, 502, 16, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      ctx.save();
+      const fx = 696 + Math.cos(t * 3.8) * 10;
+      const fy = 446 + Math.sin(t * 5.4) * 7;
+      ctx.fillStyle = "rgba(18, 20, 18, 0.85)";
+      ctx.beginPath(); ctx.ellipse(fx, fy, 3.0, 1.9, Math.sin(t * 4) * 0.3, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "rgba(220, 238, 220, 0.52)";
+      ctx.beginPath(); ctx.ellipse(fx, fy - 2.0, 2.8, 1.0, 0.35, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
     }
 
     // 5. OUTFIT HARDWARE LIVING VFX (O03, O05, O06, O07)

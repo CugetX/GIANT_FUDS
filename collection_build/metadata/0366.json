@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0366",
   "edition": 366,
-  "dna": "S17-E06-M04-O03-SP06-T01-K01-A00-P13-BG20",
+  "dna": "S14-E06-M13-O01-SP00-T04-K03-A02-P04-BG20",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1315,
+  "rarity_score": 1340,
   "image": "ipfs://SURREAL_FUDS_V3/0366.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Aquarium of Doubt"
     },
     {
       "trait_type": "Eyes",
@@ -16,31 +16,31 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",

@@ -1,4 +1,4 @@
-# SURREAL FUDS // Magic Candy Machine Studio (V5.7)
+# SURREAL FUDS // Magic Candy Machine Studio (V5.8)
 
 Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply collection forge for **SURREAL FUDS** (GIANT FUDS), built with Pure Native 32-bit RGBA artwork, live perspective-warped chest monitor portals, volumetric VFX auras, and bespoke 1/1 specials.
 
@@ -7,13 +7,13 @@ Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply colle
 
 ---
 
-## Trait Roster (`304` Verified Runtime Assets)
+## Trait Roster (`328` Verified Runtime Assets)
 
 | Category | Count | Highlights |
 | --- | ---: | --- |
 | **Exotic 4-Part Skins** (`S01`–`S20`) | 20 | Classic Mint, Obsidian Matte, Liquid Gold, Carrara Kintsugi, Volcanic Magma, Delft Porcelain, Chrome, Radioactive Jelly, Ice/Cardboard, Stained Glass/Newsprint, Gummy/Rust, Knitted Wool/TV Static, Panic Candle, Aquarium of Doubt (live swimming fish), Neon Tattoo Latex (flickering neon), Melting Verdigris Clocks, Receipt Ghost, Storm Cloud Cotton (live lightning), Swiss Cheese Conspiracy, Panic Wall (anti-gravity red paint) |
 | **Eyes** (`E00`–`E23`) | 24 | 3D expressive eyes, Leica lenses, CRT monitors, Cabal lasers, Sherwood monocle, Lip Gaze, Zipper Peek, Square Pupil (`SELL` terminal), Drowning Window, Saturn Ring Eyes, Triple Reptile, Panic Sprinters, Spore Lids, Pitchfork Mob, Tear City Snow Globes, Sunny Side Panic, Stitched Wide Open |
-| **Mouths** (`M00`–`M09`) | 10 | Snaggletooth, Deadpan, 24K Gold Grill, Stogie Grin, Zipper, Copium Mask, Cabal Wax Seal, Diamond Grill, HOOD Ticker |
+| **Mouths** (`M00`–`M21`) | 22 | Snaggletooth, Deadpan, 24K Gold Grill, Stogie Grin, Zipper, Copium Mask, Cabal Wax Seal, Diamond Grill, HOOD Ticker, Fallout Tunnel, Atomic Disco Mouth, Mutant Eye Teeth Maw, Toxic Tape Ocean, Fly Swarm Eye Mouth, Mutant Hand Escalator, Hazard Megaphone Pile, Out-of-Hope Void, Rotten Birthday Balloon, Quarantine Letterbox, Radioactive Curtain Clam, Putrid Pacifier |
 | **Outfits** (`O00`–`O10`) | 11 | Open-monitor tailored outfits preserving the recessed 22° chest screen |
 | **Shoulderpads** (`SP00`–`SP08`) | 9 | Separate `armR` / `armL` shoulder rigs synced to arm swing |
 | **Headgear** (`T00`–`T11`) | 12 | Perspective-fitted 22° headgear including Brain Jar, Tin-Foil `-99% FUD`, Sherwood Archer Hood, Cabal Pyramid, Halt Siren |
@@ -39,7 +39,7 @@ Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply colle
 ├── serve.py                     # Local multi-threaded static HTTP server
 ├── start_candy_machine.bat      # Windows quick-launch helper
 ├── forge_1111_collection.py     # Deterministic 1,111 NFT metadata + 1024x1024 PNG batch renderer
-├── traits/v3/                   # 304 verified 32-bit RGBA runtime assets & thumbnails
+├── traits/v3/                   # 328 verified 32-bit RGBA runtime assets & thumbnails
 └── collection_build/
     ├── _collection_1111_index.json       # Master 1,111-token supply index & rarity breakdown
     ├── SURREAL_FUDS_1111_SHOWCASE_24.png # 24-mint museum showcase contact sheet

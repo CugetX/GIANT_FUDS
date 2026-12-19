@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0135",
   "edition": 135,
-  "dna": "S04-E04-M01-O00-SP06-T04-K00-A08-P02-BG14",
+  "dna": "S04-E04-M02-O00-SP06-T04-K00-A08-P02-BG14",
   "rarity_tier": "RARE",
   "rarity_score": 820,
   "image": "ipfs://SURREAL_FUDS_V3/0135.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",

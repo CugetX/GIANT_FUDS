@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0286",
   "edition": 286,
-  "dna": "S19-E00-M03-O03-SP08-T06-K03-A05-P09-BG24",
+  "dna": "S19-E00-M08-O03-SP08-T06-K03-A05-P09-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1245,
+  "rarity_score": 1360,
   "image": "ipfs://SURREAL_FUDS_V3/0286.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Iced-Out VVS Diamond Grill"
     },
     {
       "trait_type": "Outfit",

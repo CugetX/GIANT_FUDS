@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0382",
   "edition": 382,
-  "dna": "S19-E11-M08-O06-SP05-T00-K07-A03-P04-BG25",
+  "dna": "S08-E16-M01-O04-SP05-T10-K07-A04-P03-BG10",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1750,
+  "rarity_score": 1705,
   "image": "ipfs://SURREAL_FUDS_V3/0382.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sherwood 24K Monocle & Skull"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0937",
   "edition": 937,
-  "dna": "S14-E16-M04-O00-SP05-T08-K07-A02-P09-BG17",
+  "dna": "S14-E16-M16-O00-SP05-T08-K07-A02-P09-BG17",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1635,
+  "rarity_score": 1715,
   "image": "ipfs://SURREAL_FUDS_V3/0937.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",

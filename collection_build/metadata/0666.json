@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0666",
   "edition": 666,
-  "dna": "S05-E11-M08-O10-SP05-T02-K06-A10-P13-BG19",
+  "dna": "S05-E11-M15-O10-SP05-T02-K06-A10-P13-BG19",
   "rarity_tier": "MYTHIC",
-  "rarity_score": 2250,
+  "rarity_score": 2135,
   "image": "ipfs://SURREAL_FUDS_V3/0666.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0542",
   "edition": 542,
-  "dna": "S09-E01-M05-O05-SP08-T10-K04-A03-P11-BG17",
+  "dna": "S09-E01-M17-O05-SP08-T10-K04-A03-P11-BG17",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1935,
+  "rarity_score": 1855,
   "image": "ipfs://SURREAL_FUDS_V3/0542.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",

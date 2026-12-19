@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0878",
   "edition": 878,
-  "dna": "S20-E21-M04-O00-SP03-T00-K04-A05-P01-BG18",
+  "dna": "S20-E21-M14-O00-SP03-T00-K04-A05-P01-BG18",
   "rarity_tier": "RARE",
-  "rarity_score": 885,
+  "rarity_score": 965,
   "image": "ipfs://SURREAL_FUDS_V3/0878.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",

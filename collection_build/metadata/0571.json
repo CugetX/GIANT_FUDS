@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0571",
   "edition": 571,
-  "dna": "S14-E13-M08-O03-SP07-T10-K07-A00-P07-BG17",
+  "dna": "S14-E13-M21-O03-SP07-T10-K07-A00-P07-BG17",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1510,
+  "rarity_score": 1265,
   "image": "ipfs://SURREAL_FUDS_V3/0571.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",

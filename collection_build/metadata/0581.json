@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0581",
   "edition": 581,
-  "dna": "S18-E18-M02-O03-SP00-T00-K03-A07-P01-BG20",
+  "dna": "S18-E18-M03-O03-SP00-T00-K03-A07-P01-BG20",
   "rarity_tier": "RARE",
-  "rarity_score": 820,
+  "rarity_score": 950,
   "image": "ipfs://SURREAL_FUDS_V3/0581.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",

@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0368",
   "edition": 368,
-  "dna": "S17-E08-M04-O02-SP02-T08-K05-A06-P02-BG11",
+  "dna": "S20-E18-M04-O00-SP03-T05-K03-A04-P02-BG10",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1250,
+  "rarity_score": 1410,
   "image": "ipfs://SURREAL_FUDS_V3/0368.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
@@ -20,23 +20,23 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Dalí Clock & Magritte Dome"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,7 +44,7 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",

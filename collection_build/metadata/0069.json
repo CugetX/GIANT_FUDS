@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0069",
   "edition": 69,
-  "dna": "S04-E10-M04-O05-SP01-T07-K05-A10-P13-BG21",
+  "dna": "S04-E10-M08-O05-SP01-T07-K05-A10-P13-BG21",
   "rarity_tier": "MYTHIC",
-  "rarity_score": 2365,
+  "rarity_score": 2560,
   "image": "ipfs://SURREAL_FUDS_V3/0069.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Iced-Out VVS Diamond Grill"
     },
     {
       "trait_type": "Outfit",

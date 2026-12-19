@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0377",
   "edition": 377,
-  "dna": "S19-E19-M05-O04-SP04-T00-K00-A07-P05-BG23",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1195,
+  "dna": "S19-E07-M20-O01-SP03-T06-K02-A07-P08-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1300,
   "image": "ipfs://SURREAL_FUDS_V3/0377.png",
   "attributes": [
     {
@@ -12,27 +12,27 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "FUD Pixel-LED Matrix Bar"
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,7 +40,7 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

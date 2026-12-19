@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0046",
   "edition": 46,
-  "dna": "S16-E02-M03-O09-SP06-T00-K04-A05-P09-BG13",
+  "dna": "S16-E02-M10-O09-SP06-T00-K04-A05-P09-BG13",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1230,
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0046.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Fallout Tunnel"
     },
     {
       "trait_type": "Outfit",

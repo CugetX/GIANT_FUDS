@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0277",
   "edition": 277,
-  "dna": "S20-E01-M04-O00-SP00-T11-K04-A06-P07-BG25",
+  "dna": "S20-E01-M15-O00-SP00-T11-K04-A06-P07-BG25",
   "rarity_tier": "RARE",
-  "rarity_score": 820,
+  "rarity_score": 900,
   "image": "ipfs://SURREAL_FUDS_V3/0277.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",

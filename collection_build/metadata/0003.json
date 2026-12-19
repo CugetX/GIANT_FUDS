@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0003",
   "edition": 3,
-  "dna": "S18-E01-M03-O00-SP02-T01-K06-A09-P03-BG08",
+  "dna": "S18-E01-M11-O00-SP02-T01-K06-A09-P03-BG08",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "rarity_score": 1380,
   "image": "ipfs://SURREAL_FUDS_V3/0003.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Atomic Disco Mouth"
     },
     {
       "trait_type": "Outfit",

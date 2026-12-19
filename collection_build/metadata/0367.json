@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0367",
   "edition": 367,
-  "dna": "S01-E04-M06-O02-SP00-T06-K02-A00-P03-BG25",
-  "rarity_tier": "RARE",
-  "rarity_score": 790,
+  "dna": "S04-E19-M11-O02-SP00-T01-K03-A08-P07-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/0367.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Spore Lids"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Atomic Disco Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -28,19 +28,19 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

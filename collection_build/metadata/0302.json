@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0302",
   "edition": 302,
-  "dna": "S18-E22-M09-O02-SP02-T01-K04-A07-P01-BG25",
+  "dna": "S18-E22-M21-O02-SP02-T01-K04-A07-P01-BG25",
   "rarity_tier": "RARE",
-  "rarity_score": 910,
+  "rarity_score": 780,
   "image": "ipfs://SURREAL_FUDS_V3/0302.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Robinhood +4663% LED Ticker"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",

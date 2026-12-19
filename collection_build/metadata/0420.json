@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0420",
   "edition": 420,
-  "dna": "S02-E14-M03-O02-SP07-T11-K02-A10-P06-BG11",
+  "dna": "S02-E14-M05-O02-SP07-T11-K02-A10-P06-BG11",
   "rarity_tier": "MYTHIC",
   "rarity_score": 1975,
   "image": "ipfs://SURREAL_FUDS_V3/0420.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",

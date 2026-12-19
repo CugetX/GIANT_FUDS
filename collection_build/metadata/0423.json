@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0423",
   "edition": 423,
-  "dna": "S14-E20-M05-O01-SP00-T11-K08-A08-P01-BG17",
+  "dna": "S14-E20-M16-O01-SP00-T11-K08-A08-P01-BG17",
   "rarity_tier": "LEGENDARY",
   "rarity_score": 1455,
   "image": "ipfs://SURREAL_FUDS_V3/0423.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",

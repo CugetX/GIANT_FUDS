@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0600",
   "edition": 600,
-  "dna": "S17-E10-M02-O06-SP00-T02-K03-A04-P04-BG18",
+  "dna": "S17-E10-M07-O06-SP00-T02-K03-A04-P04-BG18",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1505,
+  "rarity_score": 1750,
   "image": "ipfs://SURREAL_FUDS_V3/0600.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Cabal NDA Wax Seal"
     },
     {
       "trait_type": "Outfit",

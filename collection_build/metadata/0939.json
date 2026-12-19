@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0939",
   "edition": 939,
-  "dna": "S20-E15-M04-O08-SP00-T04-K07-A01-P03-BG16",
+  "dna": "S20-E15-M13-O08-SP00-T04-K07-A01-P03-BG16",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1295,
+  "rarity_score": 1375,
   "image": "ipfs://SURREAL_FUDS_V3/0939.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",

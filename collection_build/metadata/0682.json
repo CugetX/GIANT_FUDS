@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0682",
   "edition": 682,
-  "dna": "S20-E01-M02-O05-SP03-T03-K08-A08-P04-BG13",
+  "dna": "S20-E01-M08-O05-SP03-T03-K08-A08-P04-BG13",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "rarity_score": 1640,
   "image": "ipfs://SURREAL_FUDS_V3/0682.png",
   "attributes": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Iced-Out VVS Diamond Grill"
     },
     {
       "trait_type": "Outfit",

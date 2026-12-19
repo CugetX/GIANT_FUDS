@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0843",
   "edition": 843,
-  "dna": "S04-E18-M06-O10-SP08-T05-K04-A00-P01-BG14",
+  "dna": "S04-E18-M19-O10-SP08-T05-K04-A00-P01-BG14",
   "rarity_tier": "LEGENDARY",
   "rarity_score": 1230,
   "image": "ipfs://SURREAL_FUDS_V3/0843.png",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
