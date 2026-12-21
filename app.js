@@ -114,7 +114,9 @@
   }
 
   function getSkinTintedAsset(img, skinMeta, isMouth, itemMeta) {
-    if (!img || !skinMeta || !skinMeta.lidTint || (itemMeta && itemMeta.crisp)) return img;
+    // All V3/NB3 32-bit RGBA eyes and mouths are full-color standalone artworks;
+    // never monochrome-tint unless an item explicitly opts in via allowSkinTint.
+    if (!img || !skinMeta || !skinMeta.lidTint || !itemMeta || !itemMeta.allowSkinTint) return img;
     const key = `${img.src}|${skinMeta.id}|${isMouth ? "M" : "E"}`;
     if (tintedCache.has(key)) return tintedCache.get(key);
     const c = document.createElement("canvas");
