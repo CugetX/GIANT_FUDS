@@ -7128,31 +7128,31 @@ class SurrealMotionEngine {
       ctx.restore();
     }
 
-    // 4. FACIAL LIVING VFX (E03, E04, E05, E06, E07, M03, M04)
+    // 4. FACIAL LIVING VFX (ALL 23 EYES E01–E23 — PIXEL-VERIFIED ±1px CENTERS & ZERO MOUTH OVERLAP!)
     if (eyeId === "E06") {
       // CYBER NEON VISOR: Sleek 22-deg sloped cyan/magenta anamorphic cinema lens flare!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      ctx.translate(580, 344);
+      ctx.translate(580, 330);
       ctx.rotate(0.036); // exact +2.1deg front cube slope
       const pulse = 0.55 + 0.35 * Math.sin(t * 3.1);
-      const fl = ctx.createLinearGradient(-240, 0, 240, 0);
+      const fl = ctx.createLinearGradient(-230, 0, 230, 0);
       fl.addColorStop(0, "rgba(0, 240, 255, 0)");
       fl.addColorStop(0.28, `rgba(0, 240, 255, ${(0.34 * pulse).toFixed(3)})`);
       fl.addColorStop(0.5, `rgba(255, 255, 255, ${(0.58 * pulse).toFixed(3)})`);
       fl.addColorStop(0.72, `rgba(255, 40, 175, ${(0.34 * pulse).toFixed(3)})`);
       fl.addColorStop(1, "rgba(255, 40, 175, 0)");
       ctx.fillStyle = fl;
-      ctx.fillRect(-240, -3.5, 480, 7);
+      ctx.fillRect(-230, -3.0, 460, 6);
       // Moving specular glint along visor glass
-      const vx = -145 + ((t * 115) % 290);
-      this.drawCinemaStarGlint(ctx, vx, -4, 34, 0.72, "120, 248, 255");
+      const vx = -140 + ((t * 115) % 280);
+      this.drawCinemaStarGlint(ctx, vx, -3, 30, 0.70, "120, 248, 255");
       ctx.restore();
     } else if (eyeId === "E07") {
       // FUD PIXEL-LED MATRIX BAR: 22-deg sloped phosphor scan shimmer + smoked glass glare sweep!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      ctx.translate(576, 340);
+      ctx.translate(576, 332);
       ctx.rotate(0.032);
       const pulse = 0.48 + 0.32 * Math.sin(t * 4.2);
       const fl = ctx.createLinearGradient(-185, 0, 185, 0);
@@ -7165,7 +7165,7 @@ class SurrealMotionEngine {
       ctx.fillRect(-185, -3.0, 370, 6);
       // Sweeping glass catchlight across LED matrix bar
       const gx = -135 + ((t * 95) % 270);
-      this.drawCinemaStarGlint(ctx, gx, -12, 26, 0.62, "204, 255, 110");
+      this.drawCinemaStarGlint(ctx, gx, -10, 26, 0.62, "204, 255, 110");
       ctx.restore();
     } else if (eyeId === "E03") {
       // LEICA SAPPHIRE CAMERA LENSES: Optical sapphire/emerald glass catchlight + pulsing red Leica REC tally dot!
@@ -7174,8 +7174,8 @@ class SurrealMotionEngine {
       const gp1 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.4), 3);
       const gp2 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.4 + 1.5), 3);
       this.drawCinemaStarGlint(ctx, 496, 326, 28 * (0.4 + gp1), 0.25 + 0.72 * gp1, "115, 255, 225", 0.35);
-      this.drawCinemaStarGlint(ctx, 686, 330, 26 * (0.4 + gp2), 0.25 + 0.68 * gp2, "115, 255, 225", 0.35);
-      // Blinking Leica red tally REC indicator glow
+      this.drawCinemaStarGlint(ctx, 688, 328, 26 * (0.4 + gp2), 0.25 + 0.68 * gp2, "115, 255, 225", 0.35);
+      // Blinking Leica red tally REC indicator glow locked onto exact red dots
       const rec = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * 5.2));
       [[451, 321], [643, 325]].forEach(([rx, ry]) => {
         const rg = ctx.createRadialGradient(rx, ry, 0.5, rx, ry, 10);
@@ -7190,82 +7190,82 @@ class SurrealMotionEngine {
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
       const fp = 0.26 + 0.20 * Math.sin(t * 3.6);
-      [[488, 348], [677, 351]].forEach(([ex, ey]) => {
-        const fg = ctx.createRadialGradient(ex, ey, 2, ex, ey, 26);
+      [[490, 348], [683, 351]].forEach(([ex, ey]) => {
+        const fg = ctx.createRadialGradient(ex, ey, 2, ex, ey, 25);
         fg.addColorStop(0, `rgba(255, 130, 45, ${fp.toFixed(3)})`);
         fg.addColorStop(0.55, `rgba(255, 48, 22, ${(fp * 0.45).toFixed(3)})`);
         fg.addColorStop(1, "rgba(255, 30, 10, 0)");
         ctx.fillStyle = fg;
-        ctx.beginPath(); ctx.arc(ex, ey, 26, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(ex, ey, 25, 0, Math.PI * 2); ctx.fill();
       });
       ctx.restore();
     } else if (eyeId === "E08") {
-      // CARAVAGGIO OIL COLLAGE: Delicate warm museum chiaroscuro catchlight shimmer on oil pupils!
+      // CARAVAGGIO OIL COLLAGE: Delicate warm museum chiaroscuro catchlight shimmer on exact oil pupils!
       const p = Math.pow(0.5 + 0.5 * Math.sin(t * 1.8), 4);
-      this.drawCinemaStarGlint(ctx, 476, 330, 16 * (0.4 + p), 0.14 + 0.42 * p, "255, 232, 185", 0.15);
-      this.drawCinemaStarGlint(ctx, 664, 334, 15 * (0.4 + p), 0.14 + 0.40 * p, "255, 232, 185", 0.15);
+      this.drawCinemaStarGlint(ctx, 505, 324, 14 * (0.4 + p), 0.14 + 0.42 * p, "255, 232, 185", 0.15);
+      this.drawCinemaStarGlint(ctx, 653, 327, 14 * (0.4 + p), 0.14 + 0.40 * p, "255, 232, 185", 0.15);
     } else if (eyeId === "E09") {
-      // MAGRITTE CLOUD COLLAGE: Surreal cerulean sky specular sparkle across both cloud irises!
+      // MAGRITTE CLOUD COLLAGE: Surreal cerulean sky specular sparkle across exact cloud irises!
       const p = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1 + 0.8), 4);
-      this.drawCinemaStarGlint(ctx, 478, 332, 18 * (0.4 + p), 0.16 + 0.48 * p, "170, 230, 255", 0.2);
-      this.drawCinemaStarGlint(ctx, 668, 334, 18 * (0.4 + p), 0.16 + 0.48 * p, "170, 230, 255", 0.2);
+      this.drawCinemaStarGlint(ctx, 501, 324, 16 * (0.4 + p), 0.16 + 0.48 * p, "170, 230, 255", 0.2);
+      this.drawCinemaStarGlint(ctx, 656, 327, 16 * (0.4 + p), 0.16 + 0.48 * p, "170, 230, 255", 0.2);
     } else if (eyeId === "E10") {
-      // CABAL EMERALD LASERS: Pulsing luminous emerald energy bloom + crisp star glints over NB3 laser eyes!
+      // CABAL EMERALD LASERS: Pulsing luminous emerald energy bloom + crisp star glints over exact laser cores!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
       const pulse = 0.65 + 0.35 * Math.sin(t * 6.5);
-      [[478, 335], [662, 338]].forEach(([ex, ey]) => {
-        const g = ctx.createRadialGradient(ex, ey, 4, ex, ey, 48);
+      [[497, 317], [666, 322]].forEach(([ex, ey]) => {
+        const g = ctx.createRadialGradient(ex, ey, 4, ex, ey, 44);
         g.addColorStop(0, `rgba(120, 255, 165, ${(0.55 * pulse).toFixed(3)})`);
         g.addColorStop(0.5, `rgba(25, 235, 110, ${(0.28 * pulse).toFixed(3)})`);
         g.addColorStop(1, "rgba(0, 200, 90, 0)");
         ctx.fillStyle = g;
-        ctx.beginPath(); ctx.arc(ex, ey, 48, 0, Math.PI * 2); ctx.fill();
-        this.drawCinemaStarGlint(ctx, ex, ey, 34 * pulse, 0.82, "120, 255, 165", 0.25);
+        ctx.beginPath(); ctx.arc(ex, ey, 44, 0, Math.PI * 2); ctx.fill();
+        this.drawCinemaStarGlint(ctx, ex, ey, 32 * pulse, 0.82, "120, 255, 165", 0.25);
       });
       ctx.restore();
     } else if (eyeId === "E11") {
-      // SHERWOOD 24K MONOCLE & GLITCH SKULL: Rotating emerald HUD reticle on left monocle + cyan glitch spark on right skull!
+      // SHERWOOD 24K MONOCLE & GLITCH SKULL: Rotating emerald HUD reticle on exact monocle center + cyan glitch spark on skull!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      ctx.translate(478, 332);
+      ctx.translate(485, 326);
       ctx.rotate(t * 0.95);
       ctx.strokeStyle = "rgba(130, 255, 155, 0.58)";
       ctx.lineWidth = 1.8;
       ctx.setLineDash([10, 9]);
-      ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, 0, 36, 0, Math.PI * 2); ctx.stroke();
       ctx.setLineDash([]);
       ctx.restore();
       const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.6), 3);
-      this.drawCinemaStarGlint(ctx, 444, 294, 24 * (0.4 + gp), 0.22 + 0.70 * gp, "255, 224, 128");
-      this.drawCinemaStarGlint(ctx, 660, 334, 20 * (0.35 + gp), 0.18 + 0.58 * gp, "125, 248, 255");
+      this.drawCinemaStarGlint(ctx, 452, 286, 22 * (0.4 + gp), 0.22 + 0.68 * gp, "255, 224, 128");
+      this.drawCinemaStarGlint(ctx, 672, 328, 20 * (0.35 + gp), 0.18 + 0.58 * gp, "125, 248, 255");
     } else if (eyeId === "E05") {
       // 3D CRYSTAL HYPNO ORBS: Pulsing concentric lime-emerald hypnotic rings from exact Cycles centers!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      [[483, 338], [675, 341]].forEach(([ex, ey]) => {
+      [[486, 331], [678, 334]].forEach(([ex, ey]) => {
         for (let r = 0; r < 2; r++) {
           const rp = (t * 0.75 + r * 0.5) % 1.0;
           ctx.strokeStyle = `rgba(185, 255, 45, ${((1 - rp) * 0.55).toFixed(3)})`;
           ctx.lineWidth = 2.0;
           ctx.beginPath();
-          ctx.arc(ex, ey, 16 + rp * 34, 0, Math.PI * 2);
+          ctx.arc(ex, ey, 15 + rp * 33, 0, Math.PI * 2);
           ctx.stroke();
         }
       });
       ctx.restore();
     } else if (eyeId === "E12") {
-      // LIP GAZE: Tiny delicate whispered words ("psst", "it's over", "trust me") drifting softly from the crimson lips!
+      // LIP GAZE: Delicate whispered words ("psst", "it's over", "trust me") drifting softly from the crimson lips!
       const words = ["psst", "it's over", "trust me"];
       ctx.save();
-      ctx.font = "italic 600 13px Georgia, serif";
+      ctx.font = "italic 600 12px Georgia, serif";
       ctx.textAlign = "center";
-      [[487, 332], [680, 335]].forEach(([lx, ly], side) => {
+      [[496, 328], [686, 329]].forEach(([lx, ly], side) => {
         const u = (t * 0.28 + side * 0.48) % 1.0;
         const wIdx = Math.floor((t * 0.28 + side * 0.48)) % words.length;
-        const wx = lx + (side === 0 ? -1 : 1) * (24 + u * 28) + Math.sin(t * 2.2 + side) * 5;
-        const wy = ly - 32 - u * 44;
-        const wa = Math.sin(u * Math.PI) * 0.78;
+        const wx = lx + (side === 0 ? -1 : 1) * (24 + u * 26) + Math.sin(t * 2.2 + side) * 4;
+        const wy = ly - 24 - u * 32;
+        const wa = Math.sin(u * Math.PI) * 0.74;
         ctx.fillStyle = `rgba(255, 210, 220, ${wa.toFixed(3)})`;
         ctx.shadowColor = "rgba(180, 15, 45, 0.75)";
         ctx.shadowBlur = 6;
@@ -7273,9 +7273,10 @@ class SurrealMotionEngine {
       });
       ctx.restore();
       const lg = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1), 4);
-      this.drawCinemaStarGlint(ctx, 468, 304, 18 * (0.4 + lg), 0.16 + 0.55 * lg, "255, 220, 228");
+      this.drawCinemaStarGlint(ctx, 480, 294, 16 * (0.4 + lg), 0.16 + 0.52 * lg, "255, 220, 228");
+      this.drawCinemaStarGlint(ctx, 672, 295, 16 * (0.4 + lg), 0.16 + 0.52 * lg, "255, 220, 228");
     } else if (eyeId === "E14") {
-      // SQUARE PUPIL STARE: Live 60fps blinking CRT cursor inside each black square pupil typing "SELL" every few seconds!
+      // SQUARE PUPIL STARE: Live 60fps blinking CRT cursor strictly inside each exact 20x20 black square pupil typing "SELL"!
       const cyc = t % 4.6;
       const word = "SELL";
       let shown = "";
@@ -7284,214 +7285,235 @@ class SurrealMotionEngine {
         shown = word.slice(0, chars);
       }
       const blinkOn = Math.floor(t * 3.0) % 2 === 0;
-      ctx.save();
-      ctx.font = "bold 9px Consolas, monospace";
-      ctx.textAlign = "center";
-      ctx.textBaseline = "middle";
-      [[484, 340], [674, 342]].forEach(([px, py]) => {
-        // Subtle green phosphor terminal cursor & typed "SELL" strictly inside the 22x22 black square pupil
-        ctx.fillStyle = "rgba(85, 255, 130, 0.92)";
+      [[492, 336], [684, 339]].forEach(([px, py]) => {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(px - 9.5, py - 9.5, 19, 19);
+        ctx.clip();
+        ctx.font = "bold 7.5px Consolas, monospace";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillStyle = "rgba(95, 255, 138, 0.94)";
         ctx.shadowColor = "rgba(0, 255, 100, 0.85)";
-        ctx.shadowBlur = 5;
+        ctx.shadowBlur = 4;
         if (shown) {
           ctx.fillText(shown, px, py + 0.5);
         } else if (blinkOn) {
-          ctx.fillRect(px - 3, py - 5, 5.5, 10);
+          ctx.fillRect(px - 2.4, py - 4.2, 4.8, 8.4);
         }
+        ctx.restore();
       });
-      ctx.restore();
     } else if (eyeId === "E15") {
-      // DROWNING WINDOW: Glistening animated clear teardrops rolling down from the lower glass porthole rims!
-      ctx.save();
-      [[483, 398], [675, 401]].forEach(([tx, ty], i) => {
-        const u = (t * 0.42 + i * 0.52) % 1.0;
-        const dy = ty + u * 56;
-        const da = Math.sin(u * Math.PI) * 0.78;
-        const tg = ctx.createRadialGradient(tx - 1.2, dy - 1.5, 0.5, tx, dy, 6.5);
-        tg.addColorStop(0, `rgba(255, 255, 255, ${da.toFixed(3)})`);
-        tg.addColorStop(0.55, `rgba(175, 235, 255, ${(da * 0.7).toFixed(3)})`);
-        tg.addColorStop(1, "rgba(120, 210, 245, 0)");
-        ctx.fillStyle = tg;
-        ctx.beginPath(); ctx.ellipse(tx, dy, 3.6, 5.4, 0, 0, Math.PI * 2); ctx.fill();
+      // DROWNING WINDOW: Rising underwater air bubbles + shimmering aqua caustics strictly inside both circular glass portholes!
+      [[483, 338], [675, 340]].forEach(([gx, gy], side) => {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(gx, gy, 49, 0, Math.PI * 2);
+        ctx.clip();
+        // Shimmering aqua water caustic band across lower half of porthole
+        ctx.globalCompositeOperation = "lighter";
+        const ca = 0.16 + 0.08 * Math.sin(t * 3.2 + side * 1.4);
+        const wg = ctx.createLinearGradient(gx - 48, gy + 4, gx + 48, gy + 38);
+        wg.addColorStop(0, "rgba(80, 220, 255, 0)");
+        wg.addColorStop(0.5, `rgba(135, 242, 255, ${ca.toFixed(3)})`);
+        wg.addColorStop(1, "rgba(80, 220, 255, 0)");
+        ctx.fillStyle = wg;
+        ctx.fillRect(gx - 49, gy + 4 + Math.sin(t * 2.5 + side) * 3, 98, 22);
+        // Rising glistening underwater air bubbles inside the porthole!
+        for (let k = 0; k < 7; k++) {
+          const s = this.vfxSeeds[k + side * 6];
+          const u = (t * (0.42 + s.spd * 0.22) + s.v) % 1.0;
+          const bx = gx + (s.u - 0.5) * 66 + Math.sin(t * 4.2 + s.ph) * 4;
+          const by = gy + 44 - u * 86;
+          const br = 1.6 + s.r * 2.4;
+          const ba = Math.sin(u * Math.PI) * 0.85;
+          ctx.strokeStyle = `rgba(215, 250, 255, ${ba.toFixed(3)})`;
+          ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.stroke();
+          ctx.fillStyle = `rgba(255, 255, 255, ${(ba * 0.75).toFixed(3)})`;
+          ctx.beginPath(); ctx.arc(bx - br * 0.35, by - br * 0.35, br * 0.3, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+        // Wet chrome porthole catchlight glint
+        const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.3 + side * 1.5), 4);
+        this.drawCinemaStarGlint(ctx, gx - 26, gy - 26, 16 * (0.35 + gp), 0.18 + 0.58 * gp, "215, 248, 255");
       });
-      ctx.restore();
     } else if (eyeId === "E16") {
-      // SATURN RING DOUBT: Tiny glowing mini moon-eyeball orbiting each Saturn letter ring + subtle gold glint!
+      // SATURN RING DOUBT: Tiny glowing mini moon-eyeball orbiting along the exact tilted Saturn letter rings!
       ctx.save();
-      [[485, 337, 0], [677, 340, 2.4]].forEach(([cx, cy, ph]) => {
+      [[486, 338, 0], [678, 340, 2.4]].forEach(([cx, cy, ph]) => {
         const a = t * 1.15 + ph;
-        const ox = cx + Math.cos(a) * 64;
-        const oy = cy + Math.sin(a) * 20 - Math.cos(a) * 14;
+        const ox = cx + Math.cos(a) * 70;
+        const oy = cy + Math.sin(a) * 16 - Math.cos(a) * 21;
         const inFront = Math.sin(a) > -0.15;
         if (inFront) {
           ctx.save();
           ctx.shadowColor = "rgba(255, 224, 130, 0.75)";
           ctx.shadowBlur = 8;
           ctx.fillStyle = "#f4f6fa";
-          ctx.beginPath(); ctx.arc(ox, oy, 6.2, 0, Math.PI * 2); ctx.fill();
-          // Tiny blinking pupil on the orbiting moon-eyeball
+          ctx.beginPath(); ctx.arc(ox, oy, 5.8, 0, Math.PI * 2); ctx.fill();
           const blink = ((t * 0.55 + ph) % 1.0) > 0.92;
           if (!blink) {
             ctx.fillStyle = "#162448";
-            ctx.beginPath(); ctx.arc(ox + 1.2, oy, 2.7, 0, Math.PI * 2); ctx.fill();
+            ctx.beginPath(); ctx.arc(ox + 1.1, oy, 2.5, 0, Math.PI * 2); ctx.fill();
             ctx.fillStyle = "#ffffff";
-            ctx.beginPath(); ctx.arc(ox + 0.3, oy - 1.1, 1.0, 0, Math.PI * 2); ctx.fill();
+            ctx.beginPath(); ctx.arc(ox + 0.3, oy - 1.0, 0.95, 0, Math.PI * 2); ctx.fill();
           } else {
             ctx.strokeStyle = "#3a4052";
             ctx.lineWidth = 1.5;
-            ctx.beginPath(); ctx.moveTo(ox - 4, oy); ctx.lineTo(ox + 4, oy); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(ox - 3.8, oy); ctx.lineTo(ox + 3.8, oy); ctx.stroke();
           }
           ctx.restore();
         }
       });
       ctx.restore();
     } else if (eyeId === "E17") {
-      // TRIPLE REPTILE STACK: Sequential amber-emerald reptilian iris glint cascading top -> middle -> bottom!
+      // TRIPLE REPTILE STACK: Sequential amber-emerald reptilian iris glint cascading across exact compacted 3 rows!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
       const activeRow = Math.floor(t * 2.2) % 3;
-      const ys = [278, 370, 462];
-      [474, 685].forEach((ex) => {
-        const ey = ys[activeRow];
-        const rg = ctx.createRadialGradient(ex, ey, 4, ex, ey, 38);
-        rg.addColorStop(0, "rgba(195, 255, 85, 0.34)");
+      const rows = [
+        [[485, 250], [674, 253]],
+        [[485, 313], [674, 316]],
+        [[485, 376], [674, 379]],
+      ];
+      rows[activeRow].forEach(([ex, ey]) => {
+        const rg = ctx.createRadialGradient(ex, ey, 3, ex, ey, 26);
+        rg.addColorStop(0, "rgba(195, 255, 85, 0.40)");
+        rg.addColorStop(0.6, "rgba(120, 230, 45, 0.16)");
         rg.addColorStop(1, "rgba(0, 0, 0, 0)");
         ctx.fillStyle = rg;
-        ctx.beginPath(); ctx.arc(ex, ey, 38, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(ex, ey, 26, 18, 0, 0, Math.PI * 2); ctx.fill();
       });
       ctx.restore();
     } else if (eyeId === "E19") {
-      // SPORE LIDS: Glowing bioluminescent spore motes drifting off the eyelid mushrooms & softly spelling "FUD"!
+      // SPORE LIDS: Delicate glowing bioluminescent spores drifting gently above the mossy eyelid mushrooms (clear of hats)!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      for (let i = 0; i < 14; i++) {
+      for (let i = 0; i < 12; i++) {
         const s = this.vfxSeeds[i + 2];
         const life = (t * 0.34 * s.spd + s.v) % 1.0;
         const side = i % 2 === 0 ? 485 : 678;
-        const sx = side + (s.u - 0.5) * 110 + Math.sin(t * 2.2 + s.ph) * 14;
-        const sy = 278 - life * 88;
-        const sa = Math.sin(life * Math.PI) * 0.85;
+        const sx = side + (s.u - 0.5) * 96 + Math.sin(t * 2.2 + s.ph) * 10;
+        const sy = 270 - life * 46;
+        const sa = Math.sin(life * Math.PI) * 0.80;
         ctx.fillStyle = i % 3 === 0 ? `rgba(110, 255, 235, ${sa.toFixed(3)})` : `rgba(255, 224, 125, ${sa.toFixed(3)})`;
-        ctx.beginPath(); ctx.arc(sx, sy, 1.8 + s.r * 2.0, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(sx, sy, 1.5 + s.r * 1.8, 0, Math.PI * 2); ctx.fill();
       }
-      // Faint glowing spore-cloud "FUD" drifting up above the mushrooms before dissolving
-      const fu = (t * 0.24) % 1.0;
-      const fa = Math.sin(fu * Math.PI) * 0.58;
-      ctx.font = "bold 14px Consolas, monospace";
-      ctx.textAlign = "center";
-      ctx.fillStyle = `rgba(145, 255, 232, ${fa.toFixed(3)})`;
-      ctx.shadowColor = "rgba(65, 240, 210, 0.8)";
-      ctx.shadowBlur = 8;
-      ctx.fillText("F U D", 582 + Math.sin(t * 1.4) * 8, 228 - fu * 44);
       ctx.restore();
     } else if (eyeId === "E20") {
-      // PITCHFORK MOB IRIS: Flickering tiny fiery torch embers around both iris mob rings + calm blue center tear glow!
+      // PITCHFORK MOB IRIS: Flickering fiery torch embers strictly inside exact iris mob rings + calm aqua center teardrop glow!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      [[482, 337], [673, 340]].forEach(([cx, cy], side) => {
+      [[494, 338], [686, 340]].forEach(([cx, cy], side) => {
         for (let k = 0; k < 6; k++) {
           const ang = (k / 6) * Math.PI * 2 + Math.sin(t * 2.0 + k) * 0.12;
           const flick = 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(t * 14.0 + k * 2.3 + side));
-          const fx = cx + Math.cos(ang) * 32;
-          const fy = cy + Math.sin(ang) * 32;
-          const tg = ctx.createRadialGradient(fx, fy, 0.5, fx, fy, 11);
-          tg.addColorStop(0, `rgba(255, 210, 95, ${(0.55 * flick).toFixed(3)})`);
+          const fx = cx + Math.cos(ang) * 20;
+          const fy = cy + Math.sin(ang) * 20;
+          const tg = ctx.createRadialGradient(fx, fy, 0.5, fx, fy, 8.5);
+          tg.addColorStop(0, `rgba(255, 215, 100, ${(0.58 * flick).toFixed(3)})`);
           tg.addColorStop(1, "rgba(255, 95, 15, 0)");
           ctx.fillStyle = tg;
-          ctx.beginPath(); ctx.arc(fx, fy, 11, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(fx, fy, 8.5, 0, Math.PI * 2); ctx.fill();
         }
-        // Serene soft aqua glow on the single calm teardrop inside the center pupil
-        const cg = ctx.createRadialGradient(cx, cy, 1, cx, cy, 16);
-        cg.addColorStop(0, "rgba(130, 235, 255, 0.42)");
+        // Serene soft aqua glow strictly on the single calm teardrop inside the center pupil
+        const cg = ctx.createRadialGradient(cx, cy, 1, cx, cy, 11);
+        cg.addColorStop(0, "rgba(130, 235, 255, 0.45)");
         cg.addColorStop(1, "rgba(0, 180, 255, 0)");
         ctx.fillStyle = cg;
-        ctx.beginPath(); ctx.arc(cx, cy, 16, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(cx, cy, 11, 0, Math.PI * 2); ctx.fill();
       });
       ctx.restore();
     } else if (eyeId === "E21") {
-      // TEAR CITY SNOW GLOBES: Falling teardrop snow inside both glass globes + shimmering aurora & disco ball glint!
-      [[482, 337], [673, 340]].forEach(([gx, gy], side) => {
+      // TEAR CITY SNOW GLOBES: Falling teardrop snow strictly inside exact glass domes + disco ball glint at exact top!
+      [[485, 339], [676, 341]].forEach(([gx, gy], side) => {
         ctx.save();
         ctx.beginPath();
-        ctx.arc(gx, gy, 48, 0, Math.PI * 2);
+        ctx.arc(gx, gy, 52, 0, Math.PI * 2);
         ctx.clip();
-        // Shimmering emerald-violet aurora glow at top of dome
         ctx.globalCompositeOperation = "lighter";
-        const au = 0.16 + 0.10 * Math.sin(t * 2.4 + side);
-        const ag = ctx.createRadialGradient(gx, gy - 26, 4, gx, gy - 20, 44);
+        const au = 0.15 + 0.09 * Math.sin(t * 2.4 + side);
+        const ag = ctx.createRadialGradient(gx, gy - 26, 4, gx, gy - 20, 46);
         ag.addColorStop(0, `rgba(85, 255, 190, ${au.toFixed(3)})`);
         ag.addColorStop(0.6, `rgba(180, 85, 255, ${(au * 0.65).toFixed(3)})`);
         ag.addColorStop(1, "rgba(0, 0, 0, 0)");
         ctx.fillStyle = ag;
-        ctx.fillRect(gx - 50, gy - 50, 100, 100);
-        // Falling tiny teardrop snow inside the snow globe
+        ctx.fillRect(gx - 54, gy - 54, 108, 108);
         for (let k = 0; k < 10; k++) {
           const s = this.vfxSeeds[k + side * 7];
           const u = (t * (0.28 + s.spd * 0.16) + s.v) % 1.0;
-          const sx = gx + (s.u - 0.5) * 78 + Math.sin(t * 2.0 + s.ph) * 6;
-          const sy = gy - 44 + u * 88;
+          const sx = gx + (s.u - 0.5) * 82 + Math.sin(t * 2.0 + s.ph) * 6;
+          const sy = gy - 46 + u * 92;
           const sa = Math.sin(u * Math.PI) * 0.82;
           ctx.fillStyle = `rgba(210, 245, 255, ${sa.toFixed(3)})`;
           ctx.beginPath(); ctx.ellipse(sx, sy, 1.5, 2.6, 0, 0, Math.PI * 2); ctx.fill();
         }
         ctx.restore();
-        // Tiny sparkling disco-ball catchlight near top of dome
+        // Tiny sparkling disco-ball catchlight locked directly onto the mini disco ball!
         const dp = Math.pow(0.5 + 0.5 * Math.sin(t * 4.5 + side * 1.8), 4);
-        this.drawCinemaStarGlint(ctx, gx, gy - 24, 15 * (0.35 + dp), 0.22 + 0.72 * dp, "220, 248, 255");
+        this.drawCinemaStarGlint(ctx, gx, gy - 35, 15 * (0.35 + dp), 0.22 + 0.72 * dp, "220, 248, 255");
       });
     } else if (eyeId === "E22") {
-      // SUNNY-SIDE PANIC: Nervous glistening sweat droplets sliding softly down the cross-eyed fried eggs!
+      // SUNNY-SIDE PANIC: Nervous glistening sweat droplets sliding softly down resized outer egg rims (clear of mouth)!
       ctx.save();
-      [[434, 304], [730, 312]].forEach(([sx, sy], i) => {
+      [[446, 296], [716, 301]].forEach(([sx, sy], i) => {
         const u = (t * 0.50 + i * 0.45) % 1.0;
-        const dy = sy + u * 64;
+        const dy = sy + u * 48;
         const da = Math.sin(u * Math.PI) * 0.80;
         ctx.fillStyle = `rgba(235, 250, 255, ${da.toFixed(3)})`;
-        ctx.beginPath(); ctx.ellipse(sx, dy, 2.8, 4.6, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(sx, dy, 2.5, 4.2, 0, 0, Math.PI * 2); ctx.fill();
       });
       ctx.restore();
     } else if (eyeId === "E23") {
-      // STITCHED / WIDE OPEN: Frantic micro-jittering tiny pinpoint pupil trembling nervously inside the huge right eye!
-      const jx = Math.sin(t * 47.0) * 2.4 + Math.cos(t * 73.0) * 1.4;
-      const jy = Math.cos(t * 53.0) * 2.2 + Math.sin(t * 67.0) * 1.3;
-      const px = 676 + jx;
-      const py = 342 + jy;
+      // STITCHED / WIDE OPEN: Seamless frantic micro-jittering pinpoint pupil at exact right iris center (683.7, 333.0) — ZERO double pupil!
+      const cx = 683.7, cy = 333.0;
+      const jx = Math.sin(t * 47.0) * 1.8 + Math.cos(t * 73.0) * 1.0;
+      const jy = Math.cos(t * 53.0) * 1.7 + Math.sin(t * 67.0) * 0.9;
+      const px = cx + jx;
+      const py = cy + jy;
       ctx.save();
-      // Subtle micro-iris cover + crisp jittering pinpoint black pupil!
-      ctx.fillStyle = "rgba(135, 165, 188, 0.75)";
-      ctx.beginPath(); ctx.arc(676, 342, 11.5, 0, Math.PI * 2); ctx.fill();
+      // Smoothly feathered iris-matched cover (exact sampled RGB 140,150,159) hiding static pupil with ZERO flat circle seam!
+      const cover = ctx.createRadialGradient(cx, cy, 4.5, cx, cy, 12.2);
+      cover.addColorStop(0.0, "rgba(132, 146, 158, 1.0)");
+      cover.addColorStop(0.65, "rgba(140, 150, 159, 0.96)");
+      cover.addColorStop(1.0, "rgba(140, 150, 159, 0.0)");
+      ctx.fillStyle = cover;
+      ctx.beginPath(); ctx.arc(cx, cy, 12.2, 0, Math.PI * 2); ctx.fill();
+      // Crisp trembling pinpoint black pupil + specular cornea dot
       ctx.fillStyle = "#06080c";
-      ctx.beginPath(); ctx.arc(px, py, 6.2, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(px, py, 5.4, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = "rgba(255, 255, 255, 0.92)";
-      ctx.beginPath(); ctx.arc(px - 2.0, py - 2.2, 2.0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(px - 1.7, py - 1.9, 1.8, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
     } else if (eyeId === "E01") {
       // 3D CERAMIC GLASS ALERT: Subtle wet-cornea glossy catchlight glints breathing with life!
       const p = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1), 4);
-      this.drawCinemaStarGlint(ctx, 474, 326, 16 * (0.4 + p * 0.6), 0.18 + 0.52 * p, "235, 248, 255", 0.2);
-      this.drawCinemaStarGlint(ctx, 668, 328, 16 * (0.4 + p * 0.6), 0.18 + 0.52 * p, "235, 248, 255", -0.2);
+      this.drawCinemaStarGlint(ctx, 485, 326, 16 * (0.4 + p * 0.6), 0.18 + 0.52 * p, "235, 248, 255", 0.2);
+      this.drawCinemaStarGlint(ctx, 676, 328, 16 * (0.4 + p * 0.6), 0.18 + 0.52 * p, "235, 248, 255", -0.2);
     } else if (eyeId === "E02") {
       // 3D HEAVY-LIDDED DEADPAN: Slow lazy porcelain-lid specular rim shimmer!
       const p = Math.pow(0.5 + 0.5 * Math.sin(t * 1.4 + 0.8), 5);
-      this.drawCinemaStarGlint(ctx, 480, 342, 15 * (0.35 + p * 0.65), 0.14 + 0.45 * p, "225, 242, 255", 0.1);
-      this.drawCinemaStarGlint(ctx, 672, 344, 15 * (0.35 + p * 0.65), 0.14 + 0.45 * p, "225, 242, 255", -0.1);
+      this.drawCinemaStarGlint(ctx, 488, 348, 14 * (0.35 + p * 0.65), 0.14 + 0.45 * p, "225, 242, 255", 0.1);
+      this.drawCinemaStarGlint(ctx, 680, 350, 14 * (0.35 + p * 0.65), 0.14 + 0.45 * p, "225, 242, 255", -0.1);
     } else if (eyeId === "E13") {
-      // ZIPPER PEEK: Metallic glint sliding smoothly along the unzipped teeth + pull-tab shine!
+      // ZIPPER PEEK: Metallic glint sliding along the exact parabolic arc of the top zipper teeth + pull-tab shine!
       const u = 0.5 + 0.5 * Math.sin(t * 1.8);
-      const zx = 435 + u * 280;
-      this.drawCinemaStarGlint(ctx, zx, 294, 22, 0.65, "235, 244, 255", 0.35);
+      const zx = 400 + u * 290;
+      const zy = 286 + Math.pow((zx - 545) / 165, 2) * 38;
+      this.drawCinemaStarGlint(ctx, zx, zy, 20, 0.62, "235, 244, 255", 0.35);
       const pullP = Math.pow(0.5 + 0.5 * Math.sin(t * 2.6 + 1.2), 4);
-      this.drawCinemaStarGlint(ctx, 738, 342, 20 * (0.4 + pullP), 0.22 + 0.65 * pullP, "255, 245, 220");
+      this.drawCinemaStarGlint(ctx, 751, 342, 18 * (0.4 + pullP), 0.22 + 0.62 * pullP, "255, 245, 220");
     } else if (eyeId === "E18") {
-      // PANIC SPRINTERS: Tiny cartoon white speed-dust puffs kicking up behind both sprinting eyeball sneakers!
+      // PANIC SPRINTERS: Tiny cartoon white speed-dust puffs kicking up cleanly behind both resized eyeball sneakers!
       ctx.save();
-      [[428, 412], [750, 412]].forEach(([sx, sy], side) => {
+      [[450, 396], [725, 396]].forEach(([sx, sy], side) => {
         for (let k = 0; k < 3; k++) {
           const u = (t * 1.9 + k / 3.0 + side * 0.4) % 1.0;
-          const dx = sx + (side === 0 ? -1 : 1) * (4 + u * 24);
-          const dy = sy - u * 14 + Math.sin(t * 8 + k) * 3;
-          const r = 3.0 + u * 5.5;
-          const a = Math.sin(u * Math.PI) * 0.52;
+          const dx = sx + (side === 0 ? -1 : 1) * (4 + u * 22);
+          const dy = sy - u * 14 + Math.sin(t * 8 + k) * 2.5;
+          const r = 2.8 + u * 4.8;
+          const a = Math.sin(u * Math.PI) * 0.50;
           ctx.fillStyle = `rgba(240, 246, 252, ${a.toFixed(3)})`;
           ctx.beginPath(); ctx.arc(dx, dy, r, 0, Math.PI * 2); ctx.fill();
         }

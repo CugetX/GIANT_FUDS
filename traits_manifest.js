@@ -1,4 +1,4 @@
-window.TRAITS_MANIFEST = {
+window.SURREAL_FUDS_MANIFEST = {
   "collection": "SURREAL FUDS V3",
   "version": "5.7-20-SKINS-24-EYES-PLUS-1OF1",
   "rigMode": "v3",
@@ -1715,191 +1715,191 @@ window.TRAITS_MANIFEST = {
       "rarity": "Common",
       "crisp": true,
       "file": null,
-      "thumb": "traits/v3/thumbs/E00_thumb.png?v=103"
+      "thumb": "traits/v3/thumbs/E00_thumb.png?v=105"
     },
     {
       "id": "E01",
       "name": "3D Ceramic Glass Alert",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E01_pure_alert.png?v=103",
-      "thumb": "traits/v3/thumbs/E01_pure_thumb.png?v=103"
+      "file": "traits/v3/eyes/E01_pure_alert.png?v=105",
+      "thumb": "traits/v3/thumbs/E01_pure_thumb.png?v=105"
     },
     {
       "id": "E02",
       "name": "3D Heavy-Lidded Deadpan",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E02_pure_sleepy.png?v=103",
-      "thumb": "traits/v3/thumbs/E02_pure_thumb.png?v=103"
+      "file": "traits/v3/eyes/E02_pure_sleepy.png?v=105",
+      "thumb": "traits/v3/thumbs/E02_pure_thumb.png?v=105"
     },
     {
       "id": "E03",
       "name": "Leica Sapphire Camera Lenses",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E03_cycles_leica_lenses.png?v=103",
-      "thumb": "traits/v3/thumbs/E03_cycles_leica_thumb.png?v=103"
+      "file": "traits/v3/eyes/E03_cycles_leica_lenses.png?v=105",
+      "thumb": "traits/v3/thumbs/E03_cycles_leica_thumb.png?v=105"
     },
     {
       "id": "E04",
       "name": "3D Obsidian-Brow Furious",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E04_pure_angry.png?v=103",
-      "thumb": "traits/v3/thumbs/E04_pure_thumb.png?v=103"
+      "file": "traits/v3/eyes/E04_pure_angry.png?v=105",
+      "thumb": "traits/v3/thumbs/E04_pure_thumb.png?v=105"
     },
     {
       "id": "E05",
       "name": "3D Crystal Hypno Orbs",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E05_crisp_hypno.png?v=103",
-      "thumb": "traits/v3/thumbs/E05_crisp_thumb.png?v=103"
+      "file": "traits/v3/eyes/E05_crisp_hypno.png?v=105",
+      "thumb": "traits/v3/thumbs/E05_crisp_thumb.png?v=105"
     },
     {
       "id": "E06",
       "name": "Cyber Neon Visor",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E06_crisp_cyber_visor.png?v=103",
-      "thumb": "traits/v3/thumbs/E06_crisp_thumb.png?v=103"
+      "file": "traits/v3/eyes/E06_crisp_cyber_visor.png?v=105",
+      "thumb": "traits/v3/thumbs/E06_crisp_thumb.png?v=105"
     },
     {
       "id": "E07",
       "name": "FUD Pixel-LED Matrix Bar",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E07_cycles_led_matrix.png?v=103",
-      "thumb": "traits/v3/thumbs/E07_cycles_led_thumb.png?v=103"
+      "file": "traits/v3/eyes/E07_cycles_led_matrix.png?v=105",
+      "thumb": "traits/v3/thumbs/E07_cycles_led_thumb.png?v=105"
     },
     {
       "id": "E08",
       "name": "Caravaggio Oil Collage",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E08_caravaggio_oil_eyes.png?v=103",
-      "thumb": "traits/v3/thumbs/E08_thumb.png?v=103"
+      "file": "traits/v3/eyes/E08_caravaggio_oil_eyes.png?v=105",
+      "thumb": "traits/v3/thumbs/E08_thumb.png?v=105"
     },
     {
       "id": "E09",
       "name": "Magritte Cloud Collage",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E09_magritte_cloud_eyes.png?v=103",
-      "thumb": "traits/v3/thumbs/E09_thumb.png?v=103"
+      "file": "traits/v3/eyes/E09_magritte_cloud_eyes.png?v=105",
+      "thumb": "traits/v3/thumbs/E09_thumb.png?v=105"
     },
     {
       "id": "E10",
       "name": "Cabal Emerald Lasers",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E10_cabal_lasers.png?v=103",
-      "thumb": "traits/v3/thumbs/E10_thumb.png?v=103"
+      "file": "traits/v3/eyes/E10_cabal_lasers.png?v=105",
+      "thumb": "traits/v3/thumbs/E10_thumb.png?v=105"
     },
     {
       "id": "E11",
       "name": "Sherwood 24K Monocle & Skull",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E11_sherwood_monocle.png?v=103",
-      "thumb": "traits/v3/thumbs/E11_thumb.png?v=103"
+      "file": "traits/v3/eyes/E11_sherwood_monocle.png?v=105",
+      "thumb": "traits/v3/thumbs/E11_thumb.png?v=105"
     },
     {
       "id": "E12",
       "name": "Lip Gaze",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E12_lip_gaze.png?v=103",
-      "thumb": "traits/v3/thumbs/E12_thumb.png?v=103"
+      "file": "traits/v3/eyes/E12_lip_gaze.png?v=105",
+      "thumb": "traits/v3/thumbs/E12_thumb.png?v=105"
     },
     {
       "id": "E13",
       "name": "Zipper Peek",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E13_zipper_peek.png?v=103",
-      "thumb": "traits/v3/thumbs/E13_thumb.png?v=103"
+      "file": "traits/v3/eyes/E13_zipper_peek.png?v=105",
+      "thumb": "traits/v3/thumbs/E13_thumb.png?v=105"
     },
     {
       "id": "E14",
       "name": "Square Pupil Stare",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E14_square_pupil.png?v=103",
-      "thumb": "traits/v3/thumbs/E14_thumb.png?v=103"
+      "file": "traits/v3/eyes/E14_square_pupil.png?v=105",
+      "thumb": "traits/v3/thumbs/E14_thumb.png?v=105"
     },
     {
       "id": "E15",
       "name": "Drowning Window",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E15_drowning_window.png?v=103",
-      "thumb": "traits/v3/thumbs/E15_thumb.png?v=103"
+      "file": "traits/v3/eyes/E15_drowning_window.png?v=105",
+      "thumb": "traits/v3/thumbs/E15_thumb.png?v=105"
     },
     {
       "id": "E16",
       "name": "Saturn Ring Doubt",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E16_saturn_ring.png?v=103",
-      "thumb": "traits/v3/thumbs/E16_thumb.png?v=103"
+      "file": "traits/v3/eyes/E16_saturn_ring.png?v=105",
+      "thumb": "traits/v3/thumbs/E16_thumb.png?v=105"
     },
     {
       "id": "E17",
       "name": "Triple Reptile Stack",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E17_triple_reptile.png?v=103",
-      "thumb": "traits/v3/thumbs/E17_thumb.png?v=103"
+      "file": "traits/v3/eyes/E17_triple_reptile.png?v=105",
+      "thumb": "traits/v3/thumbs/E17_thumb.png?v=105"
     },
     {
       "id": "E18",
       "name": "Panic Sprinters",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E18_panic_sprinters.png?v=103",
-      "thumb": "traits/v3/thumbs/E18_thumb.png?v=103"
+      "file": "traits/v3/eyes/E18_panic_sprinters.png?v=105",
+      "thumb": "traits/v3/thumbs/E18_thumb.png?v=105"
     },
     {
       "id": "E19",
       "name": "Spore Lids",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E19_spore_lids.png?v=103",
-      "thumb": "traits/v3/thumbs/E19_thumb.png?v=103"
+      "file": "traits/v3/eyes/E19_spore_lids.png?v=105",
+      "thumb": "traits/v3/thumbs/E19_thumb.png?v=105"
     },
     {
       "id": "E20",
       "name": "Pitchfork Mob Iris",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E20_pitchfork_mob.png?v=103",
-      "thumb": "traits/v3/thumbs/E20_thumb.png?v=103"
+      "file": "traits/v3/eyes/E20_pitchfork_mob.png?v=105",
+      "thumb": "traits/v3/thumbs/E20_thumb.png?v=105"
     },
     {
       "id": "E21",
       "name": "Tear City Snow Globes",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E21_tear_city_globes.png?v=103",
-      "thumb": "traits/v3/thumbs/E21_thumb.png?v=103"
+      "file": "traits/v3/eyes/E21_tear_city_globes.png?v=105",
+      "thumb": "traits/v3/thumbs/E21_thumb.png?v=105"
     },
     {
       "id": "E22",
       "name": "Sunny-Side Panic",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E22_sunny_side_panic.png?v=103",
-      "thumb": "traits/v3/thumbs/E22_thumb.png?v=103"
+      "file": "traits/v3/eyes/E22_sunny_side_panic.png?v=105",
+      "thumb": "traits/v3/thumbs/E22_thumb.png?v=105"
     },
     {
       "id": "E23",
       "name": "Stitched / Wide Open",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E23_stitched_wide.png?v=103",
-      "thumb": "traits/v3/thumbs/E23_thumb.png?v=103"
+      "file": "traits/v3/eyes/E23_stitched_wide.png?v=105",
+      "thumb": "traits/v3/thumbs/E23_thumb.png?v=105"
     }
   ],
   "mouths": [
@@ -2318,7 +2318,7 @@ window.TRAITS_MANIFEST = {
     },
     {
       "id": "T05",
-      "name": "Dalí Clock & Magritte Dome",
+      "name": "Dal\u00ed Clock & Magritte Dome",
       "rarity": "Legendary",
       "file": "traits/v3/hats/T05_dali_dome.png?v=103",
       "thumb": "traits/v3/thumbs/T05_thumb.png?v=103"
@@ -2629,109 +2629,109 @@ window.TRAITS_MANIFEST = {
   "backdrops": [
     {
       "id": "BG22",
-      "name": "Sherwood 4663 Circuit × Ruins",
+      "name": "Sherwood 4663 Circuit \u00d7 Ruins",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG22_sherwood_4663_emerald_circuit.png?v=80"
     },
     {
       "id": "BG23",
-      "name": "Cabal Vault × Redacted Alpha",
+      "name": "Cabal Vault \u00d7 Redacted Alpha",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG23_cabal_vault_gold_dossier.png?v=80"
     },
     {
       "id": "BG24",
-      "name": "BUY DISABLED × Baroque Storm",
+      "name": "BUY DISABLED \u00d7 Baroque Storm",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG24_buy_button_removed_halt.png?v=80"
     },
     {
       "id": "BG25",
-      "name": "God-Candle Spire × Cellarius",
+      "name": "God-Candle Spire \u00d7 Cellarius",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG25_god_candle_celestial_moon.png?v=80"
     },
     {
       "id": "BG16",
-      "name": "1-Bit Hokusai × Win95 FUD",
+      "name": "1-Bit Hokusai \u00d7 Win95 FUD",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG16_atkinson_hokusai_win95_fud.png?v=54"
     },
     {
       "id": "BG17",
-      "name": "ASCII Bosch × Bloomberg FUD",
+      "name": "ASCII Bosch \u00d7 Bloomberg FUD",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG17_ascii_bosch_bloomberg_fud.png?v=54"
     },
     {
       "id": "BG18",
-      "name": "BSOD Panic × Bayer Roman Bust",
+      "name": "BSOD Panic \u00d7 Bayer Roman Bust",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG18_bsod_bayer_roman_bust.png?v=54"
     },
     {
       "id": "BG19",
-      "name": "Amber ASCII Cellarius × BIOS",
+      "name": "Amber ASCII Cellarius \u00d7 BIOS",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG19_amber_ascii_cellarius_bios.png?v=54"
     },
     {
       "id": "BG20",
-      "name": "1-Bit Mac OS × Turner Fire",
+      "name": "1-Bit Mac OS \u00d7 Turner Fire",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG20_mac1bit_desktop_turner_fud.png?v=54"
     },
     {
       "id": "BG21",
-      "name": "CGA Bayer Turner × ASCII Rain",
+      "name": "CGA Bayer Turner \u00d7 ASCII Rain",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG21_cga_bayer_turner_ascii_rain.png?v=54"
     },
     {
       "id": "BG08",
-      "name": "Cellarius 1660 × Pixel-Sort",
+      "name": "Cellarius 1660 \u00d7 Pixel-Sort",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG08_cellarius_celestial_glitch.png?v=54"
     },
     {
       "id": "BG09",
-      "name": "Turner 1835 × Bruegel Tear",
+      "name": "Turner 1835 \u00d7 Bruegel Tear",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG09_turner_inferno_collage.png?v=54"
     },
     {
       "id": "BG10",
-      "name": "Hokusai Wave × Acid Riso",
+      "name": "Hokusai Wave \u00d7 Acid Riso",
       "rarity": "Legendary",
       "file": "traits/v3/backdrops/BG10_hokusai_risograph_collage.png?v=54"
     },
     {
       "id": "BG11",
-      "name": "Bosch 1500 × VHS Datamosh",
+      "name": "Bosch 1500 \u00d7 VHS Datamosh",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG11_bosch_vhs_chiaroscuro.png?v=54"
     },
     {
       "id": "BG12",
-      "name": "Piranesi × Roman Bust Dada",
+      "name": "Piranesi \u00d7 Roman Bust Dada",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG12_piranesi_marble_dada.png?v=54"
     },
     {
       "id": "BG13",
-      "name": "Ruisdael Sky × Gold Glitch",
+      "name": "Ruisdael Sky \u00d7 Gold Glitch",
       "rarity": "Rare",
       "file": "traits/v3/backdrops/BG13_ruisdael_golden_sky_glitch.png?v=54"
     },
     {
       "id": "BG14",
-      "name": "Hiroshige Rain × Cyber Noir",
+      "name": "Hiroshige Rain \u00d7 Cyber Noir",
       "rarity": "Epic",
       "file": "traits/v3/backdrops/BG14_hiroshige_neon_rain_noir.png?v=54"
     },
     {
       "id": "BG15",
-      "name": "Editorial Dada × Fog Zine",
+      "name": "Editorial Dada \u00d7 Fog Zine",
       "rarity": "Rare",
       "file": "traits/v3/backdrops/BG15_editorial_dada_fog_collage.png?v=54"
     }
@@ -2814,7 +2814,7 @@ window.TRAITS_MANIFEST = {
     {
       "id": "H01",
       "name": "Carol from HR",
-      "subtitle": "1/1 Mythic Special · Soft-Body Physics & 'NO.' Mug",
+      "subtitle": "1/1 Mythic Special \u00b7 Soft-Body Physics & 'NO.' Mug",
       "rarity": "Mythic",
       "isOneOfOne": true,
       "editionLabel": "1/1 SPECIAL // CAROL FROM HR",
