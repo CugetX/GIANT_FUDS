@@ -1715,191 +1715,191 @@
       "rarity": "Common",
       "crisp": true,
       "file": null,
-      "thumb": "traits/v3/thumbs/E00_thumb.png?v=50"
+      "thumb": "traits/v3/thumbs/E00_thumb.png?v=103"
     },
     {
       "id": "E01",
       "name": "3D Ceramic Glass Alert",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E01_pure_alert.png?v=87",
-      "thumb": "traits/v3/thumbs/E01_pure_thumb.png?v=87"
+      "file": "traits/v3/eyes/E01_pure_alert.png?v=103",
+      "thumb": "traits/v3/thumbs/E01_pure_thumb.png?v=103"
     },
     {
       "id": "E02",
       "name": "3D Heavy-Lidded Deadpan",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E02_pure_sleepy.png?v=87",
-      "thumb": "traits/v3/thumbs/E02_pure_thumb.png?v=87"
+      "file": "traits/v3/eyes/E02_pure_sleepy.png?v=103",
+      "thumb": "traits/v3/thumbs/E02_pure_thumb.png?v=103"
     },
     {
       "id": "E03",
       "name": "Leica Sapphire Camera Lenses",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E03_cycles_leica_lenses.png?v=87",
-      "thumb": "traits/v3/thumbs/E03_cycles_leica_thumb.png?v=87"
+      "file": "traits/v3/eyes/E03_cycles_leica_lenses.png?v=103",
+      "thumb": "traits/v3/thumbs/E03_cycles_leica_thumb.png?v=103"
     },
     {
       "id": "E04",
       "name": "3D Obsidian-Brow Furious",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E04_pure_angry.png?v=87",
-      "thumb": "traits/v3/thumbs/E04_pure_thumb.png?v=87"
+      "file": "traits/v3/eyes/E04_pure_angry.png?v=103",
+      "thumb": "traits/v3/thumbs/E04_pure_thumb.png?v=103"
     },
     {
       "id": "E05",
       "name": "3D Crystal Hypno Orbs",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E05_crisp_hypno.png?v=87",
-      "thumb": "traits/v3/thumbs/E05_crisp_thumb.png?v=87"
+      "file": "traits/v3/eyes/E05_crisp_hypno.png?v=103",
+      "thumb": "traits/v3/thumbs/E05_crisp_thumb.png?v=103"
     },
     {
       "id": "E06",
       "name": "Cyber Neon Visor",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E06_crisp_cyber_visor.png?v=87",
-      "thumb": "traits/v3/thumbs/E06_crisp_thumb.png?v=87"
+      "file": "traits/v3/eyes/E06_crisp_cyber_visor.png?v=103",
+      "thumb": "traits/v3/thumbs/E06_crisp_thumb.png?v=103"
     },
     {
       "id": "E07",
       "name": "FUD Pixel-LED Matrix Bar",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E07_cycles_led_matrix.png?v=87",
-      "thumb": "traits/v3/thumbs/E07_cycles_led_thumb.png?v=87"
+      "file": "traits/v3/eyes/E07_cycles_led_matrix.png?v=103",
+      "thumb": "traits/v3/thumbs/E07_cycles_led_thumb.png?v=103"
     },
     {
       "id": "E08",
       "name": "Caravaggio Oil Collage",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E08_caravaggio_oil_eyes.png?v=85",
-      "thumb": "traits/v3/thumbs/E08_thumb.png?v=85"
+      "file": "traits/v3/eyes/E08_caravaggio_oil_eyes.png?v=103",
+      "thumb": "traits/v3/thumbs/E08_thumb.png?v=103"
     },
     {
       "id": "E09",
       "name": "Magritte Cloud Collage",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E09_magritte_cloud_eyes.png?v=85",
-      "thumb": "traits/v3/thumbs/E09_thumb.png?v=85"
+      "file": "traits/v3/eyes/E09_magritte_cloud_eyes.png?v=103",
+      "thumb": "traits/v3/thumbs/E09_thumb.png?v=103"
     },
     {
       "id": "E10",
       "name": "Cabal Emerald Lasers",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E10_cabal_lasers.png?v=85",
-      "thumb": "traits/v3/thumbs/E10_thumb.png?v=85"
+      "file": "traits/v3/eyes/E10_cabal_lasers.png?v=103",
+      "thumb": "traits/v3/thumbs/E10_thumb.png?v=103"
     },
     {
       "id": "E11",
       "name": "Sherwood 24K Monocle & Skull",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E11_sherwood_monocle.png?v=85",
-      "thumb": "traits/v3/thumbs/E11_thumb.png?v=85"
+      "file": "traits/v3/eyes/E11_sherwood_monocle.png?v=103",
+      "thumb": "traits/v3/thumbs/E11_thumb.png?v=103"
     },
     {
       "id": "E12",
       "name": "Lip Gaze",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E12_lip_gaze.png?v=97",
-      "thumb": "traits/v3/thumbs/E12_thumb.png?v=97"
+      "file": "traits/v3/eyes/E12_lip_gaze.png?v=103",
+      "thumb": "traits/v3/thumbs/E12_thumb.png?v=103"
     },
     {
       "id": "E13",
       "name": "Zipper Peek",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E13_zipper_peek.png?v=97",
-      "thumb": "traits/v3/thumbs/E13_thumb.png?v=97"
+      "file": "traits/v3/eyes/E13_zipper_peek.png?v=103",
+      "thumb": "traits/v3/thumbs/E13_thumb.png?v=103"
     },
     {
       "id": "E14",
       "name": "Square Pupil Stare",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E14_square_pupil.png?v=97",
-      "thumb": "traits/v3/thumbs/E14_thumb.png?v=97"
+      "file": "traits/v3/eyes/E14_square_pupil.png?v=103",
+      "thumb": "traits/v3/thumbs/E14_thumb.png?v=103"
     },
     {
       "id": "E15",
       "name": "Drowning Window",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E15_drowning_window.png?v=97",
-      "thumb": "traits/v3/thumbs/E15_thumb.png?v=97"
+      "file": "traits/v3/eyes/E15_drowning_window.png?v=103",
+      "thumb": "traits/v3/thumbs/E15_thumb.png?v=103"
     },
     {
       "id": "E16",
       "name": "Saturn Ring Doubt",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E16_saturn_ring.png?v=97",
-      "thumb": "traits/v3/thumbs/E16_thumb.png?v=97"
+      "file": "traits/v3/eyes/E16_saturn_ring.png?v=103",
+      "thumb": "traits/v3/thumbs/E16_thumb.png?v=103"
     },
     {
       "id": "E17",
       "name": "Triple Reptile Stack",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E17_triple_reptile.png?v=102",
-      "thumb": "traits/v3/thumbs/E17_thumb.png?v=102"
+      "file": "traits/v3/eyes/E17_triple_reptile.png?v=103",
+      "thumb": "traits/v3/thumbs/E17_thumb.png?v=103"
     },
     {
       "id": "E18",
       "name": "Panic Sprinters",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E18_panic_sprinters.png?v=102",
-      "thumb": "traits/v3/thumbs/E18_thumb.png?v=102"
+      "file": "traits/v3/eyes/E18_panic_sprinters.png?v=103",
+      "thumb": "traits/v3/thumbs/E18_thumb.png?v=103"
     },
     {
       "id": "E19",
       "name": "Spore Lids",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E19_spore_lids.png?v=97",
-      "thumb": "traits/v3/thumbs/E19_thumb.png?v=97"
+      "file": "traits/v3/eyes/E19_spore_lids.png?v=103",
+      "thumb": "traits/v3/thumbs/E19_thumb.png?v=103"
     },
     {
       "id": "E20",
       "name": "Pitchfork Mob Iris",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E20_pitchfork_mob.png?v=97",
-      "thumb": "traits/v3/thumbs/E20_thumb.png?v=97"
+      "file": "traits/v3/eyes/E20_pitchfork_mob.png?v=103",
+      "thumb": "traits/v3/thumbs/E20_thumb.png?v=103"
     },
     {
       "id": "E21",
       "name": "Tear City Snow Globes",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E21_tear_city_globes.png?v=97",
-      "thumb": "traits/v3/thumbs/E21_thumb.png?v=97"
+      "file": "traits/v3/eyes/E21_tear_city_globes.png?v=103",
+      "thumb": "traits/v3/thumbs/E21_thumb.png?v=103"
     },
     {
       "id": "E22",
       "name": "Sunny-Side Panic",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E22_sunny_side_panic.png?v=102",
-      "thumb": "traits/v3/thumbs/E22_thumb.png?v=102"
+      "file": "traits/v3/eyes/E22_sunny_side_panic.png?v=103",
+      "thumb": "traits/v3/thumbs/E22_thumb.png?v=103"
     },
     {
       "id": "E23",
       "name": "Stitched / Wide Open",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E23_stitched_wide.png?v=97",
-      "thumb": "traits/v3/thumbs/E23_thumb.png?v=97"
+      "file": "traits/v3/eyes/E23_stitched_wide.png?v=103",
+      "thumb": "traits/v3/thumbs/E23_thumb.png?v=103"
     }
   ],
   "mouths": [
@@ -1909,87 +1909,87 @@
       "rarity": "Common",
       "crisp": true,
       "file": null,
-      "thumb": "traits/v3/thumbs/M00_thumb.png?v=50"
+      "thumb": "traits/v3/thumbs/M00_thumb.png?v=103"
     },
     {
       "id": "M01",
       "name": "OG Snaggletooth",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/mouths/M01_snaggletooth.png?v=85",
-      "thumb": "traits/v3/thumbs/M01_thumb.png?v=85"
+      "file": "traits/v3/mouths/M01_snaggletooth.png?v=103",
+      "thumb": "traits/v3/thumbs/M01_thumb.png?v=103"
     },
     {
       "id": "M02",
       "name": "Deadpan Chrome Bar",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/mouths/M02_deadpan.png?v=85",
-      "thumb": "traits/v3/thumbs/M02_thumb.png?v=85"
+      "file": "traits/v3/mouths/M02_deadpan.png?v=103",
+      "thumb": "traits/v3/thumbs/M02_thumb.png?v=103"
     },
     {
       "id": "M03",
       "name": "24K Molten Gold Grill",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/mouths/M03_gold_grill.png?v=85",
-      "thumb": "traits/v3/thumbs/M03_thumb.png?v=85"
+      "file": "traits/v3/mouths/M03_gold_grill.png?v=103",
+      "thumb": "traits/v3/thumbs/M03_thumb.png?v=103"
     },
     {
       "id": "M04",
       "name": "Lit Stogie Cigar Grin",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/mouths/M04_cig_grin.png?v=85",
-      "thumb": "traits/v3/thumbs/M04_thumb.png?v=85"
+      "file": "traits/v3/mouths/M04_cig_grin.png?v=103",
+      "thumb": "traits/v3/thumbs/M04_thumb.png?v=103"
     },
     {
       "id": "M05",
       "name": "Heavy Chrome Zipper",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/mouths/M05_zipper.png?v=85",
-      "thumb": "traits/v3/thumbs/M05_thumb.png?v=85"
+      "file": "traits/v3/mouths/M05_zipper.png?v=103",
+      "thumb": "traits/v3/thumbs/M05_thumb.png?v=103"
     },
     {
       "id": "M06",
       "name": "Tactical COPIUM Respirator",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/mouths/M06_copium_mask.png?v=85",
-      "thumb": "traits/v3/thumbs/M06_thumb.png?v=85"
+      "file": "traits/v3/mouths/M06_copium_mask.png?v=103",
+      "thumb": "traits/v3/thumbs/M06_thumb.png?v=103"
     },
     {
       "id": "M07",
       "name": "Cabal NDA Wax Seal",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/mouths/M07_cabal_wax_seal.png?v=85",
-      "thumb": "traits/v3/thumbs/M07_thumb.png?v=85"
+      "file": "traits/v3/mouths/M07_cabal_wax_seal.png?v=103",
+      "thumb": "traits/v3/thumbs/M07_thumb.png?v=103"
     },
     {
       "id": "M08",
       "name": "Iced-Out VVS Diamond Grill",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/mouths/M08_diamond_grill.png?v=85",
-      "thumb": "traits/v3/thumbs/M08_thumb.png?v=85"
+      "file": "traits/v3/mouths/M08_diamond_grill.png?v=103",
+      "thumb": "traits/v3/thumbs/M08_thumb.png?v=103"
     },
     {
       "id": "M09",
       "name": "Robinhood +4663% LED Ticker",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/mouths/M09_hood_ticker.png?v=85",
-      "thumb": "traits/v3/thumbs/M09_thumb.png?v=85"
+      "file": "traits/v3/mouths/M09_hood_ticker.png?v=103",
+      "thumb": "traits/v3/thumbs/M09_thumb.png?v=103"
     },
     {
       "id": "M10",
       "name": "Fallout Tunnel",
       "rarity": "Legendary",
       "anim": "V3_M10_FALLOUT",
-      "file": "traits/v3/mouths/M10_fallout_tunnel.png?v=100",
-      "thumb": "traits/v3/thumbs/M10_thumb.png?v=100",
+      "file": "traits/v3/mouths/M10_fallout_tunnel.png?v=103",
+      "thumb": "traits/v3/thumbs/M10_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -1997,8 +1997,8 @@
       "name": "Atomic Disco Mouth",
       "rarity": "Legendary",
       "anim": "V3_M11_DISCO",
-      "file": "traits/v3/mouths/M11_atomic_disco.png?v=100",
-      "thumb": "traits/v3/thumbs/M11_thumb.png?v=100",
+      "file": "traits/v3/mouths/M11_atomic_disco.png?v=103",
+      "thumb": "traits/v3/thumbs/M11_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2006,8 +2006,8 @@
       "name": "Mutant Eye Teeth Maw",
       "rarity": "Legendary",
       "anim": "V3_M12_EYEMAW",
-      "file": "traits/v3/mouths/M12_eye_teeth_maw.png?v=100",
-      "thumb": "traits/v3/thumbs/M12_thumb.png?v=100",
+      "file": "traits/v3/mouths/M12_eye_teeth_maw.png?v=103",
+      "thumb": "traits/v3/thumbs/M12_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2015,8 +2015,8 @@
       "name": "Toxic Tape Ocean",
       "rarity": "Epic",
       "anim": "V3_M13_TAPE",
-      "file": "traits/v3/mouths/M13_toxic_tape_ocean.png?v=100",
-      "thumb": "traits/v3/thumbs/M13_thumb.png?v=100",
+      "file": "traits/v3/mouths/M13_toxic_tape_ocean.png?v=103",
+      "thumb": "traits/v3/thumbs/M13_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2024,8 +2024,8 @@
       "name": "Fly Swarm Eye Mouth",
       "rarity": "Epic",
       "anim": "V3_M14_FLYEYE",
-      "file": "traits/v3/mouths/M14_fly_swarm_eye.png?v=100",
-      "thumb": "traits/v3/thumbs/M14_thumb.png?v=100",
+      "file": "traits/v3/mouths/M14_fly_swarm_eye.png?v=103",
+      "thumb": "traits/v3/thumbs/M14_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2033,8 +2033,8 @@
       "name": "Mutant Hand Escalator",
       "rarity": "Epic",
       "anim": "V3_M15_ESCALATOR",
-      "file": "traits/v3/mouths/M15_mutant_hand_escalator.png?v=102",
-      "thumb": "traits/v3/thumbs/M15_thumb.png?v=102",
+      "file": "traits/v3/mouths/M15_mutant_hand_escalator.png?v=103",
+      "thumb": "traits/v3/thumbs/M15_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2042,8 +2042,8 @@
       "name": "Hazard Megaphone Pile",
       "rarity": "Epic",
       "anim": "V3_M16_MEGAPHONE",
-      "file": "traits/v3/mouths/M16_hazard_megaphone.png?v=100",
-      "thumb": "traits/v3/thumbs/M16_thumb.png?v=100",
+      "file": "traits/v3/mouths/M16_hazard_megaphone.png?v=103",
+      "thumb": "traits/v3/thumbs/M16_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2051,8 +2051,8 @@
       "name": "Out-of-Hope Void",
       "rarity": "Rare",
       "anim": "V3_M17_VOID",
-      "file": "traits/v3/mouths/M17_out_of_hope_void.png?v=100",
-      "thumb": "traits/v3/thumbs/M17_thumb.png?v=100",
+      "file": "traits/v3/mouths/M17_out_of_hope_void.png?v=103",
+      "thumb": "traits/v3/thumbs/M17_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2060,8 +2060,8 @@
       "name": "Rotten Birthday Balloon",
       "rarity": "Rare",
       "anim": "V3_M18_BALLOON",
-      "file": "traits/v3/mouths/M18_rotten_balloon.png?v=100",
-      "thumb": "traits/v3/thumbs/M18_thumb.png?v=100",
+      "file": "traits/v3/mouths/M18_rotten_balloon.png?v=103",
+      "thumb": "traits/v3/thumbs/M18_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2069,8 +2069,8 @@
       "name": "Quarantine Letterbox",
       "rarity": "Rare",
       "anim": "V3_M19_LETTERBOX",
-      "file": "traits/v3/mouths/M19_quarantine_letterbox.png?v=100",
-      "thumb": "traits/v3/thumbs/M19_thumb.png?v=100",
+      "file": "traits/v3/mouths/M19_quarantine_letterbox.png?v=103",
+      "thumb": "traits/v3/thumbs/M19_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2078,8 +2078,8 @@
       "name": "Radioactive Curtain Clam",
       "rarity": "Rare",
       "anim": "V3_M20_CLAM",
-      "file": "traits/v3/mouths/M20_curtain_clam.png?v=100",
-      "thumb": "traits/v3/thumbs/M20_thumb.png?v=100",
+      "file": "traits/v3/mouths/M20_curtain_clam.png?v=103",
+      "thumb": "traits/v3/thumbs/M20_thumb.png?v=103",
       "crisp": true
     },
     {
@@ -2087,8 +2087,8 @@
       "name": "Putrid Pacifier",
       "rarity": "Common",
       "anim": "V3_M21_PACIFIER",
-      "file": "traits/v3/mouths/M21_putrid_pacifier.png?v=100",
-      "thumb": "traits/v3/thumbs/M21_thumb.png?v=100",
+      "file": "traits/v3/mouths/M21_putrid_pacifier.png?v=103",
+      "thumb": "traits/v3/thumbs/M21_thumb.png?v=103",
       "crisp": true
     }
   ],
@@ -2098,97 +2098,97 @@
       "name": "Bare Vinyl",
       "rarity": "Common",
       "parts": null,
-      "thumb": "traits/v3/thumbs/O00_thumb.png?v=50"
+      "thumb": "traits/v3/thumbs/O00_thumb.png?v=103"
     },
     {
       "id": "O01",
       "name": "Wall St Square-Frame Blazer",
       "rarity": "Common",
       "parts": {
-        "torso": "traits/v3/outfits/O01_fud_broker.png?v=86"
+        "torso": "traits/v3/outfits/O01_fud_broker.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O01_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O01_thumb.png?v=103"
     },
     {
       "id": "O02",
       "name": "24K Cuban Chain & Tactical Rig",
       "rarity": "Rare",
       "parts": {
-        "torso": "traits/v3/outfits/O02_cuban_harness.png?v=102"
+        "torso": "traits/v3/outfits/O02_cuban_harness.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O02_thumb.png?v=102"
+      "thumb": "traits/v3/thumbs/O02_thumb.png?v=103"
     },
     {
       "id": "O03",
       "name": "Cyber FUD Caution Vest",
       "rarity": "Rare",
       "parts": {
-        "torso": "traits/v3/outfits/O03_cyber_caution.png?v=86"
+        "torso": "traits/v3/outfits/O03_cyber_caution.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O03_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O03_thumb.png?v=103"
     },
     {
       "id": "O04",
       "name": "1929 Dada Newsprint Trench",
       "rarity": "Epic",
       "parts": {
-        "torso": "traits/v3/outfits/O04_dada_trench.png?v=86"
+        "torso": "traits/v3/outfits/O04_dada_trench.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O04_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O04_thumb.png?v=103"
     },
     {
       "id": "O05",
       "name": "Baroque Louvre Gold Armor",
       "rarity": "Legendary",
       "parts": {
-        "torso": "traits/v3/outfits/O05_baroque_armor.png?v=86"
+        "torso": "traits/v3/outfits/O05_baroque_armor.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O05_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O05_thumb.png?v=103"
     },
     {
       "id": "O06",
       "name": "1984 Mac CRT Chassis",
       "rarity": "Epic",
       "parts": {
-        "torso": "traits/v3/outfits/O06_mac1984_chassis.png?v=86"
+        "torso": "traits/v3/outfits/O06_mac1984_chassis.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O06_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O06_thumb.png?v=103"
     },
     {
       "id": "O07",
       "name": "Wall St Server-Rack Rig",
       "rarity": "Legendary",
       "parts": {
-        "torso": "traits/v3/outfits/O07_wallst_server_rack.png?v=86"
+        "torso": "traits/v3/outfits/O07_wallst_server_rack.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O07_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O07_thumb.png?v=103"
     },
     {
       "id": "O08",
       "name": "Sherwood Outlaw Emerald Tunic",
       "rarity": "Epic",
       "parts": {
-        "torso": "traits/v3/outfits/O08_sherwood_tunic.png?v=86"
+        "torso": "traits/v3/outfits/O08_sherwood_tunic.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O08_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O08_thumb.png?v=103"
     },
     {
       "id": "O09",
       "name": "Cabal Velvet Robe & Gold Chains",
       "rarity": "Legendary",
       "parts": {
-        "torso": "traits/v3/outfits/O09_cabal_robe.png?v=86"
+        "torso": "traits/v3/outfits/O09_cabal_robe.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O09_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O09_thumb.png?v=103"
     },
     {
       "id": "O10",
       "name": "WAGIE Fast-Food Apron (NGMI)",
       "rarity": "Rare",
       "parts": {
-        "torso": "traits/v3/outfits/O10_wagie_apron.png?v=86"
+        "torso": "traits/v3/outfits/O10_wagie_apron.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/O10_thumb.png?v=86"
+      "thumb": "traits/v3/thumbs/O10_thumb.png?v=103"
     }
   ],
   "shoulderpads": [
@@ -2197,87 +2197,87 @@
       "name": "Bare Shoulders",
       "rarity": "Common",
       "parts": null,
-      "thumb": "traits/v3/thumbs/SP00_thumb.png?v=58"
+      "thumb": "traits/v3/thumbs/SP00_thumb.png?v=103"
     },
     {
       "id": "SP01",
       "name": "Baroque 24K Lion Pauldrons",
       "rarity": "Legendary",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP01_baroque_gold_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP01_baroque_gold_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP01_baroque_gold_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP01_baroque_gold_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP01_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP01_thumb.png?v=103"
     },
     {
       "id": "SP02",
       "name": "1984 Mac Cooling Pauldrons",
       "rarity": "Rare",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP02_mac84_cowling_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP02_mac84_cowling_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP02_mac84_cowling_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP02_mac84_cowling_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP02_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP02_thumb.png?v=103"
     },
     {
       "id": "SP03",
       "name": "Cyber FUD Hazard Pauldrons",
       "rarity": "Common",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP03_cyber_hazard_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP03_cyber_hazard_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP03_cyber_hazard_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP03_cyber_hazard_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP03_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP03_thumb.png?v=103"
     },
     {
       "id": "SP04",
       "name": "Wall St Bull-Horn Pauldrons",
       "rarity": "Epic",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP04_bull_horns_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP04_bull_horns_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP04_bull_horns_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP04_bull_horns_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP04_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP04_thumb.png?v=103"
     },
     {
       "id": "SP05",
       "name": "Marble Kintsugi Pauldrons",
       "rarity": "Epic",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP05_marble_kintsugi_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP05_marble_kintsugi_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP05_marble_kintsugi_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP05_marble_kintsugi_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP05_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP05_thumb.png?v=103"
     },
     {
       "id": "SP06",
       "name": "Server Heat-Sink Pauldrons",
       "rarity": "Rare",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP06_server_heatsink_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP06_server_heatsink_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP06_server_heatsink_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP06_server_heatsink_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP06_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP06_thumb.png?v=103"
     },
     {
       "id": "SP07",
       "name": "Cabal All-Seeing Pauldrons",
       "rarity": "Legendary",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP07_cabal_pyramid_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP07_cabal_pyramid_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP07_cabal_pyramid_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP07_cabal_pyramid_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP07_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP07_thumb.png?v=103"
     },
     {
       "id": "SP08",
       "name": "Sherwood Outlaw Pauldrons",
       "rarity": "Epic",
       "parts": {
-        "armL": "traits/v3/shoulderpads/SP08_sherwood_archer_armL.png?v=84",
-        "armR": "traits/v3/shoulderpads/SP08_sherwood_archer_armR.png?v=84"
+        "armL": "traits/v3/shoulderpads/SP08_sherwood_archer_armL.png?v=103",
+        "armR": "traits/v3/shoulderpads/SP08_sherwood_archer_armR.png?v=103"
       },
-      "thumb": "traits/v3/thumbs/SP08_thumb.png?v=84"
+      "thumb": "traits/v3/thumbs/SP08_thumb.png?v=103"
     }
   ],
   "hats": [
@@ -2286,148 +2286,148 @@
       "name": "Bare Head",
       "rarity": "Common",
       "file": null,
-      "thumb": "traits/v3/thumbs/T00_thumb.png?v=50"
+      "thumb": "traits/v3/thumbs/T00_thumb.png?v=103"
     },
     {
       "id": "T01",
       "name": "Magritte Bowler & Apple",
       "rarity": "Rare",
-      "file": "traits/v3/hats/T01_magritte_bowler.png?v=82",
-      "thumb": "traits/v3/thumbs/T01_thumb.png?v=82"
+      "file": "traits/v3/hats/T01_magritte_bowler.png?v=103",
+      "thumb": "traits/v3/thumbs/T01_thumb.png?v=103"
     },
     {
       "id": "T02",
       "name": "Baroque Kintsugi Crown",
       "rarity": "Epic",
-      "file": "traits/v3/hats/T02_baroque_crown.png?v=82",
-      "thumb": "traits/v3/thumbs/T02_thumb.png?v=82"
+      "file": "traits/v3/hats/T02_baroque_crown.png?v=103",
+      "thumb": "traits/v3/thumbs/T02_thumb.png?v=103"
     },
     {
       "id": "T03",
       "name": "Molten 24K Graffiti Crown",
       "rarity": "Legendary",
-      "file": "traits/v3/hats/T03_molten_crown.png?v=82",
-      "thumb": "traits/v3/thumbs/T03_thumb.png?v=82"
+      "file": "traits/v3/hats/T03_molten_crown.png?v=103",
+      "thumb": "traits/v3/thumbs/T03_thumb.png?v=103"
     },
     {
       "id": "T04",
       "name": "Tin-Foil -99% FUD Ticker",
       "rarity": "Common",
-      "file": "traits/v3/hats/T04_tinfoil_fud.png?v=99",
-      "thumb": "traits/v3/thumbs/T04_thumb.png?v=82"
+      "file": "traits/v3/hats/T04_tinfoil_fud.png?v=103",
+      "thumb": "traits/v3/thumbs/T04_thumb.png?v=103"
     },
     {
       "id": "T05",
       "name": "Dalí Clock & Magritte Dome",
       "rarity": "Legendary",
-      "file": "traits/v3/hats/T05_dali_dome.png?v=102",
-      "thumb": "traits/v3/thumbs/T05_thumb.png?v=102"
+      "file": "traits/v3/hats/T05_dali_dome.png?v=103",
+      "thumb": "traits/v3/thumbs/T05_thumb.png?v=103"
     },
     {
       "id": "T06",
       "name": "Retro CRT Rabbit-Ear Halo",
       "rarity": "Rare",
-      "file": "traits/v3/hats/T06_crt_antennas.png?v=102",
-      "thumb": "traits/v3/thumbs/T06_thumb.png?v=102"
+      "file": "traits/v3/hats/T06_crt_antennas.png?v=103",
+      "thumb": "traits/v3/thumbs/T06_thumb.png?v=103"
     },
     {
       "id": "T07",
       "name": "FUD-27 Panoramic Brain Tank",
       "rarity": "Epic",
-      "file": "traits/v3/hats/T07_brain_jar.png?v=82",
-      "thumb": "traits/v3/thumbs/T07_thumb.png?v=82"
+      "file": "traits/v3/hats/T07_brain_jar.png?v=103",
+      "thumb": "traits/v3/thumbs/T07_thumb.png?v=103"
     },
     {
       "id": "T08",
       "name": "Sherwood Outlaw Archer Cap",
       "rarity": "Epic",
-      "file": "traits/v3/hats/T08_sherwood_archer_cap.png?v=82",
-      "thumb": "traits/v3/thumbs/T08_thumb.png?v=82"
+      "file": "traits/v3/hats/T08_sherwood_archer_cap.png?v=103",
+      "thumb": "traits/v3/thumbs/T08_thumb.png?v=103"
     },
     {
       "id": "T09",
       "name": "Cabal All-Seeing Pyramid",
       "rarity": "Legendary",
-      "file": "traits/v3/hats/T09_cabal_pyramid.png?v=82",
-      "thumb": "traits/v3/thumbs/T09_thumb.png?v=82"
+      "file": "traits/v3/hats/T09_cabal_pyramid.png?v=103",
+      "thumb": "traits/v3/thumbs/T09_thumb.png?v=103"
     },
     {
       "id": "T10",
       "name": "WAGIE Apply-Now Fast-Food Cap",
       "rarity": "Rare",
-      "file": "traits/v3/hats/T10_wagie_cap.png?v=82",
-      "thumb": "traits/v3/thumbs/T10_thumb.png?v=82"
+      "file": "traits/v3/hats/T10_wagie_cap.png?v=103",
+      "thumb": "traits/v3/thumbs/T10_thumb.png?v=103"
     },
     {
       "id": "T11",
       "name": "BUY-REMOVED Halt Siren",
       "rarity": "Epic",
-      "file": "traits/v3/hats/T11_halt_siren.png?v=82",
-      "thumb": "traits/v3/thumbs/T11_thumb.png?v=82"
+      "file": "traits/v3/hats/T11_halt_siren.png?v=103",
+      "thumb": "traits/v3/thumbs/T11_thumb.png?v=103"
     },
     {
       "id": "T12",
       "name": "Liquidation Guillotine Frame",
       "rarity": "Legendary",
       "anim": "GUILLOTINE",
-      "file": "traits/v3/hats/T12_liquidation_guillotine.png?v=102",
-      "thumb": "traits/v3/thumbs/T12_thumb.png?v=102"
+      "file": "traits/v3/hats/T12_liquidation_guillotine.png?v=103",
+      "thumb": "traits/v3/thumbs/T12_thumb.png?v=103"
     },
     {
       "id": "T13",
       "name": "Nuclear Cooling Tower Crown",
       "rarity": "Legendary",
       "anim": "COOL_TOWERS",
-      "file": "traits/v3/hats/T13_nuclear_cooling_towers.png?v=102",
-      "thumb": "traits/v3/thumbs/T13_thumb.png?v=102"
+      "file": "traits/v3/hats/T13_nuclear_cooling_towers.png?v=103",
+      "thumb": "traits/v3/thumbs/T13_thumb.png?v=103"
     },
     {
       "id": "T14",
       "name": "Surreal Melt-Candle Chandelier",
       "rarity": "Epic",
       "anim": "CHANDELIER",
-      "file": "traits/v3/hats/T14_melt_chandelier.png?v=102",
-      "thumb": "traits/v3/thumbs/T14_thumb.png?v=102"
+      "file": "traits/v3/hats/T14_melt_chandelier.png?v=103",
+      "thumb": "traits/v3/thumbs/T14_thumb.png?v=103"
     },
     {
       "id": "T15",
       "name": "Cabal Radar Satellite Dish",
       "rarity": "Epic",
       "anim": "CABAL_RADAR",
-      "file": "traits/v3/hats/T15_cabal_radar_dish.png?v=102",
-      "thumb": "traits/v3/thumbs/T15_thumb.png?v=102"
+      "file": "traits/v3/hats/T15_cabal_radar_dish.png?v=103",
+      "thumb": "traits/v3/thumbs/T15_thumb.png?v=103"
     },
     {
       "id": "T16",
       "name": "Biohazard Terrarium Dome",
       "rarity": "Epic",
       "anim": "BIO_DOME",
-      "file": "traits/v3/hats/T16_biohazard_terrarium.png?v=102",
-      "thumb": "traits/v3/thumbs/T16_thumb.png?v=102"
+      "file": "traits/v3/hats/T16_biohazard_terrarium.png?v=103",
+      "thumb": "traits/v3/thumbs/T16_thumb.png?v=103"
     },
     {
       "id": "T17",
       "name": "Dumpster Fire Crown",
       "rarity": "Rare",
       "anim": "DUMPSTER",
-      "file": "traits/v3/hats/T17_dumpster_fire_crown.png?v=102",
-      "thumb": "traits/v3/thumbs/T17_thumb.png?v=102"
+      "file": "traits/v3/hats/T17_dumpster_fire_crown.png?v=103",
+      "thumb": "traits/v3/thumbs/T17_thumb.png?v=103"
     },
     {
       "id": "T18",
       "name": "Paper-Hands Origami Boat",
       "rarity": "Rare",
       "anim": "ORIGAMI",
-      "file": "traits/v3/hats/T18_paperhands_origami.png?v=102",
-      "thumb": "traits/v3/thumbs/T18_thumb.png?v=102"
+      "file": "traits/v3/hats/T18_paperhands_origami.png?v=103",
+      "thumb": "traits/v3/thumbs/T18_thumb.png?v=103"
     },
     {
       "id": "T19",
       "name": "Toxic Slime Halo & Flies",
       "rarity": "Rare",
       "anim": "SLIME_HALO",
-      "file": "traits/v3/hats/T19_toxic_slime_halo.png?v=102",
-      "thumb": "traits/v3/thumbs/T19_thumb.png?v=102"
+      "file": "traits/v3/hats/T19_toxic_slime_halo.png?v=103",
+      "thumb": "traits/v3/thumbs/T19_thumb.png?v=103"
     }
   ],
   "back": [
@@ -2776,6 +2776,38 @@
       "fh": 118,
       "cols": 8,
       "fps": 16.7
+    },
+    "real_fire": {
+      "file": "traits/v3/vfx/T17_real_fire.png?v=103",
+      "frames": 1,
+      "fw": 512,
+      "fh": 512,
+      "cols": 1,
+      "fps": 60
+    },
+    "candle_amber": {
+      "file": "traits/v3/vfx/T14_candle_flame_amber.png?v=103",
+      "frames": 1,
+      "fw": 256,
+      "fh": 256,
+      "cols": 1,
+      "fps": 60
+    },
+    "candle_green": {
+      "file": "traits/v3/vfx/T14_candle_flame_green.png?v=103",
+      "frames": 1,
+      "fw": 256,
+      "fh": 256,
+      "cols": 1,
+      "fps": 60
+    },
+    "blowfly_3d": {
+      "file": "traits/v3/vfx/T19_blowfly_3d.png?v=103",
+      "frames": 1,
+      "fw": 256,
+      "fh": 256,
+      "cols": 1,
+      "fps": 60
     }
   },
   "oneOfOnes": [

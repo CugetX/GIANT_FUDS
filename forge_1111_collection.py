@@ -753,7 +753,22 @@ def render_token_png(token, manifest):
     if mo.get("file"):
         hero.alpha_composite(load_rgba(mo["file"]))
     if t.get("file"):
-        hero.alpha_composite(load_rgba(t["file"]))
+        if t["id"] == "T19":
+            fly_im = load_rgba("traits/v3/vfx/T19_blowfly_3d.png")
+            hero.alpha_composite(fly_im.transpose(Image.Transpose.FLIP_LEFT_RIGHT).resize((72, 72), Image.Resampling.LANCZOS), (685, 32))
+            hero.alpha_composite(load_rgba(t["file"]))
+            hero.alpha_composite(fly_im.resize((88, 88), Image.Resampling.LANCZOS), (255, 62))
+            hero.alpha_composite(fly_im.transpose(Image.Transpose.FLIP_LEFT_RIGHT).resize((92, 92), Image.Resampling.LANCZOS), (512, 86))
+        else:
+            hero.alpha_composite(load_rgba(t["file"]))
+            if t["id"] == "T17":
+                fire_im = load_rgba("traits/v3/vfx/T17_real_fire.png").resize((450, 215), Image.Resampling.LANCZOS)
+                hero.alpha_composite(fire_im, (315, -4))
+            elif t["id"] == "T14":
+                fa = load_rgba("traits/v3/vfx/T14_candle_flame_amber.png")
+                fg = load_rgba("traits/v3/vfx/T14_candle_flame_green.png")
+                for fx, fy, fim, fw, fh in [(356, 102, fa, 66, 92), (584, 86, fg, 72, 102), (772, 118, fa, 64, 90)]:
+                    hero.alpha_composite(fim.resize((fw, fh), Image.Resampling.LANCZOS), (fx - fw // 2, fy - fh + 10))
     hero.alpha_composite(load_rgba(s["rig"]["armL"]))
     if sp.get("parts") and sp["parts"].get("armL"):
         hero.alpha_composite(load_rgba(sp["parts"]["armL"]))

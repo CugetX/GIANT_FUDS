@@ -6353,17 +6353,27 @@ class SurrealMotionEngine {
       ctx.restore();
     } else if (skinId === "S13") {
       if (hatId === "T00") {
+        const pv = state.pvfxSheets || {};
+        const amberImg = pv.candle_amber && pv.candle_amber.img;
+        const flick = 0.85 + 0.18 * Math.sin(t * 14.2) + 0.10 * Math.sin(t * 29.7);
+        const sway = Math.sin(t * 5.0) * 0.22 + Math.sin(t * 11.8) * 0.10;
+        const sy = 0.90 + 0.16 * Math.sin(t * 7.6);
+        const fx = 514 + sway * 14;
+        const fy = 122;
         ctx.save();
         ctx.globalCompositeOperation = "lighter";
-        const flick = 0.85 + 0.18 * Math.sin(t * 14.2) + 0.10 * Math.sin(t * 29.7);
-        const fx = 514 + Math.sin(t * 9.5) * 2.5;
-        const fy = 122;
-        const fg = ctx.createRadialGradient(fx, fy, 4, fx, fy, 92 * flick);
-        fg.addColorStop(0, `rgba(255, 248, 210, ${(0.58 * flick).toFixed(3)})`);
-        fg.addColorStop(0.35, `rgba(255, 175, 52, ${(0.34 * flick).toFixed(3)})`);
+        const fg = ctx.createRadialGradient(fx, fy, 4, fx, fy, 96 * flick);
+        fg.addColorStop(0, `rgba(255, 248, 210, ${(0.52 * flick).toFixed(3)})`);
+        fg.addColorStop(0.35, `rgba(255, 175, 52, ${(0.32 * flick).toFixed(3)})`);
         fg.addColorStop(1, "rgba(255, 95, 10, 0)");
         ctx.fillStyle = fg;
-        ctx.beginPath(); ctx.arc(fx, fy, 92 * flick, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(fx, fy, 96 * flick, 0, Math.PI * 2); ctx.fill();
+        if (amberImg) {
+          ctx.translate(514, 158);
+          ctx.transform(1.0 / Math.sqrt(sy), 0, sway, sy, 0, 0);
+          ctx.globalAlpha = 0.82;
+          ctx.drawImage(amberImg, -46, -112, 92, 118);
+        }
         ctx.restore();
       }
     } else if (skinId === "S14") {
@@ -6918,30 +6928,30 @@ class SurrealMotionEngine {
       this.drawCinemaStarGlint(ctx, sx, sy, 44 * (0.55 + flash * 0.55), 0.88, "255, 70, 75", t * 1.4);
       ctx.restore();
     } else if (hatId === "T12") {
-      // LIQUIDATION GUILLOTINE FRAME: Gleaming angled steel blade specular sweep + red LONG 100x liquidation flash!
+      // LIQUIDATION GUILLOTINE FRAME: Gleaming angled steel blade specular sweep + red LONG 100x brow plaque flash!
       const u = (t * 0.52) % 1.0;
-      const bx = 465 + u * 110;
-      const by = 112 - u * 22;
-      this.drawCinemaStarGlint(ctx, bx, by, 28, Math.sin(u * Math.PI) * 0.88, "230, 248, 255", -0.35);
+      const bx = 435 + u * 165;
+      const by = 112 - u * 18;
+      this.drawCinemaStarGlint(ctx, bx, by, 30, Math.sin(u * Math.PI) * 0.90, "230, 248, 255", -0.35);
       const rp = Math.pow(0.5 + 0.5 * Math.sin(t * 3.4), 5);
-      this.drawCinemaStarGlint(ctx, 526, 168, 18 * (0.35 + rp), 0.20 + 0.72 * rp, "255, 75, 85");
+      this.drawCinemaStarGlint(ctx, 565, 224, 22 * (0.35 + rp), 0.22 + 0.72 * rp, "255, 75, 85");
     } else if (hatId === "T13") {
       // NUCLEAR COOLING TOWERS: Live billowing radioactive neon-green steam plumes rising from BOTH twin stacks!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
       const gp = 0.55 + 0.45 * Math.sin(t * 2.9);
-      [[420, 62], [584, 66]].forEach(([tx, ty], idx) => {
-        const rg = ctx.createRadialGradient(tx, ty, 3, tx, ty, 44);
-        rg.addColorStop(0, `rgba(175, 255, 85, ${(0.45 * gp).toFixed(3)})`);
+      [[422, 66], [622, 68]].forEach(([tx, ty], idx) => {
+        const rg = ctx.createRadialGradient(tx, ty, 4, tx, ty, 52);
+        rg.addColorStop(0, `rgba(175, 255, 85, ${(0.48 * gp).toFixed(3)})`);
         rg.addColorStop(1, "rgba(60, 225, 40, 0)");
         ctx.fillStyle = rg;
-        ctx.beginPath(); ctx.arc(tx, ty, 44, 0, Math.PI * 2); ctx.fill();
-        for (let k = 0; k < 5; k++) {
-          const u = (t * 0.42 + k / 5.0 + idx * 0.23) % 1.0;
-          const sx = tx + Math.sin(t * 2.2 + k * 1.8 + idx) * (6 + u * 18);
-          const sy = Math.max(8, ty - 4 - u * 48);
-          const sr = 8 + u * 20;
-          const sa = Math.sin(u * Math.PI) * 0.24;
+        ctx.beginPath(); ctx.arc(tx, ty, 52, 0, Math.PI * 2); ctx.fill();
+        for (let k = 0; k < 6; k++) {
+          const u = (t * 0.44 + k / 6.0 + idx * 0.23) % 1.0;
+          const sx = tx + Math.sin(t * 2.3 + k * 1.8 + idx) * (7 + u * 22);
+          const sy = Math.max(8, ty - 4 - u * 54);
+          const sr = 10 + u * 24;
+          const sa = Math.sin(u * Math.PI) * 0.26;
           const sg = ctx.createRadialGradient(sx, sy, 1, sx, sy, sr);
           sg.addColorStop(0, `rgba(180, 255, 115, ${sa.toFixed(3)})`);
           sg.addColorStop(1, "rgba(90, 220, 60, 0)");
@@ -6951,119 +6961,166 @@ class SurrealMotionEngine {
       });
       ctx.restore();
     } else if (hatId === "T14") {
-      // SURREAL MELT-CANDLE CHANDELIER: 3 live flickering candle flames (amber sides + eerie green center) + crystal glints!
-      ctx.save();
-      ctx.globalCompositeOperation = "lighter";
-      const flames = [[444, 58, "255, 195, 75"], [525, 38, "145, 255, 80"], [602, 62, "255, 190, 72"]];
-      flames.forEach(([fx, fy, col], i) => {
-        const fl = 0.68 + 0.32 * Math.sin(t * (10.5 + i * 2.3) + i * 1.7);
-        const fg = ctx.createRadialGradient(fx, fy, 1, fx, fy, 24 * fl);
-        fg.addColorStop(0, `rgba(255, 255, 230, ${(0.85 * fl).toFixed(3)})`);
-        fg.addColorStop(0.45, `rgba(${col}, ${(0.55 * fl).toFixed(3)})`);
-        fg.addColorStop(1, `rgba(${col}, 0)`);
+      // SURREAL MELT-CANDLE CHANDELIER: REAL MOVING, SWAYING, DANCING PHOTOGRAPHIC CANDLE FLAMES ON ALL 3 WICKS!
+      const pv = state.pvfxSheets || {};
+      const amberImg = pv.candle_amber && pv.candle_amber.img;
+      const greenImg = pv.candle_green && pv.candle_green.img;
+      const candles = [
+        { x: 356, y: 102, img: amberImg, col: "255, 185, 65", w: 66, h: 92, ph: 0.2, spd: 1.05 },
+        { x: 584, y: 86,  img: greenImg, col: "135, 255, 72", w: 72, h: 102, ph: 2.1, spd: 0.92 },
+        { x: 772, y: 118, img: amberImg, col: "255, 185, 65", w: 64, h: 90, ph: 4.3, spd: 1.15 },
+      ];
+      candles.forEach((c, i) => {
+        // Real organic air-draft candle physics: base stays LOCKED on wick while body & tip bend, sway, stretch, and dance!
+        const sway = Math.sin(t * 5.2 * c.spd + c.ph) * 0.20 + Math.sin(t * 11.4 * c.spd + c.ph * 2.1) * 0.10 + Math.cos(t * 18.7 + i * 3) * 0.05;
+        const stretchY = 0.90 + 0.16 * Math.sin(t * 7.8 * c.spd + c.ph) + 0.08 * Math.sin(t * 16.5 + i);
+        const squashX = 1.0 / Math.sqrt(stretchY);
+        const glow = 0.72 + 0.28 * Math.sin(t * 9.5 + c.ph);
+        // Warm soft ambient halo around the live moving flame
+        ctx.save();
+        ctx.globalCompositeOperation = "lighter";
+        const fg = ctx.createRadialGradient(c.x + sway * 16, c.y - 30, 3, c.x + sway * 16, c.y - 30, 48 * glow);
+        fg.addColorStop(0, `rgba(255, 252, 220, ${(0.42 * glow).toFixed(3)})`);
+        fg.addColorStop(0.45, `rgba(${c.col}, ${(0.28 * glow).toFixed(3)})`);
+        fg.addColorStop(1, `rgba(${c.col}, 0)`);
         ctx.fillStyle = fg;
-        ctx.beginPath(); ctx.arc(fx, fy, 24 * fl, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(c.x + sway * 16, c.y - 30, 48 * glow, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+        // Real photographic flame sprite with affine wind-shear anchored strictly at wick tip!
+        if (c.img) {
+          ctx.save();
+          ctx.translate(c.x, c.y);
+          ctx.transform(squashX, 0, sway, stretchY, 0, 0);
+          ctx.drawImage(c.img, -c.w * 0.5, -c.h + 10, c.w, c.h);
+          ctx.globalCompositeOperation = "lighter";
+          ctx.globalAlpha = 0.58 * glow;
+          ctx.drawImage(c.img, -c.w * 0.5, -c.h + 10, c.w, c.h);
+          ctx.restore();
+        }
       });
-      ctx.restore();
+      // Sparkling Baroque crystal teardrop prisms hanging from brass crown!
       const cp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.8), 4);
-      this.drawCinemaStarGlint(ctx, 419, 146, 18 * (0.35 + cp), 0.22 + 0.72 * cp, "225, 248, 255");
-      this.drawCinemaStarGlint(ctx, 616, 152, 18 * (0.35 + (1 - cp)), 0.22 + 0.72 * (1 - cp), "225, 248, 255");
+      this.drawCinemaStarGlint(ctx, 272, 294, 18 * (0.35 + cp), 0.22 + 0.72 * cp, "225, 248, 255");
+      this.drawCinemaStarGlint(ctx, 816, 298, 18 * (0.35 + (1 - cp)), 0.22 + 0.72 * (1 - cp), "225, 248, 255");
     } else if (hatId === "T15") {
-      // CABAL RADAR SATELLITE DISH: Blinking red spy-beacon + expanding translucent emerald occult signal rings!
+      // CABAL RADAR SATELLITE DISH: Blinking crimson beacon + glowing emerald brow triangle + occult signal rings!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
       const blink = 0.35 + 0.65 * Math.pow(0.5 + 0.5 * Math.sin(t * 5.2), 2);
-      const bg = ctx.createRadialGradient(544, 52, 1, 544, 52, 22);
+      const bg = ctx.createRadialGradient(545, 36, 1, 545, 36, 22);
       bg.addColorStop(0, `rgba(255, 85, 85, ${(0.95 * blink).toFixed(3)})`);
       bg.addColorStop(1, "rgba(255, 20, 40, 0)");
       ctx.fillStyle = bg;
-      ctx.beginPath(); ctx.arc(544, 52, 22, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(545, 36, 22, 0, Math.PI * 2); ctx.fill();
+      // Pulsing emerald occult triangle on front brow
+      const eg = ctx.createRadialGradient(575, 222, 2, 575, 222, 26);
+      eg.addColorStop(0, `rgba(95, 255, 145, ${(0.55 * blink).toFixed(3)})`);
+      eg.addColorStop(1, "rgba(20, 220, 90, 0)");
+      ctx.fillStyle = eg;
+      ctx.beginPath(); ctx.arc(575, 222, 26, 0, Math.PI * 2); ctx.fill();
       for (let i = 0; i < 3; i++) {
         const u = (t * 0.65 + i / 3.0) % 1.0;
-        const rx = 18 + u * 52;
+        const rx = 20 + u * 54;
         const ry = 8 + u * 22;
-        const sa = Math.sin(u * Math.PI) * 0.45;
+        const sa = Math.sin(u * Math.PI) * 0.48;
         ctx.strokeStyle = `rgba(95, 255, 135, ${sa.toFixed(3)})`;
         ctx.lineWidth = 2.0 * (1 - u * 0.5);
         ctx.beginPath();
-        ctx.ellipse(544 + u * 10, Math.max(12, 52 - u * 34), rx, ry, -0.12, 0, Math.PI * 2);
+        ctx.ellipse(545 + u * 12, Math.max(12, 42 - u * 24), rx, ry, -0.14, 0, Math.PI * 2);
         ctx.stroke();
       }
       ctx.restore();
     } else if (hatId === "T16") {
-      // BIOHAZARD TERRARIUM DOME: Floating glowing neon-green fungal spores inside the glass + curved glass glint!
+      // BIOHAZARD TERRARIUM DOME: Floating glowing neon-green & amber fungal spores inside full-width glass dome!
       ctx.save();
       ctx.beginPath();
-      ctx.roundRect(318, 48, 386, 128, 56);
+      ctx.roundRect(245, 68, 540, 146, 68);
       ctx.clip();
       ctx.globalCompositeOperation = "lighter";
-      for (let i = 0; i < 10; i++) {
-        const u = (t * 0.32 + i / 10.0) % 1.0;
-        const sx = 345 + ((i * 39) % 330) + Math.sin(t * 2.4 + i * 1.9) * 14;
-        const sy = 166 - u * 106;
-        const sa = Math.sin(u * Math.PI) * 0.85;
+      for (let i = 0; i < 14; i++) {
+        const u = (t * 0.30 + i / 14.0) % 1.0;
+        const sx = 270 + ((i * 41) % 490) + Math.sin(t * 2.4 + i * 1.9) * 16;
+        const sy = 204 - u * 122;
+        const sa = Math.sin(u * Math.PI) * 0.88;
         ctx.fillStyle = i % 3 === 0 ? `rgba(255, 215, 70, ${sa.toFixed(3)})` : `rgba(145, 255, 85, ${sa.toFixed(3)})`;
-        ctx.beginPath(); ctx.arc(sx, sy, 2.2 + (i % 2), 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(sx, sy, 2.4 + (i % 2), 0, Math.PI * 2); ctx.fill();
       }
       ctx.restore();
       const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1), 4);
-      this.drawCinemaStarGlint(ctx, 412, 74, 24 * (0.35 + gp), 0.20 + 0.65 * gp, "230, 255, 240", 0.2);
+      this.drawCinemaStarGlint(ctx, 382, 92, 26 * (0.35 + gp), 0.22 + 0.68 * gp, "230, 255, 240", 0.2);
     } else if (hatId === "T17") {
-      // DUMPSTER FIRE CROWN: Live roaring fire shimmer + rising glowing orange/gold ember sparks!
+      // DUMPSTER FIRE CROWN: REAL MULTI-LAYERED VOLUMETRIC ROARING FIRE BURNING LIVE OUT OF THE DUMPSTER!
+      const pv = state.pvfxSheets || {};
+      const fireImg = pv.real_fire && pv.real_fire.img;
+      // Warm orange firelight flickering across the charred dumpster rim
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      const fp = 0.65 + 0.35 * Math.sin(t * 11.5);
-      const fg = ctx.createRadialGradient(514, 72, 4, 514, 72, 62 * fp);
-      fg.addColorStop(0, `rgba(255, 235, 130, ${(0.52 * fp).toFixed(3)})`);
-      fg.addColorStop(0.5, `rgba(255, 105, 20, ${(0.34 * fp).toFixed(3)})`);
-      fg.addColorStop(1, "rgba(255, 40, 0, 0)");
+      const fp = 0.72 + 0.28 * Math.sin(t * 11.5) + 0.12 * Math.cos(t * 19.2);
+      const fg = ctx.createRadialGradient(540, 152, 16, 540, 138, 220 * (0.9 + fp * 0.14));
+      fg.addColorStop(0, `rgba(255, 225, 115, ${(0.34 * fp).toFixed(3)})`);
+      fg.addColorStop(0.45, `rgba(255, 102, 18, ${(0.24 * fp).toFixed(3)})`);
+      fg.addColorStop(1, "rgba(255, 36, 0, 0)");
       ctx.fillStyle = fg;
-      ctx.beginPath(); ctx.arc(514, 72, 62 * fp, 0, Math.PI * 2); ctx.fill();
-      for (let i = 0; i < 8; i++) {
-        const u = (t * 0.72 + i / 8.0) % 1.0;
-        const ex = 472 + ((i * 23) % 86) + Math.sin(t * 6.0 + i * 2.1) * 14;
-        const ey = Math.max(8, 86 - u * 68);
-        const ea = Math.sin(u * Math.PI) * 0.92;
-        ctx.fillStyle = `rgba(255, ${185 + (i % 3) * 25}, 65, ${ea.toFixed(3)})`;
-        ctx.beginPath(); ctx.arc(ex, ey, 1.8 + (1 - u) * 2.2, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(540, 145, 235, 120, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      if (fireImg) {
+        // Layer 3 overlapping out-of-phase real volumetric fire plates with organic horizontal wind-shear & height dance!
+        const layers = [
+          { cx: 536, cy: 198, w: 465, h: 215, flip: 1,  spd: 1.0,  ph: 0.0, alpha: 0.94, comp: "source-over" },
+          { cx: 518, cy: 202, w: 410, h: 205, flip: -1, spd: 1.38, ph: 2.1, alpha: 0.72, comp: "lighter" },
+          { cx: 562, cy: 196, w: 350, h: 195, flip: 1,  spd: 1.75, ph: 4.2, alpha: 0.56, comp: "screen" },
+        ];
+        layers.forEach((L, idx) => {
+          const shear = Math.sin(t * 4.8 * L.spd + L.ph) * 0.12 + Math.cos(t * 10.6 * L.spd + idx * 2) * 0.06;
+          const sy = 0.88 + 0.18 * Math.sin(t * 6.9 * L.spd + L.ph) + 0.07 * Math.sin(t * 15.2 + idx);
+          const sx = (0.96 + 0.06 * Math.cos(t * 5.4 * L.spd + L.ph)) * L.flip;
+          ctx.save();
+          ctx.globalCompositeOperation = L.comp;
+          ctx.globalAlpha = L.alpha;
+          ctx.translate(L.cx, L.cy);
+          ctx.transform(sx, 0, shear, sy, 0, 0);
+          ctx.drawImage(fireImg, -L.w * 0.5, -L.h, L.w, L.h);
+          ctx.restore();
+        });
+      }
+      // Rising glowing incandescent ember sparks flying out of the roaring dumpster fire!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = 0; i < 14; i++) {
+        const u = (t * 0.78 + i / 14.0) % 1.0;
+        const ex = 355 + ((i * 37) % 360) + Math.sin(t * 5.8 + i * 2.1) * (14 + u * 26);
+        const ey = Math.max(6, 165 - u * 145);
+        const ea = Math.sin(u * Math.PI) * 0.95;
+        ctx.fillStyle = `rgba(255, ${165 + (i % 4) * 28}, 55, ${ea.toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(ex, ey, 1.8 + (1 - u) * 2.4, 0, Math.PI * 2); ctx.fill();
       }
       ctx.restore();
     } else if (hatId === "T18") {
       // PAPER-HANDS ORIGAMI BOAT: Drifting 1929 newspaper ash motes + crisp pennant flag specular glint!
       ctx.save();
-      for (let i = 0; i < 5; i++) {
-        const u = (t * 0.36 + i / 5.0) % 1.0;
-        const px = 390 + ((i * 64) % 240) + Math.sin(t * 2.6 + i * 1.5) * 18;
-        const py = Math.max(10, 145 - u * 110);
+      for (let i = 0; i < 6; i++) {
+        const u = (t * 0.34 + i / 6.0) % 1.0;
+        const px = 280 + ((i * 88) % 450) + Math.sin(t * 2.6 + i * 1.5) * 20;
+        const py = Math.max(10, 210 - u * 165);
         ctx.fillStyle = `rgba(242, 224, 182, ${(Math.sin(u * Math.PI) * 0.65).toFixed(3)})`;
-        ctx.fillRect(px, py, 3.6, 2.2);
+        ctx.fillRect(px, py, 3.8, 2.2);
       }
       ctx.restore();
       const fp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.7), 4);
-      this.drawCinemaStarGlint(ctx, 536, 48, 22 * (0.35 + fp), 0.20 + 0.68 * fp, "255, 242, 195");
+      this.drawCinemaStarGlint(ctx, 566, 48, 22 * (0.35 + fp), 0.22 + 0.70 * fp, "255, 242, 195");
     } else if (hatId === "T19") {
-      // TOXIC SLIME HALO & FLIES: Glowing falling radioactive slime drips + live orbiting tiny glossy flies!
+      // TOXIC SLIME HALO & FLIES: Animated falling fluorescent green slime drips (big 3D flies orbit in true 3D depth in renderFrameV3!)
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      const drips = [[362, 134], [520, 140], [666, 138]];
+      const drips = [[348, 152], [516, 156], [688, 158]];
       drips.forEach(([dx, dy], i) => {
-        const u = (t * 0.45 + i * 0.33) % 1.0;
-        const y = dy + (u < 0.4 ? u * 12 : 4.8 + Math.pow((u - 0.4) / 0.6, 2) * 30);
-        const a = u < 0.85 ? 0.88 : (1 - u) / 0.15 * 0.88;
+        const u = (t * 0.44 + i * 0.33) % 1.0;
+        const y = dy + (u < 0.42 ? u * 14 : 5.8 + Math.pow((u - 0.42) / 0.58, 2) * 32);
+        const a = u < 0.85 ? 0.90 : (1 - u) / 0.15 * 0.90;
         ctx.fillStyle = `rgba(165, 255, 65, ${a.toFixed(3)})`;
-        ctx.beginPath(); ctx.ellipse(dx, y, 3.0, 4.8, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(dx, y, 3.4, 5.2, 0, 0, Math.PI * 2); ctx.fill();
       });
-      ctx.restore();
-      ctx.save();
-      for (let i = 0; i < 4; i++) {
-        const ang = t * (2.1 + i * 0.35) + i * 1.57;
-        const fx = 514 + Math.cos(ang) * (205 + Math.sin(t * 4 + i) * 12);
-        const fy = 94 + Math.sin(ang) * (34 + Math.cos(t * 5 + i) * 6);
-        ctx.fillStyle = "rgba(18, 20, 18, 0.88)";
-        ctx.beginPath(); ctx.ellipse(fx, fy, 3.2, 2.0, ang, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = "rgba(218, 242, 218, 0.55)";
-        ctx.beginPath(); ctx.ellipse(fx, fy - 2.2, 3.0, 1.1, 0.35, 0, Math.PI * 2); ctx.fill();
-      }
       ctx.restore();
     }
 
@@ -7630,20 +7687,32 @@ class SurrealMotionEngine {
       const sp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.6), 4);
       this.drawCinemaStarGlint(ctx, 694, 492, 18 * (0.35 + sp), 0.18 + 0.62 * sp, "255, 232, 70", 0.2);
     } else if (mouthId === "M18") {
-      // ROTTEN BIRTHDAY BALLOON: Live flickering bright toxic-green candle flame tips!
+      // ROTTEN BIRTHDAY BALLOON: Live swaying & flickering bright toxic-green real candle flames on the teeth!
+      const pv = state.pvfxSheets || {};
+      const greenImg = pv.candle_green && pv.candle_green.img;
+      const candles = [516, 535, 554, 573, 592, 611, 630];
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      const candles = [516, 535, 554, 573, 592, 611, 630];
       for (let i = 0; i < candles.length; i++) {
         const cx = candles[i];
         const cy = 468 + Math.sin(i * 0.8) * 3;
-        const fl = 0.6 + 0.4 * Math.sin(t * (11.0 + i * 1.7) + i * 2.3);
-        const fg = ctx.createRadialGradient(cx, cy - 4, 1, cx, cy - 4, 10 * fl);
-        fg.addColorStop(0, `rgba(235, 255, 195, ${(0.72 * fl).toFixed(3)})`);
-        fg.addColorStop(0.5, `rgba(110, 255, 70, ${(0.46 * fl).toFixed(3)})`);
-        fg.addColorStop(1, "rgba(40, 220, 30, 0)");
-        ctx.fillStyle = fg;
-        ctx.beginPath(); ctx.arc(cx, cy - 4, 10 * fl, 0, Math.PI * 2); ctx.fill();
+        const sway = Math.sin(t * (7.5 + i * 1.1) + i * 2.1) * 0.28;
+        const sy = 0.82 + 0.30 * Math.sin(t * (11.0 + i * 1.7) + i * 2.3);
+        if (greenImg) {
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.transform(1.0, 0, sway, sy, 0, 0);
+          ctx.globalAlpha = 0.85;
+          ctx.drawImage(greenImg, -9, -22, 18, 24);
+          ctx.restore();
+        } else {
+          const fg = ctx.createRadialGradient(cx, cy - 4, 1, cx, cy - 4, 10 * sy);
+          fg.addColorStop(0, "rgba(235, 255, 195, 0.72)");
+          fg.addColorStop(0.5, "rgba(110, 255, 70, 0.46)");
+          fg.addColorStop(1, "rgba(40, 220, 30, 0)");
+          ctx.fillStyle = fg;
+          ctx.beginPath(); ctx.arc(cx, cy - 4, 10 * sy, 0, Math.PI * 2); ctx.fill();
+        }
       }
       ctx.restore();
     } else if (mouthId === "M19") {
@@ -8314,8 +8383,47 @@ class SurrealMotionEngine {
     }
     if (state.hatImg) {
       const hId = (state.hatMeta && state.hatMeta.id) || "";
-      // All Wave 1 NB3 In-Situ Hats (T01-T19) include baked physical contact shadows!
+      // All NB3 In-Situ Hats (T01-T19) sit flush on the full 22° cube roof with clean universal shadows!
       const roofSeated = true;
+      const pv = state.pvfxSheets || {};
+      const blowflyImg = pv.blowfly_3d && pv.blowfly_3d.img;
+
+      // Helper for T19: real big 3D NB3 blowflies orbiting smoothly in TRUE 3D DEPTH (behind & in front of the slime halo!)
+      const t19Flies = (hId === "T19" && blowflyImg) ? [
+        { rx: 238, ry: 42, cy: 96,  spd:  1.45, ph: 0.4, baseSz: 86, bob: 9 },
+        { rx: 214, ry: 34, cy: 108, spd: -1.75, ph: 2.3, baseSz: 78, bob: 7 },
+        { rx: 256, ry: 46, cy: 90,  spd:  1.22, ph: 4.1, baseSz: 82, bob: 10 },
+        { rx: 192, ry: 30, cy: 102, spd: -1.98, ph: 5.5, baseSz: 72, bob: 6 },
+      ].map((f, idx) => {
+        const ang = tFx * f.spd + f.ph;
+        const z = Math.sin(ang); // -1 = far behind halo, +1 = near in front of halo
+        const x = 514 + Math.cos(ang) * f.rx;
+        const y = f.cy + z * f.ry + Math.sin(tFx * 7.2 + idx * 1.9) * f.bob;
+        // Horizontal velocity sign determines facing direction (sprite faces right by default)
+        const vx = -Math.sin(ang) * f.spd;
+        const facing = vx >= 0 ? 1 : -1;
+        const scale = 0.78 + (z + 1) * 0.20;
+        const sz = f.baseSz * scale;
+        const tilt = Math.sin(tFx * 8.5 + idx) * 0.14 + (vx >= 0 ? 0.08 : -0.08);
+        return { x, y, z, sz, facing, tilt, idx };
+      }) : [];
+
+      const drawT19Fly = (f) => {
+        hctx.save();
+        hctx.translate(f.x, f.y);
+        hctx.rotate(f.tilt);
+        // Subtle 60fps wing-buzz vertical flutter!
+        const buzz = 1.0 + 0.045 * Math.sin(tFx * 54 + f.idx * 2.7);
+        hctx.scale(f.facing, buzz);
+        hctx.drawImage(blowflyImg, -f.sz * 0.5, -f.sz * 0.5, f.sz, f.sz);
+        hctx.restore();
+      };
+
+      // PASS 1 (BEHIND HALO): big 3D blowflies on the far arc pass BEHIND the hovering slime halo!
+      if (t19Flies.length) {
+        t19Flies.filter((f) => f.z < 0).forEach(drawT19Fly);
+      }
+
       hctx.save();
       if (state.fxShadow && !roofSeated) {
         hctx.shadowColor = "rgba(0, 0, 0, 0.44)";
@@ -8326,14 +8434,14 @@ class SurrealMotionEngine {
       if (hId === "T19") {
         // Toxic Slime Halo gently levitates above the roof!
         hctx.translate(0, Math.sin(tFx * 2.4) * 4.5);
-      } else if (hId === "T15") {
-        // Cabal Radar Dish gently scans the skies!
-        hctx.translate(526, 168);
-        hctx.rotate(Math.sin(tFx * 1.35) * 0.036);
-        hctx.translate(-526, -168);
       }
       hctx.drawImage(state.hatImg, 0, 0, S, S);
       hctx.restore();
+
+      // PASS 2 (IN FRONT OF HALO): big 3D blowflies on the near arc swoop IN FRONT of the slime halo!
+      if (t19Flies.length) {
+        t19Flies.filter((f) => f.z >= 0).forEach(drawT19Fly);
+      }
     }
     hctx.restore();
 
