@@ -182,10 +182,12 @@ body {
 
 .thumb-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
 }
 .thumb-card {
+  min-width: 0;
+  overflow: hidden;
   background: var(--panel-2);
   border: 1px solid var(--border);
   border-radius: 9px;
