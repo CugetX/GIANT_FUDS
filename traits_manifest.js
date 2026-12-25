@@ -2292,8 +2292,8 @@ window.SURREAL_FUDS_MANIFEST = {
       "id": "T01",
       "name": "Magritte Bowler & Apple",
       "rarity": "Rare",
-      "file": "traits/v3/hats/T01_magritte_bowler.png?v=103",
-      "thumb": "traits/v3/thumbs/T01_thumb.png?v=103"
+      "file": "traits/v3/hats/T01_magritte_bowler.png?v=108",
+      "thumb": "traits/v3/thumbs/T01_thumb.png?v=108"
     },
     {
       "id": "T02",
@@ -2418,8 +2418,8 @@ window.SURREAL_FUDS_MANIFEST = {
       "name": "Paper-Hands Origami Boat",
       "rarity": "Rare",
       "anim": "ORIGAMI",
-      "file": "traits/v3/hats/T18_paperhands_origami.png?v=103",
-      "thumb": "traits/v3/thumbs/T18_thumb.png?v=103"
+      "file": "traits/v3/hats/T18_paperhands_origami.png?v=108",
+      "thumb": "traits/v3/thumbs/T18_thumb.png?v=108"
     },
     {
       "id": "T19",

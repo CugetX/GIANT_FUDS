@@ -6863,9 +6863,23 @@ class SurrealMotionEngine {
       const wp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.2), 4);
       this.drawCinemaStarGlint(ctx, 738, 212, 26 * (0.4 + wp), 0.22 + 0.70 * wp, "255, 232, 148");
     } else if (hatId === "T01") {
-      // MAGRITTE BOWLER: Surreal green apple specular glint (updated roof-seated coords!)
+      // MAGRITTE BOWLER & FLOATING APPLE: Synchronized emerald specular catchlight riding the 60FPS levitating green apple!
+      const appleDy = Math.sin(t * 2.15) * 14.0 + 6.0;
+      const appleDx = Math.cos(t * 1.35) * 4.0;
       const ap = Math.pow(0.5 + 0.5 * Math.sin(t * 2.0), 3);
-      this.drawCinemaStarGlint(ctx, 653, 88, 25 * (0.45 + ap), 0.25 + 0.65 * ap, "170, 255, 110");
+      this.drawCinemaStarGlint(ctx, 704 + appleDx, 55 + appleDy, 24 * (0.42 + ap), 0.24 + 0.66 * ap, "175, 255, 115");
+      // Subtle surreal levitation shimmer motes rising softly beneath the floating apple
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = 0; i < 4; i++) {
+        const u = (t * 0.42 + i * 0.25) % 1.0;
+        const mx = 714 + appleDx * 0.6 + Math.sin(t * 2.5 + i * 1.9) * 20;
+        const my = 166 - u * 44;
+        const ma = Math.sin(u * Math.PI) * 0.48;
+        ctx.fillStyle = `rgba(185, 255, 120, ${ma.toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(mx, my, 1.5 + (1 - u) * 1.2, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
     } else if (hatId === "T02") {
       // BAROQUE LAUREL CROWN: Golden leaf glints
       const bp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.3 + 0.7), 4);
@@ -7101,18 +7115,18 @@ class SurrealMotionEngine {
       }
       ctx.restore();
     } else if (hatId === "T18") {
-      // PAPER-HANDS ORIGAMI BOAT: Drifting 1929 newspaper ash motes + crisp pennant flag specular glint!
+      // PAPER-HANDS ORIGAMI BOAT: Drifting 1929 newspaper ash motes + crisp "SOLD BOTTOM" pennant flag glint!
       ctx.save();
       for (let i = 0; i < 6; i++) {
         const u = (t * 0.34 + i / 6.0) % 1.0;
-        const px = 280 + ((i * 88) % 450) + Math.sin(t * 2.6 + i * 1.5) * 20;
-        const py = Math.max(10, 210 - u * 165);
+        const px = 330 + ((i * 76) % 390) + Math.sin(t * 2.6 + i * 1.5) * 18;
+        const py = Math.max(10, 178 - u * 140);
         ctx.fillStyle = `rgba(242, 224, 182, ${(Math.sin(u * Math.PI) * 0.65).toFixed(3)})`;
         ctx.fillRect(px, py, 3.8, 2.2);
       }
       ctx.restore();
       const fp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.7), 4);
-      this.drawCinemaStarGlint(ctx, 566, 48, 22 * (0.35 + fp), 0.22 + 0.70 * fp, "255, 242, 195");
+      this.drawCinemaStarGlint(ctx, 644, 41, 20 * (0.35 + fp), 0.22 + 0.68 * fp, "255, 242, 195");
     } else if (hatId === "T19") {
       // TOXIC SLIME HALO & FLIES: Animated falling fluorescent green slime drips (big 3D flies orbit in true 3D depth in renderFrameV3!)
       ctx.save();
@@ -8462,11 +8476,53 @@ class SurrealMotionEngine {
         hctx.shadowOffsetX = 3;
         hctx.shadowOffsetY = 8;
       }
-      if (hId === "T19") {
-        // Toxic Slime Halo gently levitates above the roof!
-        hctx.translate(0, Math.sin(tFx * 2.4) * 4.5);
+      if (hId === "T01") {
+        // MAGRITTE BOWLER & LEVITATING APPLE: Bowler sits rock-solid on head while the green apple floats in 60FPS zero-G!
+        const appleDy = Math.sin(tFx * 2.15) * 14.0 + 6.0;
+        const appleDx = Math.cos(tFx * 1.35) * 4.0;
+        const appleRot = Math.sin(tFx * 1.55 + 0.5) * 0.08;
+
+        // 1. Bowler hat (clipped to exclude the isolated apple box x=662..777, y=0..124)
+        hctx.save();
+        hctx.beginPath();
+        hctx.rect(0, 0, S, S);
+        hctx.rect(662, 0, 115, 124);
+        hctx.clip("evenodd");
+        hctx.drawImage(state.hatImg, 0, 0, S, S);
+        hctx.restore();
+
+        // 2. Soft dynamic breathing shadow cast by the floating apple onto the right cube roof!
+        const heightNorm = (appleDy + 8.0) / 28.0; // 0 = highest, 1 = lowest
+        const shRx = 26 + heightNorm * 10;
+        const shRy = 5.5 + heightNorm * 2.5;
+        const shAlpha = 0.14 + heightNorm * 0.18;
+        hctx.save();
+        const sg = hctx.createRadialGradient(714 + appleDx * 0.55, 179, 2, 714 + appleDx * 0.55, 179, shRx);
+        sg.addColorStop(0, `rgba(0, 0, 0, ${shAlpha.toFixed(3)})`);
+        sg.addColorStop(1, "rgba(0, 0, 0, 0)");
+        hctx.fillStyle = sg;
+        hctx.beginPath();
+        hctx.ellipse(714 + appleDx * 0.55, 179, shRx, shRy, 0.06, 0, Math.PI * 2);
+        hctx.fill();
+        hctx.restore();
+
+        // 3. Floating 3D green Magritte apple bobbing & tilting weightlessly in zero-G!
+        hctx.save();
+        hctx.translate(714 + appleDx, 67 + appleDy);
+        hctx.rotate(appleRot);
+        hctx.translate(-714, -67);
+        hctx.beginPath();
+        hctx.rect(662, 0, 115, 124);
+        hctx.clip();
+        hctx.drawImage(state.hatImg, 0, 0, S, S);
+        hctx.restore();
+      } else {
+        if (hId === "T19") {
+          // Toxic Slime Halo gently levitates above the roof!
+          hctx.translate(0, Math.sin(tFx * 2.4) * 4.5);
+        }
+        hctx.drawImage(state.hatImg, 0, 0, S, S);
       }
-      hctx.drawImage(state.hatImg, 0, 0, S, S);
       hctx.restore();
 
       // PASS 2 (IN FRONT OF HALO): big 3D blowflies on the near arc swoop IN FRONT of the slime halo!
