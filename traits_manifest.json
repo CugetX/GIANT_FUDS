@@ -1722,184 +1722,184 @@
       "name": "3D Ceramic Glass Alert",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E01_pure_alert.png?v=105",
-      "thumb": "traits/v3/thumbs/E01_pure_thumb.png?v=105"
+      "file": "traits/v3/eyes/E01_pure_alert.png?v=106",
+      "thumb": "traits/v3/thumbs/E01_pure_thumb.png?v=106"
     },
     {
       "id": "E02",
       "name": "3D Heavy-Lidded Deadpan",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E02_pure_sleepy.png?v=105",
-      "thumb": "traits/v3/thumbs/E02_pure_thumb.png?v=105"
+      "file": "traits/v3/eyes/E02_pure_sleepy.png?v=106",
+      "thumb": "traits/v3/thumbs/E02_pure_thumb.png?v=106"
     },
     {
       "id": "E03",
       "name": "Leica Sapphire Camera Lenses",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E03_cycles_leica_lenses.png?v=105",
-      "thumb": "traits/v3/thumbs/E03_cycles_leica_thumb.png?v=105"
+      "file": "traits/v3/eyes/E03_cycles_leica_lenses.png?v=106",
+      "thumb": "traits/v3/thumbs/E03_cycles_leica_thumb.png?v=106"
     },
     {
       "id": "E04",
       "name": "3D Obsidian-Brow Furious",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E04_pure_angry.png?v=105",
-      "thumb": "traits/v3/thumbs/E04_pure_thumb.png?v=105"
+      "file": "traits/v3/eyes/E04_pure_angry.png?v=106",
+      "thumb": "traits/v3/thumbs/E04_pure_thumb.png?v=106"
     },
     {
       "id": "E05",
       "name": "3D Crystal Hypno Orbs",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E05_crisp_hypno.png?v=105",
-      "thumb": "traits/v3/thumbs/E05_crisp_thumb.png?v=105"
+      "file": "traits/v3/eyes/E05_crisp_hypno.png?v=106",
+      "thumb": "traits/v3/thumbs/E05_crisp_thumb.png?v=106"
     },
     {
       "id": "E06",
       "name": "Cyber Neon Visor",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E06_crisp_cyber_visor.png?v=105",
-      "thumb": "traits/v3/thumbs/E06_crisp_thumb.png?v=105"
+      "file": "traits/v3/eyes/E06_crisp_cyber_visor.png?v=106",
+      "thumb": "traits/v3/thumbs/E06_crisp_thumb.png?v=106"
     },
     {
       "id": "E07",
       "name": "FUD Pixel-LED Matrix Bar",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E07_cycles_led_matrix.png?v=105",
-      "thumb": "traits/v3/thumbs/E07_cycles_led_thumb.png?v=105"
+      "file": "traits/v3/eyes/E07_cycles_led_matrix.png?v=106",
+      "thumb": "traits/v3/thumbs/E07_cycles_led_thumb.png?v=106"
     },
     {
       "id": "E08",
       "name": "Caravaggio Oil Collage",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E08_caravaggio_oil_eyes.png?v=105",
-      "thumb": "traits/v3/thumbs/E08_thumb.png?v=105"
+      "file": "traits/v3/eyes/E08_caravaggio_oil_eyes.png?v=106",
+      "thumb": "traits/v3/thumbs/E08_thumb.png?v=106"
     },
     {
       "id": "E09",
       "name": "Magritte Cloud Collage",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E09_magritte_cloud_eyes.png?v=105",
-      "thumb": "traits/v3/thumbs/E09_thumb.png?v=105"
+      "file": "traits/v3/eyes/E09_magritte_cloud_eyes.png?v=106",
+      "thumb": "traits/v3/thumbs/E09_thumb.png?v=106"
     },
     {
       "id": "E10",
       "name": "Cabal Emerald Lasers",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E10_cabal_lasers.png?v=105",
-      "thumb": "traits/v3/thumbs/E10_thumb.png?v=105"
+      "file": "traits/v3/eyes/E10_cabal_lasers.png?v=106",
+      "thumb": "traits/v3/thumbs/E10_thumb.png?v=106"
     },
     {
       "id": "E11",
       "name": "Sherwood 24K Monocle & Skull",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E11_sherwood_monocle.png?v=105",
-      "thumb": "traits/v3/thumbs/E11_thumb.png?v=105"
+      "file": "traits/v3/eyes/E11_sherwood_monocle.png?v=106",
+      "thumb": "traits/v3/thumbs/E11_thumb.png?v=106"
     },
     {
       "id": "E12",
       "name": "Lip Gaze",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E12_lip_gaze.png?v=105",
-      "thumb": "traits/v3/thumbs/E12_thumb.png?v=105"
+      "file": "traits/v3/eyes/E12_lip_gaze.png?v=106",
+      "thumb": "traits/v3/thumbs/E12_thumb.png?v=106"
     },
     {
       "id": "E13",
       "name": "Zipper Peek",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E13_zipper_peek.png?v=105",
-      "thumb": "traits/v3/thumbs/E13_thumb.png?v=105"
+      "file": "traits/v3/eyes/E13_zipper_peek.png?v=106",
+      "thumb": "traits/v3/thumbs/E13_thumb.png?v=106"
     },
     {
       "id": "E14",
       "name": "Square Pupil Stare",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E14_square_pupil.png?v=105",
-      "thumb": "traits/v3/thumbs/E14_thumb.png?v=105"
+      "file": "traits/v3/eyes/E14_square_pupil.png?v=106",
+      "thumb": "traits/v3/thumbs/E14_thumb.png?v=106"
     },
     {
       "id": "E15",
       "name": "Drowning Window",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E15_drowning_window.png?v=105",
-      "thumb": "traits/v3/thumbs/E15_thumb.png?v=105"
+      "file": "traits/v3/eyes/E15_drowning_window.png?v=106",
+      "thumb": "traits/v3/thumbs/E15_thumb.png?v=106"
     },
     {
       "id": "E16",
       "name": "Saturn Ring Doubt",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E16_saturn_ring.png?v=105",
-      "thumb": "traits/v3/thumbs/E16_thumb.png?v=105"
+      "file": "traits/v3/eyes/E16_saturn_ring.png?v=106",
+      "thumb": "traits/v3/thumbs/E16_thumb.png?v=106"
     },
     {
       "id": "E17",
       "name": "Triple Reptile Stack",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E17_triple_reptile.png?v=105",
-      "thumb": "traits/v3/thumbs/E17_thumb.png?v=105"
+      "file": "traits/v3/eyes/E17_triple_reptile.png?v=106",
+      "thumb": "traits/v3/thumbs/E17_thumb.png?v=106"
     },
     {
       "id": "E18",
       "name": "Panic Sprinters",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E18_panic_sprinters.png?v=105",
-      "thumb": "traits/v3/thumbs/E18_thumb.png?v=105"
+      "file": "traits/v3/eyes/E18_panic_sprinters.png?v=106",
+      "thumb": "traits/v3/thumbs/E18_thumb.png?v=106"
     },
     {
       "id": "E19",
       "name": "Spore Lids",
       "rarity": "Rare",
       "crisp": true,
-      "file": "traits/v3/eyes/E19_spore_lids.png?v=105",
-      "thumb": "traits/v3/thumbs/E19_thumb.png?v=105"
+      "file": "traits/v3/eyes/E19_spore_lids.png?v=106",
+      "thumb": "traits/v3/thumbs/E19_thumb.png?v=106"
     },
     {
       "id": "E20",
       "name": "Pitchfork Mob Iris",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E20_pitchfork_mob.png?v=105",
-      "thumb": "traits/v3/thumbs/E20_thumb.png?v=105"
+      "file": "traits/v3/eyes/E20_pitchfork_mob.png?v=106",
+      "thumb": "traits/v3/thumbs/E20_thumb.png?v=106"
     },
     {
       "id": "E21",
       "name": "Tear City Snow Globes",
       "rarity": "Legendary",
       "crisp": true,
-      "file": "traits/v3/eyes/E21_tear_city_globes.png?v=105",
-      "thumb": "traits/v3/thumbs/E21_thumb.png?v=105"
+      "file": "traits/v3/eyes/E21_tear_city_globes.png?v=106",
+      "thumb": "traits/v3/thumbs/E21_thumb.png?v=106"
     },
     {
       "id": "E22",
       "name": "Sunny-Side Panic",
       "rarity": "Common",
       "crisp": true,
-      "file": "traits/v3/eyes/E22_sunny_side_panic.png?v=105",
-      "thumb": "traits/v3/thumbs/E22_thumb.png?v=105"
+      "file": "traits/v3/eyes/E22_sunny_side_panic.png?v=106",
+      "thumb": "traits/v3/thumbs/E22_thumb.png?v=106"
     },
     {
       "id": "E23",
       "name": "Stitched / Wide Open",
       "rarity": "Epic",
       "crisp": true,
-      "file": "traits/v3/eyes/E23_stitched_wide.png?v=105",
-      "thumb": "traits/v3/thumbs/E23_thumb.png?v=105"
+      "file": "traits/v3/eyes/E23_stitched_wide.png?v=106",
+      "thumb": "traits/v3/thumbs/E23_thumb.png?v=106"
     }
   ],
   "mouths": [
