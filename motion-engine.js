@@ -7225,33 +7225,38 @@ class SurrealMotionEngine {
       });
       ctx.restore();
     } else if (eyeId === "E11") {
-      // SHERWOOD 24K MONOCLE & GLITCH SKULL: Rotating emerald HUD reticle on exact monocle center + cyan glitch spark on skull!
+      // SHERWOOD 24K MONOCLE & GLITCH SKULL: Rotating emerald HUD reticle dead-center on crosshair (493.5, 326.0) in 22° lens plane + cyan glitch spark on skull!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      ctx.translate(485, 326);
+      ctx.translate(493.5, 326.0);
+      ctx.scale(0.95, 1.0); // exact 22° monocle lens plane foreshortening
       ctx.rotate(t * 0.95);
       ctx.strokeStyle = "rgba(130, 255, 155, 0.58)";
       ctx.lineWidth = 1.8;
       ctx.setLineDash([10, 9]);
-      ctx.beginPath(); ctx.arc(0, 0, 36, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, 0, 39, 0, Math.PI * 2); ctx.stroke();
       ctx.setLineDash([]);
       ctx.restore();
       const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.6), 3);
-      this.drawCinemaStarGlint(ctx, 452, 286, 22 * (0.4 + gp), 0.22 + 0.68 * gp, "255, 224, 128");
-      this.drawCinemaStarGlint(ctx, 672, 328, 20 * (0.35 + gp), 0.18 + 0.58 * gp, "125, 248, 255");
+      this.drawCinemaStarGlint(ctx, 454, 286, 22 * (0.4 + gp), 0.22 + 0.68 * gp, "255, 224, 128");
+      this.drawCinemaStarGlint(ctx, 684, 327, 20 * (0.35 + gp), 0.18 + 0.58 * gp, "125, 248, 255");
     } else if (eyeId === "E05") {
-      // 3D CRYSTAL HYPNO ORBS: Pulsing concentric lime-emerald hypnotic rings from exact Cycles centers!
+      // 3D CRYSTAL HYPNO ORBS: Pulsing concentric lime-emerald hypnotic rings from exact spiral centers!
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
-      [[486, 331], [678, 334]].forEach(([ex, ey]) => {
+      [[492, 329], [682, 332]].forEach(([ex, ey]) => {
+        ctx.save();
+        ctx.translate(ex, ey);
+        ctx.scale(0.94, 1.0);
         for (let r = 0; r < 2; r++) {
           const rp = (t * 0.75 + r * 0.5) % 1.0;
           ctx.strokeStyle = `rgba(185, 255, 45, ${((1 - rp) * 0.55).toFixed(3)})`;
           ctx.lineWidth = 2.0;
           ctx.beginPath();
-          ctx.arc(ex, ey, 15 + rp * 33, 0, Math.PI * 2);
+          ctx.arc(0, 0, 14 + rp * 34, 0, Math.PI * 2);
           ctx.stroke();
         }
+        ctx.restore();
       });
       ctx.restore();
     } else if (eyeId === "E12") {
