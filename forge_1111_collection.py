@@ -767,8 +767,8 @@ def render_token_png(token, manifest):
             elif t["id"] == "T14":
                 fa = load_rgba("traits/v3/vfx/T14_candle_flame_amber.png")
                 fg = load_rgba("traits/v3/vfx/T14_candle_flame_green.png")
-                for fx, fy, fim, fw, fh in [(356, 102, fa, 66, 92), (584, 86, fg, 72, 102), (772, 118, fa, 64, 90)]:
-                    hero.alpha_composite(fim.resize((fw, fh), Image.Resampling.LANCZOS), (fx - fw // 2, fy - fh + 10))
+                for fx, fy, fim, fw, fh in [(349, 80, fa, 54, 72), (583, 66, fg, 52, 64), (777, 98, fa, 54, 72)]:
+                    hero.alpha_composite(fim.resize((fw, fh), Image.Resampling.LANCZOS), (fx - fw // 2, fy - fh + 4))
     hero.alpha_composite(load_rgba(s["rig"]["armL"]))
     if sp.get("parts") and sp["parts"].get("armL"):
         hero.alpha_composite(load_rgba(sp["parts"]["armL"]))

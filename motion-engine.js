@@ -6355,26 +6355,30 @@ class SurrealMotionEngine {
       if (hatId === "T00") {
         const pv = state.pvfxSheets || {};
         const amberImg = pv.candle_amber && pv.candle_amber.img;
-        const flick = 0.85 + 0.18 * Math.sin(t * 14.2) + 0.10 * Math.sin(t * 29.7);
-        const sway = Math.sin(t * 5.0) * 0.22 + Math.sin(t * 11.8) * 0.10;
+        const flick = 0.86 + 0.16 * Math.sin(t * 14.2) + 0.08 * Math.sin(t * 29.7);
+        const sway = Math.sin(t * 4.8) * 0.22 + Math.sin(t * 11.4) * 0.10 + Math.cos(t * 18.2) * 0.04;
         const sy = 0.90 + 0.16 * Math.sin(t * 7.6);
-        const fx = 514 + sway * 14;
-        const fy = 122;
+        const fx = 519 + sway * 16;
+        const fy = 114;
         ctx.save();
         ctx.globalCompositeOperation = "lighter";
-        const fg = ctx.createRadialGradient(fx, fy, 4, fx, fy, 96 * flick);
-        fg.addColorStop(0, `rgba(255, 248, 210, ${(0.52 * flick).toFixed(3)})`);
-        fg.addColorStop(0.35, `rgba(255, 175, 52, ${(0.32 * flick).toFixed(3)})`);
+        const fg = ctx.createRadialGradient(fx, fy, 4, fx, fy, 88 * flick);
+        fg.addColorStop(0, `rgba(255, 248, 210, ${(0.48 * flick).toFixed(3)})`);
+        fg.addColorStop(0.38, `rgba(255, 175, 52, ${(0.30 * flick).toFixed(3)})`);
         fg.addColorStop(1, "rgba(255, 95, 10, 0)");
         ctx.fillStyle = fg;
-        ctx.beginPath(); ctx.arc(fx, fy, 96 * flick, 0, Math.PI * 2); ctx.fill();
-        if (amberImg) {
-          ctx.translate(514, 158);
-          ctx.transform(1.0 / Math.sqrt(sy), 0, sway, sy, 0, 0);
-          ctx.globalAlpha = 0.82;
-          ctx.drawImage(amberImg, -46, -112, 92, 118);
-        }
+        ctx.beginPath(); ctx.arc(fx, fy, 88 * flick, 0, Math.PI * 2); ctx.fill();
         ctx.restore();
+        if (amberImg) {
+          ctx.save();
+          ctx.translate(519, 152);
+          ctx.transform(1.0 / Math.sqrt(sy), 0, sway, sy, 0, 0);
+          ctx.drawImage(amberImg, -44, -108, 88, 112);
+          ctx.globalCompositeOperation = "lighter";
+          ctx.globalAlpha = 0.52 * flick;
+          ctx.drawImage(amberImg, -44, -108, 88, 112);
+          ctx.restore();
+        }
       }
     } else if (skinId === "S14") {
       // AQUARIUM OF DOUBT: Rising underwater air bubbles strictly INSIDE glass tank (under Eyes/Mouth/Outfit!)
@@ -6966,35 +6970,35 @@ class SurrealMotionEngine {
       const amberImg = pv.candle_amber && pv.candle_amber.img;
       const greenImg = pv.candle_green && pv.candle_green.img;
       const candles = [
-        { x: 356, y: 102, img: amberImg, col: "255, 185, 65", w: 66, h: 92, ph: 0.2, spd: 1.05 },
-        { x: 584, y: 86,  img: greenImg, col: "135, 255, 72", w: 72, h: 102, ph: 2.1, spd: 0.92 },
-        { x: 772, y: 118, img: amberImg, col: "255, 185, 65", w: 64, h: 90, ph: 4.3, spd: 1.15 },
+        { x: 349, y: 80, img: amberImg, col: "255, 185, 65", w: 54, h: 72, ph: 0.2, spd: 1.05 },
+        { x: 583, y: 66, img: greenImg, col: "135, 255, 72", w: 52, h: 64, ph: 2.1, spd: 0.92 },
+        { x: 777, y: 98, img: amberImg, col: "255, 185, 65", w: 54, h: 72, ph: 4.3, spd: 1.15 },
       ];
       candles.forEach((c, i) => {
-        // Real organic air-draft candle physics: base stays LOCKED on wick while body & tip bend, sway, stretch, and dance!
-        const sway = Math.sin(t * 5.2 * c.spd + c.ph) * 0.20 + Math.sin(t * 11.4 * c.spd + c.ph * 2.1) * 0.10 + Math.cos(t * 18.7 + i * 3) * 0.05;
+        // Real organic air-draft candle physics: blue base cup stays LOCKED directly around dark charred wick while flame dances!
+        const sway = Math.sin(t * 5.2 * c.spd + c.ph) * 0.22 + Math.sin(t * 11.4 * c.spd + c.ph * 2.1) * 0.10 + Math.cos(t * 18.7 + i * 3) * 0.05;
         const stretchY = 0.90 + 0.16 * Math.sin(t * 7.8 * c.spd + c.ph) + 0.08 * Math.sin(t * 16.5 + i);
         const squashX = 1.0 / Math.sqrt(stretchY);
         const glow = 0.72 + 0.28 * Math.sin(t * 9.5 + c.ph);
         // Warm soft ambient halo around the live moving flame
         ctx.save();
         ctx.globalCompositeOperation = "lighter";
-        const fg = ctx.createRadialGradient(c.x + sway * 16, c.y - 30, 3, c.x + sway * 16, c.y - 30, 48 * glow);
-        fg.addColorStop(0, `rgba(255, 252, 220, ${(0.42 * glow).toFixed(3)})`);
-        fg.addColorStop(0.45, `rgba(${c.col}, ${(0.28 * glow).toFixed(3)})`);
+        const fg = ctx.createRadialGradient(c.x + sway * 16, c.y - 34, 3, c.x + sway * 16, c.y - 34, 48 * glow);
+        fg.addColorStop(0, `rgba(255, 252, 220, ${(0.40 * glow).toFixed(3)})`);
+        fg.addColorStop(0.45, `rgba(${c.col}, ${(0.26 * glow).toFixed(3)})`);
         fg.addColorStop(1, `rgba(${c.col}, 0)`);
         ctx.fillStyle = fg;
-        ctx.beginPath(); ctx.arc(c.x + sway * 16, c.y - 30, 48 * glow, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(c.x + sway * 16, c.y - 34, 48 * glow, 0, Math.PI * 2); ctx.fill();
         ctx.restore();
         // Real photographic flame sprite with affine wind-shear anchored strictly at wick tip!
         if (c.img) {
           ctx.save();
           ctx.translate(c.x, c.y);
           ctx.transform(squashX, 0, sway, stretchY, 0, 0);
-          ctx.drawImage(c.img, -c.w * 0.5, -c.h + 10, c.w, c.h);
+          ctx.drawImage(c.img, -c.w * 0.5, -c.h + 4, c.w, c.h);
           ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.58 * glow;
-          ctx.drawImage(c.img, -c.w * 0.5, -c.h + 10, c.w, c.h);
+          ctx.globalAlpha = 0.55 * glow;
+          ctx.drawImage(c.img, -c.w * 0.5, -c.h + 4, c.w, c.h);
           ctx.restore();
         }
       });

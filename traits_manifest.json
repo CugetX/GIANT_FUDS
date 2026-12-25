@@ -1028,7 +1028,7 @@
       "rig": {
         "legs": "traits/v3/skins/S13_legs.png?v=95",
         "armR": "traits/v3/skins/S13_armR.png?v=99",
-        "body": "traits/v3/skins/S13_body.png?v=95",
+        "body": "traits/v3/skins/S13_body.png?v=104",
         "armL": "traits/v3/skins/S13_armL.png?v=99"
       },
       "portalQuad": [
@@ -2387,7 +2387,7 @@
       "rarity": "Epic",
       "anim": "CHANDELIER",
       "file": "traits/v3/hats/T14_melt_chandelier.png?v=103",
-      "thumb": "traits/v3/thumbs/T14_thumb.png?v=103"
+      "thumb": "traits/v3/thumbs/T14_thumb.png?v=104"
     },
     {
       "id": "T15",
