@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0845",
   "edition": 845,
-  "dna": "S11-E05-M03-O00-SP00-T01-K00-A00-P02-BG24",
-  "rarity_tier": "RARE",
-  "rarity_score": 945,
+  "dna": "S17-E16-M01-O06-SP03-T14-K00-A03-P02-BG19",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1295,
   "image": "ipfs://SURREAL_FUDS_V3/0845.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Gummy / Rust"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Crystal Hypno Orbs"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
@@ -36,7 +36,7 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

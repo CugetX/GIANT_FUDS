@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0178",
   "edition": 178,
-  "dna": "S19-E13-M21-O03-SP03-T04-K00-A08-P01-BG21",
-  "rarity_tier": "RARE",
-  "rarity_score": 840,
+  "dna": "S15-E19-M16-O04-SP06-T09-K04-A08-P02-BG14",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1445,
   "image": "ipfs://SURREAL_FUDS_V3/0178.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Spore Lids"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Cabal All-Seeing Pyramid"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Hiroshige Rain × Cyber Noir"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

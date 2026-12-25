@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #1098",
   "edition": 1098,
-  "dna": "S05-E06-M20-O01-SP03-T06-K04-A00-P01-BG21",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1085,
+  "dna": "S09-E07-M19-O08-SP04-T07-K04-A05-P13-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1720,
   "image": "ipfs://SURREAL_FUDS_V3/1098.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cyber Neon Visor"
+      "value": "FUD Pixel-LED Matrix Bar"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

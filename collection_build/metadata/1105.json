@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #1105",
   "edition": 1105,
-  "dna": "S11-E09-M18-O06-SP00-T00-K00-A07-P13-BG25",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1110,
+  "dna": "S06-E02-M15-O02-SP07-T00-K01-A06-P09-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1425,
   "image": "ipfs://SURREAL_FUDS_V3/1105.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Gummy / Rust"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

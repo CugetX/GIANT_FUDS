@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0767",
   "edition": 767,
-  "dna": "S02-E01-M06-O03-SP04-T02-K00-A04-P09-BG23",
+  "dna": "S14-E09-M20-O10-SP04-T01-K07-A07-P04-BG12",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "rarity_score": 1330,
   "image": "ipfs://SURREAL_FUDS_V3/0767.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Aquarium of Doubt"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",

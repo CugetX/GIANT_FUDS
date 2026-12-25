@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0636",
   "edition": 636,
-  "dna": "S15-E00-M17-O10-SP00-T00-K08-A02-P01-BG19",
-  "rarity_tier": "RARE",
-  "rarity_score": 980,
+  "dna": "S07-E22-M20-O02-SP00-T04-K00-A01-P13-BG08",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1130,
   "image": "ipfs://SURREAL_FUDS_V3/0636.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Liquid Mercury Chrome"
     },
     {
       "trait_type": "Eyes",
-      "value": "Faceless Blank"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

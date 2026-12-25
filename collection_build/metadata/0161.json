@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0161",
   "edition": 161,
-  "dna": "S01-E08-M21-O04-SP04-T03-K00-A05-P13-BG16",
+  "dna": "S14-E16-M21-O04-SP00-T06-K04-A02-P08-BG14",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1455,
+  "rarity_score": 1310,
   "image": "ipfs://SURREAL_FUDS_V3/0161.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Aquarium of Doubt"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
@@ -24,27 +24,27 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Hiroshige Rain × Cyber Noir"
     },
     {
       "trait_type": "Rarity Tier",

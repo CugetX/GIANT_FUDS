@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0082",
   "edition": 82,
-  "dna": "S05-E00-M20-O05-SP03-T04-K07-A02-P03-BG13",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1100,
+  "dna": "S17-E04-M00-O10-SP05-T06-K05-A08-P13-BG17",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/0082.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Faceless Blank"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

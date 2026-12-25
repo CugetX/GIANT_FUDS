@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0846",
   "edition": 846,
-  "dna": "S19-E13-M08-O02-SP02-T01-K04-A05-P12-BG14",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1285,
+  "dna": "S11-E05-M03-O00-SP00-T01-K00-A00-P02-BG24",
+  "rarity_tier": "RARE",
+  "rarity_score": 945,
   "image": "ipfs://SURREAL_FUDS_V3/0846.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Gummy / Rust"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

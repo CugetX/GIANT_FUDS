@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #1086",
   "edition": 1086,
-  "dna": "S05-E04-M02-O01-SP06-T04-K00-A07-P01-BG20",
-  "rarity_tier": "COMMON",
-  "rarity_score": 725,
+  "dna": "S12-E14-M04-O01-SP03-T19-K00-A07-P03-BG22",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1055,
   "image": "ipfs://SURREAL_FUDS_V3/1086.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Knitted Wool / TV Static"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
@@ -24,11 +24,11 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "EPIC"
     }
   ]
 }

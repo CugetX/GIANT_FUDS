@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0340",
   "edition": 340,
-  "dna": "S12-E04-M01-O02-SP02-T08-K05-A07-P06-BG08",
+  "dna": "S02-E14-M00-O06-SP07-T17-K00-A09-P08-BG15",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1430,
+  "rarity_score": 1230,
   "image": "ipfs://SURREAL_FUDS_V3/0340.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Knitted Wool / TV Static"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Hypno Op-Art Spiral"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",

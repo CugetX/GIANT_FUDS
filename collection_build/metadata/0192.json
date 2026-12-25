@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0192",
   "edition": 192,
-  "dna": "S20-E21-M07-O08-SP00-T10-K07-A02-P04-BG24",
+  "dna": "S05-E08-M00-O06-SP06-T13-K02-A03-P01-BG21",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1505,
+  "rarity_score": 1620,
   "image": "ipfs://SURREAL_FUDS_V3/0192.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Volcanic Basalt & Magma"
     },
     {
       "trait_type": "Eyes",
-      "value": "Tear City Snow Globes"
+      "value": "Caravaggio Oil Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Nuclear Cooling Tower Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",

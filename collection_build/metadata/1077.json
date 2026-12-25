@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #1077",
   "edition": 1077,
-  "dna": "S11-E18-M06-O03-SP03-T04-K06-A07-P06-BG24",
+  "dna": "S04-E02-M04-O04-SP03-T18-K09-A05-P14-BG23",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1495,
+  "rarity_score": 1380,
   "image": "ipfs://SURREAL_FUDS_V3/1077.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Gummy / Rust"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Biohazard Containment Tank Pack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Hypno Op-Art Spiral"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",

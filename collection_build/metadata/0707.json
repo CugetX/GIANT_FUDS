@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0707",
   "edition": 707,
-  "dna": "S13-E19-M16-O08-SP02-T11-K05-A07-P01-BG22",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "dna": "S10-E00-M17-O00-SP00-T00-K00-A07-P09-BG11",
+  "rarity_tier": "RARE",
+  "rarity_score": 780,
   "image": "ipfs://SURREAL_FUDS_V3/0707.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Stained Glass / Newspaper"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

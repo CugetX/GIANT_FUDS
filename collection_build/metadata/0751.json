@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0751",
   "edition": 751,
-  "dna": "S02-E03-M01-O06-SP00-T01-K08-A02-P03-BG22",
+  "dna": "S16-E03-M08-O01-SP03-T04-K00-A03-P02-BG09",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "rarity_score": 1360,
   "image": "ipfs://SURREAL_FUDS_V3/0751.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Melting Verdigris Clocks"
     },
     {
       "trait_type": "Eyes",
@@ -16,35 +16,35 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "Iced-Out VVS Diamond Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Turner 1835 × Bruegel Tear"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0717",
   "edition": 717,
-  "dna": "S14-E22-M04-O00-SP07-T11-K00-A06-P08-BG16",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1340,
+  "dna": "S19-E04-M21-O01-SP03-T10-K00-A07-P09-BG17",
+  "rarity_tier": "RARE",
+  "rarity_score": 890,
   "image": "ipfs://SURREAL_FUDS_V3/0717.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

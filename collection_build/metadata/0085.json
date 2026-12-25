@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0085",
   "edition": 85,
-  "dna": "S15-E05-M08-O08-SP03-T08-K02-A01-P07-BG16",
+  "dna": "S09-E09-M15-O00-SP06-T11-K11-A06-P09-BG10",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1785,
+  "rarity_score": 1635,
   "image": "ipfs://SURREAL_FUDS_V3/0085.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Crystal Hypno Orbs"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",

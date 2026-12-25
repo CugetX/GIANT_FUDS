@@ -1,42 +1,42 @@
 {
   "name": "SURREAL FUD #0354",
   "edition": 354,
-  "dna": "S06-E12-M02-O09-SP07-T07-K02-A07-P03-BG24",
+  "dna": "S15-E15-M16-O05-SP08-T06-K03-A01-P03-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1625,
+  "rarity_score": 1720,
   "image": "ipfs://SURREAL_FUDS_V3/0354.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Lip Gaze"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,7 +44,7 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

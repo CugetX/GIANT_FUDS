@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0433",
   "edition": 433,
-  "dna": "S20-E14-M19-O06-SP03-T00-K06-A05-P14-BG18",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1100,
+  "dna": "S04-E01-M02-O04-SP08-T06-K02-A03-P03-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0433.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Square Pupil Stare"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

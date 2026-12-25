@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0473",
   "edition": 473,
-  "dna": "S01-E18-M08-O02-SP05-T06-K04-A09-P14-BG21",
+  "dna": "S18-E21-M01-O10-SP05-T17-K07-A02-P03-BG23",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1545,
+  "rarity_score": 1430,
   "image": "ipfs://SURREAL_FUDS_V3/0473.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Tear City Snow Globes"
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",

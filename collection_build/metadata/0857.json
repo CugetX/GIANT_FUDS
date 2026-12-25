@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0857",
   "edition": 857,
-  "dna": "S18-E04-M00-O01-SP03-T07-K01-A02-P01-BG25",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1050,
+  "dna": "S07-E01-M05-O10-SP05-T00-K11-A05-P12-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1390,
   "image": "ipfs://SURREAL_FUDS_V3/0857.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Liquid Mercury Chrome"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

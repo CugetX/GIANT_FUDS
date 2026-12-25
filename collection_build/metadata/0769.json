@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0769",
   "edition": 769,
-  "dna": "S19-E17-M11-O10-SP00-T11-K02-A06-P03-BG24",
+  "dna": "S13-E18-M10-O04-SP00-T07-K04-A07-P04-BG15",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1280,
+  "rarity_score": 1360,
   "image": "ipfs://SURREAL_FUDS_V3/0769.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Atomic Disco Mouth"
+      "value": "Fallout Tunnel"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,42 +1,42 @@
 {
   "name": "SURREAL FUD #0504",
   "edition": 504,
-  "dna": "S13-E02-M00-O01-SP00-T00-K04-A09-P07-BG15",
-  "rarity_tier": "COMMON",
-  "rarity_score": 770,
+  "dna": "S20-E17-M13-O04-SP08-T04-K02-A02-P07-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0504.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0667",
   "edition": 667,
-  "dna": "S20-E14-M21-O08-SP02-T04-K04-A04-P04-BG08",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1135,
+  "dna": "S20-E01-M00-O10-SP03-T19-K08-A00-P02-BG23",
+  "rarity_tier": "RARE",
+  "rarity_score": 920,
   "image": "ipfs://SURREAL_FUDS_V3/0667.png",
   "attributes": [
     {
@@ -12,43 +12,43 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Square Pupil Stare"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "RARE"
     }
   ]
 }

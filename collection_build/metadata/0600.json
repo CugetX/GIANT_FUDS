@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0600",
   "edition": 600,
-  "dna": "S17-E10-M07-O06-SP00-T02-K03-A04-P04-BG18",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1750,
+  "dna": "S01-E13-M06-O03-SP05-T19-K00-A07-P07-BG20",
+  "rarity_tier": "RARE",
+  "rarity_score": 875,
   "image": "ipfs://SURREAL_FUDS_V3/0600.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cabal Emerald Lasers"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

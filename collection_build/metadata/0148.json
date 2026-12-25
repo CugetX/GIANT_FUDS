@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0148",
   "edition": 148,
-  "dna": "S01-E19-M18-O07-SP02-T08-K00-A00-P01-BG12",
+  "dna": "S20-E20-M01-O10-SP06-T17-K00-A00-P08-BG22",
   "rarity_tier": "RARE",
   "rarity_score": 935,
   "image": "ipfs://SURREAL_FUDS_V3/0148.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

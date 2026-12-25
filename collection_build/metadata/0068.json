@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0068",
   "edition": 68,
-  "dna": "S02-E03-M02-O10-SP03-T07-K00-A02-P01-BG25",
-  "rarity_tier": "RARE",
-  "rarity_score": 935,
+  "dna": "S02-E03-M02-O10-SP03-T12-K00-A02-P01-BG25",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1050,
   "image": "ipfs://SURREAL_FUDS_V3/0068.png",
   "attributes": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Liquidation Guillotine Frame"
     },
     {
       "trait_type": "Back Relic",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

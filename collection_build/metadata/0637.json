@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0637",
   "edition": 637,
-  "dna": "S01-E09-M00-O06-SP06-T07-K03-A03-P07-BG16",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1425,
+  "dna": "S15-E00-M17-O10-SP00-T00-K12-A02-P01-BG19",
+  "rarity_tier": "RARE",
+  "rarity_score": 865,
   "image": "ipfs://SURREAL_FUDS_V3/0637.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

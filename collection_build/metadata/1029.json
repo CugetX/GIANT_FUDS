@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #1029",
   "edition": 1029,
-  "dna": "S13-E17-M04-O05-SP03-T04-K08-A00-P01-BG09",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1280,
+  "dna": "S19-E22-M13-O01-SP01-T00-K00-A08-P07-BG25",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1015,
   "image": "ipfs://SURREAL_FUDS_V3/1029.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Turner 1835 × Bruegel Tear"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0316",
   "edition": 316,
-  "dna": "S15-E15-M16-O02-SP04-T01-K03-A02-P08-BG08",
+  "dna": "S16-E06-M02-O03-SP03-T19-K01-A07-P09-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1490,
+  "rarity_score": 1380,
   "image": "ipfs://SURREAL_FUDS_V3/0316.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Melting Verdigris Clocks"
     },
     {
       "trait_type": "Eyes",
-      "value": "Drowning Window"
+      "value": "Cyber Neon Visor"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

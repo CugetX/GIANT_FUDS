@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0927",
   "edition": 927,
-  "dna": "S16-E17-M02-O10-SP04-T08-K03-A05-P03-BG11",
+  "dna": "S19-E17-M11-O10-SP08-T04-K06-A09-P13-BG20",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1280,
+  "rarity_score": 1625,
   "image": "ipfs://SURREAL_FUDS_V3/0927.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Melting Verdigris Clocks"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Atomic Disco Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -24,27 +24,27 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Cabal Golden Puppeteer Cross"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",

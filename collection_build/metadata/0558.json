@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0558",
   "edition": 558,
-  "dna": "S20-E18-M04-O01-SP01-T10-K04-A09-P13-BG14",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1380,
+  "dna": "S02-E14-M02-O02-SP03-T11-K03-A08-P14-BG24",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1070,
   "image": "ipfs://SURREAL_FUDS_V3/0558.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

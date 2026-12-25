@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0379",
   "edition": 379,
-  "dna": "S08-E19-M02-O01-SP02-T01-K08-A08-P12-BG25",
+  "dna": "S17-E12-M12-O06-SP04-T15-K03-A03-P01-BG19",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "rarity_score": 1785,
   "image": "ipfs://SURREAL_FUDS_V3/0379.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Lip Gaze"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Mutant Eye Teeth Maw"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

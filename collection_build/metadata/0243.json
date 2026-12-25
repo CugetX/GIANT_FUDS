@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0243",
   "edition": 243,
-  "dna": "S06-E00-M00-O00-SP06-T04-K08-A07-P03-BG20",
-  "rarity_tier": "RARE",
-  "rarity_score": 820,
+  "dna": "S16-E04-M20-O10-SP00-T19-K12-A08-P14-BG19",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1085,
   "image": "ipfs://SURREAL_FUDS_V3/0243.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Melting Verdigris Clocks"
     },
     {
       "trait_type": "Eyes",
-      "value": "Faceless Blank"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

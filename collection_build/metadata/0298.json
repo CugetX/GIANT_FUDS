@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0298",
   "edition": 298,
-  "dna": "S06-E14-M16-O00-SP00-T07-K00-A04-P02-BG23",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1145,
+  "dna": "S18-E17-M01-O02-SP04-T06-K04-A06-P04-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1235,
   "image": "ipfs://SURREAL_FUDS_V3/0298.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Square Pupil Stare"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

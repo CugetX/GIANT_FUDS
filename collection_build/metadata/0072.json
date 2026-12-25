@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0072",
   "edition": 72,
-  "dna": "S06-E22-M21-O03-SP05-T03-K02-A00-P06-BG13",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1215,
+  "dna": "S04-E06-M20-O10-SP03-T14-K03-A02-P01-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1460,
   "image": "ipfs://SURREAL_FUDS_V3/0072.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Cyber Neon Visor"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Hypno Op-Art Spiral"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

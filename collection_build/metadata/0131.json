@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0131",
   "edition": 131,
-  "dna": "S08-E02-M10-O09-SP00-T06-K03-A07-P14-BG23",
+  "dna": "S01-E23-M12-O00-SP03-T05-K11-A02-P03-BG12",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1460,
+  "rarity_score": 1375,
   "image": "ipfs://SURREAL_FUDS_V3/0131.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Stitched / Wide Open"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fallout Tunnel"
+      "value": "Mutant Eye Teeth Maw"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Dalí Clock & Magritte Dome"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0617",
   "edition": 617,
-  "dna": "S02-E02-M21-O02-SP06-T04-K04-A00-P02-BG14",
-  "rarity_tier": "COMMON",
-  "rarity_score": 695,
+  "dna": "S09-E15-M19-O05-SP02-T13-K11-A04-P07-BG19",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1870,
   "image": "ipfs://SURREAL_FUDS_V3/0617.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Nuclear Cooling Tower Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "LEGENDARY"
     }
   ]
 }

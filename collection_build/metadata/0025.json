@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0025",
   "edition": 25,
-  "dna": "S13-E11-M06-O05-SP07-T01-K04-A01-P03-BG25",
+  "dna": "S13-E11-M06-O05-SP07-T01-K07-A01-P03-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1790,
+  "rarity_score": 1870,
   "image": "ipfs://SURREAL_FUDS_V3/0025.png",
   "attributes": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",

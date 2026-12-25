@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0143",
   "edition": 143,
-  "dna": "S08-E04-M00-O01-SP00-T01-K01-A03-P14-BG23",
+  "dna": "S17-E01-M18-O04-SP05-T19-K11-A08-P07-BG21",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1295,
+  "rarity_score": 1315,
   "image": "ipfs://SURREAL_FUDS_V3/0143.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",

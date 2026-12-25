@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #1079",
   "edition": 1079,
-  "dna": "S06-E02-M15-O10-SP03-T04-K03-A09-P14-BG22",
+  "dna": "S01-E19-M15-O04-SP02-T17-K03-A09-P12-BG23",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1250,
+  "rarity_score": 1510,
   "image": "ipfs://SURREAL_FUDS_V3/1079.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Spore Lids"
     },
     {
       "trait_type": "Mouth",
@@ -20,15 +20,15 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",

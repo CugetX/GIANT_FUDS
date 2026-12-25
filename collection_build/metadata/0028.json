@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0028",
   "edition": 28,
-  "dna": "S17-E02-M20-O01-SP04-T04-K08-A00-P07-BG23",
+  "dna": "S17-E02-M20-O01-SP04-T07-K12-A00-P07-BG23",
   "rarity_tier": "EPIC",
-  "rarity_score": 1085,
+  "rarity_score": 1100,
   "image": "ipfs://SURREAL_FUDS_V3/0028.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",

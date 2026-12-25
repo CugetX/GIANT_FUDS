@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0754",
   "edition": 754,
-  "dna": "S09-E05-M03-O10-SP03-T04-K04-A07-P03-BG09",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1300,
+  "dna": "S01-E14-M17-O10-SP06-T00-K00-A07-P10-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 905,
   "image": "ipfs://SURREAL_FUDS_V3/0754.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Ice / Cardboard"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Crystal Hypno Orbs"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
@@ -24,15 +24,15 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Eclipse All-Seeing Eye"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Turner 1835 × Bruegel Tear"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

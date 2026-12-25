@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #1012",
   "edition": 1012,
-  "dna": "S18-E18-M04-O01-SP07-T04-K03-A00-P08-BG14",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "dna": "S08-E17-M02-O00-SP08-T17-K00-A06-P14-BG24",
+  "rarity_tier": "RARE",
+  "rarity_score": 950,
   "image": "ipfs://SURREAL_FUDS_V3/1012.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "RARE"
     }
   ]
 }

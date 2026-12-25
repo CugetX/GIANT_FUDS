@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #1109",
   "edition": 1109,
-  "dna": "S04-E09-M18-O01-SP04-T02-K00-A07-P03-BG19",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1115,
+  "dna": "S08-E10-M15-O06-SP00-T07-K04-A05-P08-BG15",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1440,
   "image": "ipfs://SURREAL_FUDS_V3/1109.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Carrara Marble Kintsugi"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "Cabal Emerald Lasers"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

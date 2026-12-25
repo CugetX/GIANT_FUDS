@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0712",
   "edition": 712,
-  "dna": "S19-E12-M21-O08-SP00-T10-K00-A05-P14-BG22",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "dna": "S13-E16-M01-O03-SP00-T19-K09-A07-P13-BG14",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0712.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Lip Gaze"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Biohazard Containment Tank Pack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Hiroshige Rain × Cyber Noir"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #1051",
   "edition": 1051,
-  "dna": "S16-E02-M18-O05-SP00-T01-K04-A01-P09-BG15",
+  "dna": "S17-E20-M19-O10-SP05-T16-K12-A05-P03-BG23",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "rarity_score": 1445,
   "image": "ipfs://SURREAL_FUDS_V3/1051.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Melting Verdigris Clocks"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Biohazard Terrarium Dome"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",

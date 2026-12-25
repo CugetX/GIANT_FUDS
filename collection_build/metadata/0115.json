@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0115",
   "edition": 115,
-  "dna": "S01-E15-M15-O00-SP01-T01-K05-A08-P01-BG13",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "dna": "S06-E15-M02-O09-SP02-T10-K07-A02-P13-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1395,
   "image": "ipfs://SURREAL_FUDS_V3/0115.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
@@ -16,39 +16,39 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Hand Escalator"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Cabal Velvet Robe & Gold Chains"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0176",
   "edition": 176,
-  "dna": "S14-E22-M13-O03-SP01-T06-K04-A06-P09-BG20",
+  "dna": "S18-E09-M21-O00-SP03-T09-K07-A06-P13-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "rarity_score": 1260,
   "image": "ipfs://SURREAL_FUDS_V3/0176.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Cabal All-Seeing Pyramid"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

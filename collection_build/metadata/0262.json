@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0262",
   "edition": 262,
-  "dna": "S18-E01-M21-O00-SP00-T01-K00-A02-P05-BG21",
-  "rarity_tier": "RARE",
-  "rarity_score": 850,
+  "dna": "S16-E05-M14-O00-SP03-T18-K12-A08-P03-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1310,
   "image": "ipfs://SURREAL_FUDS_V3/0262.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Melting Verdigris Clocks"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

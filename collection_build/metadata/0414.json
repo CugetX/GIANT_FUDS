@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0414",
   "edition": 414,
-  "dna": "S02-E06-M02-O01-SP07-T10-K08-A08-P09-BG22",
+  "dna": "S15-E03-M01-O04-SP04-T19-K02-A02-P07-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1690,
+  "rarity_score": 1360,
   "image": "ipfs://SURREAL_FUDS_V3/0414.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cyber Neon Visor"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

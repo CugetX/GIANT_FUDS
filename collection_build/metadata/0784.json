@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0784",
   "edition": 784,
-  "dna": "S17-E02-M21-O03-SP07-T10-K07-A08-P12-BG24",
+  "dna": "S15-E05-M20-O05-SP05-T02-K10-A06-P07-BG15",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "rarity_score": 1640,
   "image": "ipfs://SURREAL_FUDS_V3/0784.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Surreal Clockwork Metronome Gears"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",

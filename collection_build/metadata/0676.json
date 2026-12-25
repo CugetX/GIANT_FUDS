@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0676",
   "edition": 676,
-  "dna": "S17-E13-M18-O00-SP03-T01-K04-A00-P08-BG18",
-  "rarity_tier": "RARE",
-  "rarity_score": 790,
+  "dna": "S06-E10-M02-O10-SP00-T08-K03-A07-P01-BG17",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1215,
   "image": "ipfs://SURREAL_FUDS_V3/0676.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Cabal Emerald Lasers"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0356",
   "edition": 356,
-  "dna": "S13-E17-M18-O00-SP00-T02-K04-A00-P07-BG17",
+  "dna": "S18-E00-M21-O10-SP03-T04-K05-A08-P09-BG25",
   "rarity_tier": "RARE",
-  "rarity_score": 950,
+  "rarity_score": 935,
   "image": "ipfs://SURREAL_FUDS_V3/0356.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0525",
   "edition": 525,
-  "dna": "S20-E04-M02-O09-SP00-T00-K07-A06-P03-BG21",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1130,
+  "dna": "S20-E11-M12-O08-SP05-T00-K00-A07-P03-BG19",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1260,
   "image": "ipfs://SURREAL_FUDS_V3/0525.png",
   "attributes": [
     {
@@ -12,19 +12,19 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Sherwood 24K Monocle & Skull"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Mutant Eye Teeth Maw"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,11 +32,11 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0224",
   "edition": 224,
-  "dna": "S19-E17-M18-O00-SP05-T04-K04-A00-P03-BG16",
-  "rarity_tier": "RARE",
-  "rarity_score": 905,
+  "dna": "S06-E16-M18-O04-SP02-T04-K11-A05-P03-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1315,
   "image": "ipfs://SURREAL_FUDS_V3/0224.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
@@ -20,11 +20,11 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,11 +32,11 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

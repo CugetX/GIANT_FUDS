@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0044",
   "edition": 44,
-  "dna": "S20-E17-M00-O00-SP08-T10-K05-A02-P01-BG10",
+  "dna": "S20-E17-M00-O00-SP08-T18-K08-A02-P01-BG10",
   "rarity_tier": "EPIC",
-  "rarity_score": 1015,
+  "rarity_score": 1130,
   "image": "ipfs://SURREAL_FUDS_V3/0044.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",

@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0211",
   "edition": 211,
-  "dna": "S09-E02-M00-O06-SP08-T06-K04-A05-P07-BG10",
+  "dna": "S15-E02-M05-O03-SP08-T10-K07-A06-P01-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "rarity_score": 1230,
   "image": "ipfs://SURREAL_FUDS_V3/0211.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Ice / Cardboard"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
@@ -16,11 +16,11 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hokusai Wave × Acid Riso"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

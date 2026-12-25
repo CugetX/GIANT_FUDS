@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0217",
   "edition": 217,
-  "dna": "S10-E22-M04-O01-SP05-T06-K05-A07-P07-BG16",
+  "dna": "S08-E13-M04-O00-SP01-T00-K08-A07-P02-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1300,
+  "rarity_score": 1230,
   "image": "ipfs://SURREAL_FUDS_V3/0217.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Stained Glass / Newspaper"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
@@ -20,19 +20,19 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

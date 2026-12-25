@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0696",
   "edition": 696,
-  "dna": "S01-E01-M18-O03-SP03-T00-K00-A00-P05-BG16",
-  "rarity_tier": "COMMON",
-  "rarity_score": 720,
+  "dna": "S18-E01-M19-O02-SP06-T09-K05-A06-P14-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1350,
   "image": "ipfs://SURREAL_FUDS_V3/0696.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
@@ -16,39 +16,39 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Cabal All-Seeing Pyramid"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "LEGENDARY"
     }
   ]
 }

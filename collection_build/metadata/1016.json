@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #1016",
   "edition": 1016,
-  "dna": "S13-E09-M02-O00-SP03-T08-K03-A00-P04-BG13",
-  "rarity_tier": "RARE",
-  "rarity_score": 980,
+  "dna": "S02-E01-M03-O04-SP05-T04-K04-A03-P08-BG24",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/1016.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0119",
   "edition": 119,
-  "dna": "S06-E22-M00-O02-SP00-T00-K03-A02-P14-BG15",
-  "rarity_tier": "COMMON",
-  "rarity_score": 705,
+  "dna": "S19-E03-M07-O01-SP04-T04-K07-A03-P12-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1540,
   "image": "ipfs://SURREAL_FUDS_V3/0119.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Cabal NDA Wax Seal"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "LEGENDARY"
     }
   ]
 }

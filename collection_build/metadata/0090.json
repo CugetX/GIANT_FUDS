@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0090",
   "edition": 90,
-  "dna": "S15-E02-M21-O01-SP00-T09-K00-A05-P03-BG23",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1080,
+  "dna": "S19-E17-M01-O10-SP02-T04-K05-A04-P04-BG09",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1300,
   "image": "ipfs://SURREAL_FUDS_V3/0090.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "Turner 1835 × Bruegel Tear"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

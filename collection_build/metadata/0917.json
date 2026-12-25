@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0917",
   "edition": 917,
-  "dna": "S14-E22-M06-O06-SP00-T06-K06-A00-P02-BG13",
-  "rarity_tier": "RARE",
-  "rarity_score": 985,
+  "dna": "S19-E18-M17-O04-SP08-T11-K05-A05-P09-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1490,
   "image": "ipfs://SURREAL_FUDS_V3/0917.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

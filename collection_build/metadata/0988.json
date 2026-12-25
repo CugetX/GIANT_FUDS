@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0988",
   "edition": 988,
-  "dna": "S19-E22-M07-O08-SP00-T04-K04-A07-P01-BG15",
-  "rarity_tier": "RARE",
-  "rarity_score": 890,
+  "dna": "S20-E09-M00-O08-SP07-T12-K06-A08-P02-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1620,
   "image": "ipfs://SURREAL_FUDS_V3/0988.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Liquidation Guillotine Frame"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Golden Puppeteer Cross"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

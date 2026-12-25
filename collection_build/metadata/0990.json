@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0990",
   "edition": 990,
-  "dna": "S01-E00-M15-O06-SP00-T04-K00-A07-P09-BG18",
-  "rarity_tier": "RARE",
-  "rarity_score": 815,
+  "dna": "S19-E09-M05-O04-SP04-T10-K05-A05-P04-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1605,
   "image": "ipfs://SURREAL_FUDS_V3/0990.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Faceless Blank"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Hand Escalator"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0689",
   "edition": 689,
-  "dna": "S08-E08-M17-O04-SP05-T11-K04-A02-P04-BG15",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1410,
+  "dna": "S17-E10-M19-O01-SP03-T15-K06-A00-P01-BG20",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1165,
   "image": "ipfs://SURREAL_FUDS_V3/0689.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Cabal Emerald Lasers"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Golden Puppeteer Cross"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

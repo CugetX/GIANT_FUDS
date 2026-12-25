@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0896",
   "edition": 896,
-  "dna": "S15-E15-M17-O03-SP03-T00-K04-A02-P05-BG22",
+  "dna": "S20-E03-M10-O04-SP00-T07-K00-A01-P02-BG13",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1230,
+  "rarity_score": 1260,
   "image": "ipfs://SURREAL_FUDS_V3/0896.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Drowning Window"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Fallout Tunnel"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",

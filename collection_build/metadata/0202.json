@@ -1,42 +1,42 @@
 {
   "name": "SURREAL FUD #0202",
   "edition": 202,
-  "dna": "S01-E03-M19-O02-SP08-T07-K04-A05-P02-BG10",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1315,
+  "dna": "S19-E02-M18-O06-SP00-T02-K00-A07-P02-BG20",
+  "rarity_tier": "RARE",
+  "rarity_score": 870,
   "image": "ipfs://SURREAL_FUDS_V3/0202.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hokusai Wave × Acid Riso"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

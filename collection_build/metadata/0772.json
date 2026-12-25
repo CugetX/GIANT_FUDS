@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0772",
   "edition": 772,
-  "dna": "S06-E22-M13-O04-SP04-T00-K02-A07-P10-BG21",
+  "dna": "S07-E15-M02-O03-SP04-T17-K00-A04-P03-BG21",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1425,
+  "rarity_score": 1460,
   "image": "ipfs://SURREAL_FUDS_V3/0772.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Liquid Mercury Chrome"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,19 +28,19 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Eclipse All-Seeing Eye"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",

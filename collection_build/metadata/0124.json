@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0124",
   "edition": 124,
-  "dna": "S20-E01-M17-O03-SP05-T08-K01-A05-P07-BG25",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "dna": "S02-E01-M21-O08-SP03-T18-K12-A08-P07-BG21",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1135,
   "image": "ipfs://SURREAL_FUDS_V3/0124.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
@@ -16,27 +16,27 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

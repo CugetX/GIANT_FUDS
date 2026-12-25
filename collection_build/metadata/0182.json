@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0182",
   "edition": 182,
-  "dna": "S08-E15-M01-O02-SP00-T00-K03-A00-P14-BG24",
-  "rarity_tier": "RARE",
-  "rarity_score": 865,
+  "dna": "S05-E09-M01-O10-SP01-T19-K04-A08-P01-BG11",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1265,
   "image": "ipfs://SURREAL_FUDS_V3/0182.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Volcanic Basalt & Magma"
     },
     {
       "trait_type": "Eyes",
-      "value": "Drowning Window"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
@@ -20,35 +20,35 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

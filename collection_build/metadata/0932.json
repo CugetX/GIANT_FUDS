@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0932",
   "edition": 932,
-  "dna": "S14-E15-M21-O02-SP08-T10-K03-A07-P05-BG11",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1280,
+  "dna": "S08-E02-M00-O00-SP03-T18-K00-A02-P03-BG19",
+  "rarity_tier": "COMMON",
+  "rarity_score": 735,
   "image": "ipfs://SURREAL_FUDS_V3/0932.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Drowning Window"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "COMMON"
     }
   ]
 }

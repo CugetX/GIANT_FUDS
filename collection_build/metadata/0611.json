@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0611",
   "edition": 611,
-  "dna": "S18-E15-M17-O00-SP02-T09-K00-A05-P08-BG11",
+  "dna": "S14-E23-M02-O06-SP05-T17-K00-A06-P03-BG15",
   "rarity_tier": "EPIC",
-  "rarity_score": 1195,
+  "rarity_score": 1115,
   "image": "ipfs://SURREAL_FUDS_V3/0611.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Aquarium of Doubt"
     },
     {
       "trait_type": "Eyes",
-      "value": "Drowning Window"
+      "value": "Stitched / Wide Open"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",

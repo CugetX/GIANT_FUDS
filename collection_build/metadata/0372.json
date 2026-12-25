@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0372",
   "edition": 372,
-  "dna": "S02-E04-M20-O02-SP03-T04-K03-A09-P05-BG25",
+  "dna": "S15-E17-M21-O08-SP05-T00-K00-A05-P12-BG19",
   "rarity_tier": "EPIC",
-  "rarity_score": 1185,
+  "rarity_score": 1110,
   "image": "ipfs://SURREAL_FUDS_V3/0372.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

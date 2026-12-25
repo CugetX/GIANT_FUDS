@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0841",
   "edition": 841,
-  "dna": "S18-E14-M05-O02-SP03-T00-K00-A00-P05-BG12",
-  "rarity_tier": "RARE",
-  "rarity_score": 785,
+  "dna": "S20-E22-M02-O00-SP05-T18-K05-A00-P14-BG24",
+  "rarity_tier": "COMMON",
+  "rarity_score": 770,
   "image": "ipfs://SURREAL_FUDS_V3/0841.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Square Pupil Stare"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "COMMON"
     }
   ]
 }

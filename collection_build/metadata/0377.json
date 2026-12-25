@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0377",
   "edition": 377,
-  "dna": "S19-E07-M20-O01-SP03-T06-K02-A07-P08-BG23",
+  "dna": "S01-E18-M06-O03-SP05-T16-K00-A01-P14-BG09",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1300,
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0377.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "FUD Pixel-LED Matrix Bar"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Biohazard Terrarium Dome"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "Turner 1835 × Bruegel Tear"
     },
     {
       "trait_type": "Rarity Tier",

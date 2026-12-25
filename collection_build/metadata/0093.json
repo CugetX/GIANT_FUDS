@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0093",
   "edition": 93,
-  "dna": "S18-E04-M16-O01-SP06-T11-K08-A09-P03-BG10",
+  "dna": "S01-E04-M04-O05-SP00-T10-K11-A05-P08-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1545,
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0093.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
@@ -16,35 +16,35 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hokusai Wave × Acid Riso"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

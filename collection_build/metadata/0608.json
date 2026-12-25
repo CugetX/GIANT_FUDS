@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0608",
   "edition": 608,
-  "dna": "S06-E10-M19-O00-SP03-T02-K03-A07-P02-BG24",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1150,
+  "dna": "S07-E14-M00-O02-SP08-T15-K09-A05-P09-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1670,
   "image": "ipfs://SURREAL_FUDS_V3/0608.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Liquid Mercury Chrome"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cabal Emerald Lasers"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Biohazard Containment Tank Pack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

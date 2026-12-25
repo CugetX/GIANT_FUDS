@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0914",
   "edition": 914,
-  "dna": "S07-E03-M04-O03-SP03-T06-K02-A06-P03-BG15",
+  "dna": "S16-E01-M08-O00-SP07-T06-K03-A04-P03-BG15",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1235,
+  "rarity_score": 1460,
   "image": "ipfs://SURREAL_FUDS_V3/0914.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Mercury Chrome"
+      "value": "Melting Verdigris Clocks"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Iced-Out VVS Diamond Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,11 +32,11 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",

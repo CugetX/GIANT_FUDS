@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0957",
   "edition": 957,
-  "dna": "S14-E02-M18-O01-SP08-T00-K07-A07-P03-BG21",
+  "dna": "S17-E05-M17-O03-SP00-T02-K01-A00-P12-BG25",
   "rarity_tier": "EPIC",
-  "rarity_score": 1100,
+  "rarity_score": 1195,
   "image": "ipfs://SURREAL_FUDS_V3/0957.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

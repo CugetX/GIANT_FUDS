@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #1000",
   "edition": 1000,
-  "dna": "S15-E03-M04-O01-SP03-T02-K00-A00-P03-BG23",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1015,
+  "dna": "S19-E17-M14-O01-SP08-T01-K04-A08-P03-BG16",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1235,
   "image": "ipfs://SURREAL_FUDS_V3/1000.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Lit Stogie Cigar Grin"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -24,19 +24,19 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "1-Bit Hokusai × Win95 FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

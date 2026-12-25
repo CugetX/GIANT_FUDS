@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0077",
   "edition": 77,
-  "dna": "S19-E11-M19-O05-SP04-T02-K00-A04-P04-BG19",
+  "dna": "S06-E20-M03-O09-SP08-T12-K07-A01-P09-BG16",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1670,
+  "rarity_score": 2030,
   "image": "ipfs://SURREAL_FUDS_V3/0077.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sherwood 24K Monocle & Skull"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "Cabal Velvet Robe & Gold Chains"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Liquidation Guillotine Frame"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "1-Bit Hokusai × Win95 FUD"
     },
     {
       "trait_type": "Rarity Tier",

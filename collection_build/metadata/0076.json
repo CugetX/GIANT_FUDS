@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0076",
   "edition": 76,
-  "dna": "S01-E01-M21-O10-SP00-T10-K00-A01-P05-BG25",
-  "rarity_tier": "RARE",
-  "rarity_score": 885,
+  "dna": "S10-E22-M04-O01-SP01-T18-K12-A07-P13-BG16",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1495,
   "image": "ipfs://SURREAL_FUDS_V3/0076.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Stained Glass / Newspaper"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "1-Bit Hokusai × Win95 FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

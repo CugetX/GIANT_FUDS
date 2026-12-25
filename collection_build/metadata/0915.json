@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0915",
   "edition": 915,
-  "dna": "S02-E22-M14-O02-SP03-T02-K04-A08-P08-BG08",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1150,
+  "dna": "S07-E03-M04-O03-SP03-T10-K02-A06-P03-BG15",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1235,
   "image": "ipfs://SURREAL_FUDS_V3/0915.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Liquid Mercury Chrome"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fly Swarm Eye Mouth"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

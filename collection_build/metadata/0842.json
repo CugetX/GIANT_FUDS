@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0842",
   "edition": 842,
-  "dna": "S17-E21-M03-O01-SP08-T11-K06-A02-P09-BG13",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1590,
+  "dna": "S18-E14-M05-O02-SP03-T00-K00-A00-P05-BG12",
+  "rarity_tier": "RARE",
+  "rarity_score": 785,
   "image": "ipfs://SURREAL_FUDS_V3/0842.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Tear City Snow Globes"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

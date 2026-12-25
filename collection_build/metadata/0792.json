@@ -1,46 +1,46 @@
 {
   "name": "SURREAL FUD #0792",
   "edition": 792,
-  "dna": "S17-E08-M17-O01-SP06-T08-K08-A00-P02-BG20",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1150,
+  "dna": "S01-E21-M20-O04-SP00-T11-K05-A01-P12-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
   "image": "ipfs://SURREAL_FUDS_V3/0792.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Tear City Snow Globes"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

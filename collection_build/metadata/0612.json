@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0612",
   "edition": 612,
-  "dna": "S17-E01-M14-O00-SP02-T04-K00-A04-P13-BG24",
+  "dna": "S18-E15-M17-O00-SP02-T17-K00-A05-P08-BG11",
   "rarity_tier": "EPIC",
-  "rarity_score": 1015,
+  "rarity_score": 1000,
   "image": "ipfs://SURREAL_FUDS_V3/0612.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fly Swarm Eye Mouth"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0497",
   "edition": 497,
-  "dna": "S16-E05-M06-O08-SP03-T04-K00-A07-P01-BG13",
-  "rarity_tier": "RARE",
-  "rarity_score": 855,
+  "dna": "S04-E17-M20-O03-SP03-T19-K04-A07-P10-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1270,
   "image": "ipfs://SURREAL_FUDS_V3/0497.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Melting Verdigris Clocks"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Crystal Hypno Orbs"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Eclipse All-Seeing Eye"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

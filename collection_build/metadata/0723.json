@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0723",
   "edition": 723,
-  "dna": "S06-E19-M01-O06-SP04-T11-K05-A07-P02-BG17",
+  "dna": "S18-E13-M00-O08-SP01-T01-K03-A06-P07-BG21",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1315,
+  "rarity_score": 1395,
   "image": "ipfs://SURREAL_FUDS_V3/0723.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",

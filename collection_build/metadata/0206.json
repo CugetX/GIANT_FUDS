@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0206",
   "edition": 206,
-  "dna": "S04-E14-M15-O08-SP00-T11-K04-A07-P02-BG18",
+  "dna": "S15-E02-M06-O06-SP00-T19-K04-A03-P07-BG25",
   "rarity_tier": "EPIC",
-  "rarity_score": 1165,
+  "rarity_score": 1150,
   "image": "ipfs://SURREAL_FUDS_V3/0206.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Carrara Marble Kintsugi"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Square Pupil Stare"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Hand Escalator"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #1001",
   "edition": 1001,
-  "dna": "S09-E01-M06-O00-SP03-T04-K02-A08-P01-BG22",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1115,
+  "dna": "S15-E03-M04-O01-SP03-T04-K00-A00-P03-BG23",
+  "rarity_tier": "RARE",
+  "rarity_score": 885,
   "image": "ipfs://SURREAL_FUDS_V3/1001.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Ice / Cardboard"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "RARE"
     }
   ]
 }

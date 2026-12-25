@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #1073",
   "edition": 1073,
-  "dna": "S16-E08-M13-O10-SP04-T05-K03-A07-P01-BG21",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1590,
+  "dna": "S19-E03-M03-O10-SP00-T00-K04-A00-P13-BG23",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1030,
   "image": "ipfs://SURREAL_FUDS_V3/1073.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Melting Verdigris Clocks"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Dalí Clock & Magritte Dome"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

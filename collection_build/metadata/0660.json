@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0660",
   "edition": 660,
-  "dna": "S04-E14-M16-O03-SP03-T09-K04-A05-P04-BG11",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "dna": "S04-E01-M19-O00-SP02-T15-K12-A00-P02-BG17",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1065,
   "image": "ipfs://SURREAL_FUDS_V3/0660.png",
   "attributes": [
     {
@@ -12,43 +12,43 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Square Pupil Stare"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

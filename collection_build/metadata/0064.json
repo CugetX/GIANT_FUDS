@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0064",
   "edition": 64,
-  "dna": "S20-E11-M15-O01-SP03-T04-K07-A03-P05-BG13",
+  "dna": "S20-E11-M15-O01-SP03-T07-K11-A03-P05-BG13",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1280,
+  "rarity_score": 1410,
   "image": "ipfs://SURREAL_FUDS_V3/0064.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",

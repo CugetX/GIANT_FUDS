@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0423",
   "edition": 423,
-  "dna": "S14-E20-M16-O01-SP00-T11-K08-A08-P01-BG17",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1455,
+  "dna": "S01-E04-M19-O01-SP06-T07-K07-A00-P12-BG19",
+  "rarity_tier": "RARE",
+  "rarity_score": 985,
   "image": "ipfs://SURREAL_FUDS_V3/0423.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Pitchfork Mob Iris"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

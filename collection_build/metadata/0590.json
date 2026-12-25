@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0590",
   "edition": 590,
-  "dna": "S04-E18-M01-O01-SP03-T00-K00-A05-P12-BG23",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1045,
+  "dna": "S13-E04-M19-O00-SP06-T06-K06-A07-P08-BG16",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1315,
   "image": "ipfs://SURREAL_FUDS_V3/0590.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Carrara Marble Kintsugi"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cabal Golden Puppeteer Cross"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "1-Bit Hokusai × Win95 FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0425",
   "edition": 425,
-  "dna": "S19-E22-M19-O00-SP00-T04-K02-A02-P05-BG12",
-  "rarity_tier": "RARE",
-  "rarity_score": 900,
+  "dna": "S01-E07-M11-O01-SP08-T17-K09-A05-P02-BG25",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1575,
   "image": "ipfs://SURREAL_FUDS_V3/0425.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "FUD Pixel-LED Matrix Bar"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "Atomic Disco Mouth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Biohazard Containment Tank Pack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

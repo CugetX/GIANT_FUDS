@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #1030",
   "edition": 1030,
-  "dna": "S06-E10-M03-O06-SP06-T10-K08-A05-P07-BG17",
+  "dna": "S20-E02-M16-O02-SP08-T06-K08-A03-P14-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1675,
+  "rarity_score": 1495,
   "image": "ipfs://SURREAL_FUDS_V3/1030.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cabal Emerald Lasers"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

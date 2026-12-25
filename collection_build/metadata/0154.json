@@ -1,46 +1,46 @@
 {
   "name": "SURREAL FUD #0154",
   "edition": 154,
-  "dna": "S08-E01-M17-O02-SP00-T04-K00-A06-P14-BG18",
-  "rarity_tier": "RARE",
-  "rarity_score": 820,
+  "dna": "S14-E04-M02-O03-SP05-T03-K03-A07-P03-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1315,
   "image": "ipfs://SURREAL_FUDS_V3/0154.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Aquarium of Doubt"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Molten 24K Graffiti Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

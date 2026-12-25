@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0900",
   "edition": 900,
-  "dna": "S20-E07-M14-O01-SP05-T04-K04-A01-P08-BG18",
+  "dna": "S17-E01-M20-O05-SP06-T16-K03-A03-P01-BG20",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1410,
+  "rarity_score": 1380,
   "image": "ipfs://SURREAL_FUDS_V3/0900.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "FUD Pixel-LED Matrix Bar"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fly Swarm Eye Mouth"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Biohazard Terrarium Dome"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",

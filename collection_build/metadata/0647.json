@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0647",
   "edition": 647,
-  "dna": "S16-E02-M12-O10-SP00-T05-K04-A05-P02-BG15",
+  "dna": "S20-E01-M19-O03-SP01-T18-K06-A05-P01-BG19",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "rarity_score": 1250,
   "image": "ipfs://SURREAL_FUDS_V3/0647.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Melting Verdigris Clocks"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Eye Teeth Maw"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Dalí Clock & Magritte Dome"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Golden Puppeteer Cross"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

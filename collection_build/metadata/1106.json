@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #1106",
   "edition": 1106,
-  "dna": "S20-E03-M13-O03-SP06-T06-K00-A05-P05-BG01",
-  "rarity_tier": "RARE",
-  "rarity_score": 985,
+  "dna": "S11-E09-M18-O06-SP00-T00-K00-A07-P13-BG25",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1110,
   "image": "ipfs://SURREAL_FUDS_V3/1106.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Gummy / Rust"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Obsidian Gallery"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

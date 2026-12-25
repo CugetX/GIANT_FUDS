@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0165",
   "edition": 165,
-  "dna": "S19-E09-M14-O08-SP00-T00-K05-A07-P01-BG21",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1145,
+  "dna": "S13-E02-M02-O09-SP04-T15-K00-A07-P09-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1375,
   "image": "ipfs://SURREAL_FUDS_V3/0165.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fly Swarm Eye Mouth"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "Cabal Velvet Robe & Gold Chains"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

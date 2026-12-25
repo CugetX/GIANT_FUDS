@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0321",
   "edition": 321,
-  "dna": "S19-E11-M06-O05-SP00-T04-K04-A07-P14-BG17",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1300,
+  "dna": "S20-E15-M18-O10-SP03-T01-K00-A02-P01-BG23",
+  "rarity_tier": "RARE",
+  "rarity_score": 970,
   "image": "ipfs://SURREAL_FUDS_V3/0321.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sherwood 24K Monocle & Skull"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Tactical COPIUM Respirator"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

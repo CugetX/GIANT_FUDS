@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0311",
   "edition": 311,
-  "dna": "S19-E09-M08-O09-SP04-T07-K02-A07-P13-BG24",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1720,
+  "dna": "S01-E01-M16-O10-SP06-T15-K00-A03-P07-BG20",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1100,
   "image": "ipfs://SURREAL_FUDS_V3/0311.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Iced-Out VVS Diamond Grill"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

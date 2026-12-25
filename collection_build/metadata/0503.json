@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0503",
   "edition": 503,
-  "dna": "S20-E17-M13-O04-SP08-T04-K02-A02-P07-BG22",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "dna": "S01-E18-M04-O10-SP00-T06-K00-A07-P02-BG25",
+  "rarity_tier": "RARE",
+  "rarity_score": 790,
   "image": "ipfs://SURREAL_FUDS_V3/0503.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

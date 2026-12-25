@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0930",
   "edition": 930,
-  "dna": "S19-E01-M02-O03-SP02-T08-K06-A07-P10-BG09",
+  "dna": "S02-E05-M02-O00-SP06-T19-K06-A08-P04-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1415,
+  "rarity_score": 1230,
   "image": "ipfs://SURREAL_FUDS_V3/0930.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
@@ -20,15 +20,15 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Eclipse All-Seeing Eye"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Turner 1835 × Bruegel Tear"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

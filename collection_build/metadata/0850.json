@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0850",
   "edition": 850,
-  "dna": "S20-E19-M00-O09-SP00-T06-K03-A09-P13-BG16",
+  "dna": "S09-E20-M03-O00-SP04-T17-K02-A00-P02-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1375,
+  "rarity_score": 1275,
   "image": "ipfs://SURREAL_FUDS_V3/0850.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

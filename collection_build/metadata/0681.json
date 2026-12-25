@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0681",
   "edition": 681,
-  "dna": "S02-E12-M18-O02-SP00-T01-K04-A03-P10-BG18",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1430,
+  "dna": "S06-E09-M03-O01-SP03-T01-K04-A06-P04-BG18",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1150,
   "image": "ipfs://SURREAL_FUDS_V3/0681.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "Lip Gaze"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "24K Molten Gold Grill"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -36,11 +36,11 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Eclipse All-Seeing Eye"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

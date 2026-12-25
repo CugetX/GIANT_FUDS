@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0501",
   "edition": 501,
-  "dna": "S16-E18-M14-O02-SP05-T09-K04-A05-P04-BG13",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1525,
+  "dna": "S06-E04-M06-O00-SP06-T00-K12-A00-P12-BG11",
+  "rarity_tier": "RARE",
+  "rarity_score": 835,
   "image": "ipfs://SURREAL_FUDS_V3/0501.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Melting Verdigris Clocks"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fly Swarm Eye Mouth"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

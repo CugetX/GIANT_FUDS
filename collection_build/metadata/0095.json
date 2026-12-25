@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0095",
   "edition": 95,
-  "dna": "S02-E12-M03-O02-SP01-T04-K01-A06-P05-BG19",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1705,
+  "dna": "S01-E00-M00-O01-SP03-T00-K12-A02-P04-BG23",
+  "rarity_tier": "RARE",
+  "rarity_score": 880,
   "image": "ipfs://SURREAL_FUDS_V3/0095.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "Lip Gaze"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

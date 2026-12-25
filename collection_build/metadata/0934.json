@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0934",
   "edition": 934,
-  "dna": "S11-E22-M01-O06-SP00-T06-K05-A07-P13-BG19",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "dna": "S19-E14-M06-O04-SP04-T14-K07-A05-P01-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1395,
   "image": "ipfs://SURREAL_FUDS_V3/0934.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Gummy / Rust"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

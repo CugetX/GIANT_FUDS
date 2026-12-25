@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #1062",
   "edition": 1062,
-  "dna": "S20-E03-M21-O01-SP03-T01-K04-A07-P08-BG08",
-  "rarity_tier": "RARE",
-  "rarity_score": 890,
+  "dna": "S10-E05-M01-O06-SP04-T07-K03-A00-P02-BG13",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1310,
   "image": "ipfs://SURREAL_FUDS_V3/1062.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Stained Glass / Newspaper"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

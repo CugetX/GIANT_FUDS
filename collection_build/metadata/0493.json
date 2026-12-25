@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0493",
   "edition": 493,
-  "dna": "S08-E01-M11-O03-SP05-T08-K02-A08-P01-BG19",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1425,
+  "dna": "S01-E16-M17-O08-SP00-T00-K10-A07-P02-BG13",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1100,
   "image": "ipfs://SURREAL_FUDS_V3/0493.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
-      "value": "Atomic Disco Mouth"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Surreal Clockwork Metronome Gears"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

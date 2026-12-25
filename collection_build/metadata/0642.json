@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0642",
   "edition": 642,
-  "dna": "S14-E04-M16-O02-SP05-T04-K00-A09-P04-BG10",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1425,
+  "dna": "S20-E18-M02-O04-SP06-T01-K07-A00-P05-BG21",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1180,
   "image": "ipfs://SURREAL_FUDS_V3/0642.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hokusai Wave × Acid Riso"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

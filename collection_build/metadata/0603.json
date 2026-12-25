@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0603",
   "edition": 603,
-  "dna": "S18-E23-M01-O02-SP03-T00-K02-A04-P05-BG11",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "dna": "S17-E20-M07-O03-SP01-T00-K12-A00-P05-BG10",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
   "image": "ipfs://SURREAL_FUDS_V3/0603.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Stitched / Wide Open"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "Cabal NDA Wax Seal"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,11 +32,11 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

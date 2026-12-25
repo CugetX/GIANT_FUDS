@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0299",
   "edition": 299,
-  "dna": "S06-E01-M16-O04-SP02-T08-K05-A06-P05-BG12",
+  "dna": "S06-E14-M16-O00-SP00-T13-K00-A04-P02-BG23",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1360,
+  "rarity_score": 1260,
   "image": "ipfs://SURREAL_FUDS_V3/0299.png",
   "attributes": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
@@ -20,31 +20,31 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Nuclear Cooling Tower Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",

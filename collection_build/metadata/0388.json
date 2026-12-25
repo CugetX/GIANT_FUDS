@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0388",
   "edition": 388,
-  "dna": "S20-E10-M21-O04-SP00-T10-K03-A00-P14-BG11",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1015,
+  "dna": "S17-E18-M16-O00-SP03-T10-K05-A09-P01-BG17",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1295,
   "image": "ipfs://SURREAL_FUDS_V3/0388.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cabal Emerald Lasers"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

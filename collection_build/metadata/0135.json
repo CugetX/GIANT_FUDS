@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0135",
   "edition": 135,
-  "dna": "S04-E04-M02-O00-SP06-T04-K00-A08-P02-BG14",
-  "rarity_tier": "RARE",
-  "rarity_score": 820,
+  "dna": "S07-E01-M01-O03-SP05-T13-K07-A02-P09-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1655,
   "image": "ipfs://SURREAL_FUDS_V3/0135.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Carrara Marble Kintsugi"
+      "value": "Liquid Mercury Chrome"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Nuclear Cooling Tower Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

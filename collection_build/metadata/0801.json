@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0801",
   "edition": 801,
-  "dna": "S19-E18-M02-O07-SP06-T04-K00-A06-P03-BG14",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1100,
+  "dna": "S20-E16-M18-O08-SP01-T06-K00-A08-P07-BG11",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0801.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

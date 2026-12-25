@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0563",
   "edition": 563,
-  "dna": "S10-E08-M00-O10-SP00-T01-K07-A01-P01-BG10",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1375,
+  "dna": "S17-E22-M09-O08-SP00-T17-K00-A07-P11-BG08",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1065,
   "image": "ipfs://SURREAL_FUDS_V3/0563.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Stained Glass / Newspaper"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Robinhood +4663% LED Ticker"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "BUY DISABLED // Robinhood Halt"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hokusai Wave × Acid Riso"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

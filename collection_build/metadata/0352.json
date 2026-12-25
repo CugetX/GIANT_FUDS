@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0352",
   "edition": 352,
-  "dna": "S04-E05-M09-O00-SP04-T11-K04-A08-P01-BG12",
+  "dna": "S19-E05-M02-O05-SP03-T00-K03-A09-P01-BG17",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1275,
+  "rarity_score": 1360,
   "image": "ipfs://SURREAL_FUDS_V3/0352.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Carrara Marble Kintsugi"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
@@ -16,27 +16,27 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Robinhood +4663% LED Ticker"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,7 +44,7 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",

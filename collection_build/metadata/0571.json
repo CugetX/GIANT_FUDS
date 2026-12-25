@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0571",
   "edition": 571,
-  "dna": "S14-E13-M21-O03-SP07-T10-K07-A00-P07-BG17",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1265,
+  "dna": "S20-E02-M15-O08-SP03-T17-K04-A07-P11-BG12",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1135,
   "image": "ipfs://SURREAL_FUDS_V3/0571.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "BUY DISABLED // Robinhood Halt"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

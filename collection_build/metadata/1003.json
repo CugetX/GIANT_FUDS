@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #1003",
   "edition": 1003,
-  "dna": "S01-E02-M18-O02-SP00-T01-K00-A07-P08-BG25",
-  "rarity_tier": "COMMON",
-  "rarity_score": 740,
+  "dna": "S05-E09-M14-O02-SP08-T02-K00-A04-P01-BG17",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1505,
   "image": "ipfs://SURREAL_FUDS_V3/1003.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Volcanic Basalt & Magma"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -24,11 +24,11 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "LEGENDARY"
     }
   ]
 }

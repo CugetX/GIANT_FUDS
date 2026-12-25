@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0264",
   "edition": 264,
-  "dna": "S02-E18-M21-O05-SP03-T01-K04-A05-P06-BG16",
+  "dna": "S15-E23-M13-O08-SP08-T09-K03-A04-P01-BG08",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1495,
+  "rarity_score": 1750,
   "image": "ipfs://SURREAL_FUDS_V3/0264.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Stitched / Wide Open"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Cabal All-Seeing Pyramid"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Hypno Op-Art Spiral"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",

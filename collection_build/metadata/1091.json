@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #1091",
   "edition": 1091,
-  "dna": "S03-E20-M00-O05-SP04-T04-K03-A05-P02-BG24",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1505,
+  "dna": "S04-E01-M01-O01-SP00-T00-K05-A06-P01-BG11",
+  "rarity_tier": "RARE",
+  "rarity_score": 800,
   "image": "ipfs://SURREAL_FUDS_V3/1091.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Gold Bullion"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Pitchfork Mob Iris"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

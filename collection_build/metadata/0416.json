@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0416",
   "edition": 416,
-  "dna": "S01-E03-M13-O01-SP00-T06-K05-A05-P03-BG08",
+  "dna": "S20-E06-M01-O01-SP03-T08-K05-A05-P08-BG15",
   "rarity_tier": "EPIC",
-  "rarity_score": 1065,
+  "rarity_score": 1165,
   "image": "ipfs://SURREAL_FUDS_V3/0416.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "Cyber Neon Visor"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
@@ -24,11 +24,11 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",

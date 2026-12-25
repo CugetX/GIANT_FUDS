@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0444",
   "edition": 444,
-  "dna": "S14-E22-M09-O01-SP03-T10-K06-A00-P12-BG18",
+  "dna": "S02-E01-M05-O08-SP05-T14-K00-A00-P13-BG24",
   "rarity_tier": "EPIC",
-  "rarity_score": 1130,
+  "rarity_score": 1110,
   "image": "ipfs://SURREAL_FUDS_V3/0444.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Robinhood +4663% LED Ticker"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

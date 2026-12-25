@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0714",
   "edition": 714,
-  "dna": "S13-E08-M15-O02-SP00-T11-K00-A07-P01-BG16",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1145,
+  "dna": "S20-E04-M11-O00-SP03-T09-K07-A07-P02-BG16",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1330,
   "image": "ipfs://SURREAL_FUDS_V3/0714.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Candle"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Hand Escalator"
+      "value": "Atomic Disco Mouth"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Cabal All-Seeing Pyramid"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,7 +40,7 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

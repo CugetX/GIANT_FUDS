@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0005",
   "edition": 5,
-  "dna": "S02-E05-M05-O05-SP07-T04-K02-A07-P03-BG15",
+  "dna": "S02-E05-M05-O05-SP07-T07-K03-A07-P03-BG15",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1430,
+  "rarity_score": 1560,
   "image": "ipfs://SURREAL_FUDS_V3/0005.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",

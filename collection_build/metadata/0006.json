@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0006",
   "edition": 6,
-  "dna": "S19-E04-M15-O03-SP03-T00-K04-A07-P12-BG15",
+  "dna": "S19-E04-M15-O03-SP03-T00-K05-A07-P12-BG15",
   "rarity_tier": "RARE",
-  "rarity_score": 875,
+  "rarity_score": 955,
   "image": "ipfs://SURREAL_FUDS_V3/0006.png",
   "attributes": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",

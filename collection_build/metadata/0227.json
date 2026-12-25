@@ -1,54 +1,54 @@
 {
   "name": "SURREAL FUD #0227",
   "edition": 227,
-  "dna": "S06-E13-M21-O02-SP03-T03-K00-A00-P06-BG19",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1050,
+  "dna": "S08-E18-M17-O03-SP00-T00-K10-A03-P09-BG15",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1310,
   "image": "ipfs://SURREAL_FUDS_V3/0227.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Surreal Clockwork Metronome Gears"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Hypno Op-Art Spiral"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

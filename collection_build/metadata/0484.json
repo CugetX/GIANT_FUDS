@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0484",
   "edition": 484,
-  "dna": "S20-E01-M02-O01-SP08-T02-K00-A07-P04-BG13",
+  "dna": "S19-E17-M00-O00-SP08-T17-K00-A09-P01-BG12",
   "rarity_tier": "RARE",
-  "rarity_score": 805,
+  "rarity_score": 900,
   "image": "ipfs://SURREAL_FUDS_V3/0484.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Deadpan Chrome Bar"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",

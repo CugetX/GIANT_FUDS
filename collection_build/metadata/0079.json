@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0079",
   "edition": 79,
-  "dna": "S01-E22-M00-O02-SP00-T01-K06-A01-P07-BG14",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1050,
+  "dna": "S11-E05-M00-O04-SP01-T17-K07-A03-P05-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1865,
   "image": "ipfs://SURREAL_FUDS_V3/0079.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Gummy / Rust"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
@@ -20,35 +20,35 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "1929 Dada Newsprint Trench"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Sherwood Emerald Dragon-Fire"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

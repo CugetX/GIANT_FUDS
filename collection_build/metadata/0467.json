@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0467",
   "edition": 467,
-  "dna": "S05-E07-M13-O07-SP03-T04-K00-A07-P14-BG23",
+  "dna": "S02-E09-M04-O06-SP07-T00-K05-A02-P01-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1410,
+  "rarity_score": 1425,
   "image": "ipfs://SURREAL_FUDS_V3/0467.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "FUD Pixel-LED Matrix Bar"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

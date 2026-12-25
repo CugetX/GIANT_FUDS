@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0625",
   "edition": 625,
-  "dna": "S07-E22-M01-O05-SP03-T08-K04-A06-P07-BG25",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1330,
+  "dna": "S20-E17-M01-O01-SP04-T01-K07-A08-P06-BG13",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1135,
   "image": "ipfs://SURREAL_FUDS_V3/0625.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Mercury Chrome"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
@@ -20,35 +20,35 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Baroque Louvre Gold Armor"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Hypno Op-Art Spiral"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

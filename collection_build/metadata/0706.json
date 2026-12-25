@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0706",
   "edition": 706,
-  "dna": "S10-E00-M17-O00-SP00-T00-K00-A07-P09-BG11",
-  "rarity_tier": "RARE",
-  "rarity_score": 780,
+  "dna": "S10-E02-M14-O10-SP06-T02-K00-A06-P08-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1310,
   "image": "ipfs://SURREAL_FUDS_V3/0706.png",
   "attributes": [
     {
@@ -12,23 +12,23 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Faceless Blank"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

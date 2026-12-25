@@ -1,4 +1,4 @@
-# SURREAL FUDS // Magic Candy Machine Studio (V5.8)
+# SURREAL FUDS // Magic Candy Machine Studio (V5.9)
 
 Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply collection forge for **SURREAL FUDS** (GIANT FUDS), built with Pure Native 32-bit RGBA artwork, live perspective-warped chest monitor portals, volumetric VFX auras, and bespoke 1/1 specials.
 
@@ -7,7 +7,7 @@ Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply colle
 
 ---
 
-## Trait Roster (`328` Verified Runtime Assets)
+## Trait Roster (`352` Verified Runtime Assets — 100% 60FPS Motion Coverage)
 
 | Category | Count | Highlights |
 | --- | ---: | --- |
@@ -16,8 +16,8 @@ Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply colle
 | **Mouths** (`M00`–`M21`) | 22 | Snaggletooth, Deadpan, 24K Gold Grill, Stogie Grin, Zipper, Copium Mask, Cabal Wax Seal, Diamond Grill, HOOD Ticker, Fallout Tunnel, Atomic Disco Mouth, Mutant Eye Teeth Maw, Toxic Tape Ocean, Fly Swarm Eye Mouth, Mutant Hand Escalator, Hazard Megaphone Pile, Out-of-Hope Void, Rotten Birthday Balloon, Quarantine Letterbox, Radioactive Curtain Clam, Putrid Pacifier |
 | **Outfits** (`O00`–`O10`) | 11 | Open-monitor tailored outfits preserving the recessed 22° chest screen |
 | **Shoulderpads** (`SP00`–`SP08`) | 9 | Separate `armR` / `armL` shoulder rigs synced to arm swing |
-| **Headgear** (`T00`–`T11`) | 12 | Perspective-fitted 22° headgear including Brain Jar, Tin-Foil `-99% FUD`, Sherwood Archer Hood, Cabal Pyramid, Halt Siren |
-| **Back Relics** (`K00`–`K08`) | 9 | Cyber-Baroque Plasma Katana, Brass Astrolabe, Sherwood Longbow, Cabal Puppeteer, Green Candle Jetpack, Cipher Halo |
+| **Headgear** (`T00`–`T19`) | 20 | Perspective-fitted 22° headgear including Brain Jar, Tin-Foil `-99% FUD`, Sherwood Archer Hood, Cabal Pyramid, Halt Siren, Liquidation Guillotine (`LONG 100x`), Nuclear Cooling Tower Crown, Surreal Melt-Candle Chandelier, Cabal Radar Satellite Dish, Biohazard Terrarium Dome, Dumpster Fire Crown, Paper-Hands Origami Boat (`MARGIN CALL`), Toxic Slime Halo & Flies |
+| **Back Relics** (`K00`–`K12`) | 13 | Cyber-Baroque Plasma Katana, Brass Astrolabe, Sherwood Longbow, Cabal Puppeteer, Green Candle Jetpack, Cipher Halo, Biohazard Containment Tank Pack, Surreal Clockwork Metronome Gears, Torn 1929 Ticker-Tape Wings, Cabal Neon Laser Rail-Cannons |
 | **Volumetric VFX Auras** (`A00`–`A10`) | 11 | Supernova Solar Corona, Tesla Storm, Sherwood Emerald Dragon-Fire, Interstellar Black-Hole, Baroque Cathedral Halo, Biolum Nebula, Magma Corona, Diamond Prism, Cabal 24K Eclipse, Mythic Cosmic Singularity |
 | **Live Chest Portals** (`P01`–`P14`) | 14 | Perspective-warped real-time animated chest CRT shaders (Magritte Clouds, Rising Teardrops, FUD Candles, Matrix Rain, Robinhood Chain 4663 Halt, Cabal Alpha Chat, etc.) |
 | **Collage Backdrops** (`BG00`–`BG25`) | 26 | Mixed-media fine-art × retro-computing collages + studio gallery backdrops |
@@ -39,7 +39,7 @@ Interactive 60FPS modular 3D-rig NFT studio and deterministic 1,111-supply colle
 ├── serve.py                     # Local multi-threaded static HTTP server
 ├── start_candy_machine.bat      # Windows quick-launch helper
 ├── forge_1111_collection.py     # Deterministic 1,111 NFT metadata + 1024x1024 PNG batch renderer
-├── traits/v3/                   # 328 verified 32-bit RGBA runtime assets & thumbnails
+├── traits/v3/                   # 352 verified 32-bit RGBA runtime assets & thumbnails
 └── collection_build/
     ├── _collection_1111_index.json       # Master 1,111-token supply index & rarity breakdown
     ├── SURREAL_FUDS_1111_SHOWCASE_24.png # 24-mint museum showcase contact sheet

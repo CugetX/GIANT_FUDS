@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0238",
   "edition": 238,
-  "dna": "S10-E13-M15-O06-SP00-T02-K04-A03-P07-BG21",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1590,
+  "dna": "S08-E00-M14-O03-SP00-T02-K04-A08-P14-BG16",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1195,
   "image": "ipfs://SURREAL_FUDS_V3/0238.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Stained Glass / Newspaper"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Hand Escalator"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "WEN AIRDROP Rug-Pull Chart"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "1-Bit Hokusai × Win95 FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

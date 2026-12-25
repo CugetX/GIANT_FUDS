@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0038",
   "edition": 38,
-  "dna": "S08-E18-M03-O04-SP00-T10-K00-A05-P03-BG09",
+  "dna": "S08-E18-M03-O04-SP00-T18-K00-A05-P03-BG09",
   "rarity_tier": "LEGENDARY",
   "rarity_score": 1275,
   "image": "ipfs://SURREAL_FUDS_V3/0038.png",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",

@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0877",
   "edition": 877,
-  "dna": "S10-E08-M09-O03-SP05-T07-K02-A06-P02-BG09",
+  "dna": "S13-E02-M19-O06-SP06-T07-K02-A04-P01-BG19",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1720,
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0877.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Stained Glass / Newspaper"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Caravaggio Oil Collage"
+      "value": "3D Heavy-Lidded Deadpan"
     },
     {
       "trait_type": "Mouth",
-      "value": "Robinhood +4663% LED Ticker"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -36,15 +36,15 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Turner 1835 × Bruegel Tear"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

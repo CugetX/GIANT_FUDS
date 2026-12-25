@@ -1,30 +1,30 @@
 {
   "name": "SURREAL FUD #0169",
   "edition": 169,
-  "dna": "S15-E19-M15-O00-SP02-T04-K00-A07-P01-BG22",
-  "rarity_tier": "RARE",
-  "rarity_score": 935,
+  "dna": "S20-E13-M21-O08-SP03-T04-K02-A05-P01-BG22",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1035,
   "image": "ipfs://SURREAL_FUDS_V3/0169.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Hand Escalator"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,11 +32,11 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

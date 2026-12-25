@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0117",
   "edition": 117,
-  "dna": "S18-E02-M02-O03-SP06-T08-K04-A00-P13-BG15",
-  "rarity_tier": "RARE",
-  "rarity_score": 825,
+  "dna": "S10-E16-M02-O07-SP03-T10-K05-A02-P02-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1690,
   "image": "ipfs://SURREAL_FUDS_V3/0117.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Stained Glass / Newspaper"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
@@ -20,35 +20,35 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Wall St Server-Rack Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0704",
   "edition": 704,
-  "dna": "S05-E17-M00-O01-SP05-T11-K06-A02-P08-BG17",
+  "dna": "S09-E17-M02-O01-SP04-T18-K01-A07-P13-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1505,
+  "rarity_score": 1380,
   "image": "ipfs://SURREAL_FUDS_V3/0704.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
@@ -24,27 +24,27 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Marble Kintsugi Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

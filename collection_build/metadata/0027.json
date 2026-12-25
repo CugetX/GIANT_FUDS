@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0027",
   "edition": 27,
-  "dna": "S02-E17-M02-O06-SP02-T05-K05-A06-P13-BG19",
+  "dna": "S02-E17-M02-O06-SP02-T08-K07-A06-P13-BG19",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "rarity_score": 1280,
   "image": "ipfs://SURREAL_FUDS_V3/0027.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Dalí Clock & Magritte Dome"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",

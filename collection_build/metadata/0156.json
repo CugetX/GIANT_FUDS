@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0156",
   "edition": 156,
-  "dna": "S02-E19-M10-O07-SP02-T11-K03-A01-P02-BG23",
+  "dna": "S02-E06-M05-O02-SP04-T00-K00-A05-P12-BG17",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1790,
+  "rarity_score": 1390,
   "image": "ipfs://SURREAL_FUDS_V3/0156.png",
   "attributes": [
     {
@@ -12,39 +12,39 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Cyber Neon Visor"
     },
     {
       "trait_type": "Mouth",
-      "value": "Fallout Tunnel"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Wall St Bull-Horn Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0040",
   "edition": 40,
-  "dna": "S20-E22-M00-O08-SP03-T11-K01-A00-P04-BG13",
+  "dna": "S20-E22-M00-O08-SP03-T19-K01-A00-P04-BG13",
   "rarity_tier": "RARE",
-  "rarity_score": 965,
+  "rarity_score": 885,
   "image": "ipfs://SURREAL_FUDS_V3/0040.png",
   "attributes": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0829",
   "edition": 829,
-  "dna": "S18-E17-M09-O06-SP02-T06-K04-A02-P05-BG16",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1365,
+  "dna": "S18-E13-M20-O06-SP03-T10-K07-A07-P05-BG15",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1040,
   "image": "ipfs://SURREAL_FUDS_V3/0829.png",
   "attributes": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "Robinhood +4663% LED Ticker"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
@@ -24,19 +24,19 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

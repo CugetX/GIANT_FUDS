@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0577",
   "edition": 577,
-  "dna": "S15-E04-M19-O00-SP03-T09-K05-A00-P07-BG17",
+  "dna": "S18-E09-M00-O00-SP06-T08-K10-A00-P03-BG14",
   "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "rarity_score": 1030,
   "image": "ipfs://SURREAL_FUDS_V3/0577.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Obsidian-Brow Furious"
+      "value": "Magritte Cloud Collage"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
@@ -24,15 +24,15 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Surreal Clockwork Metronome Gears"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "ASCII Bosch × Bloomberg FUD"
+      "value": "Hiroshige Rain × Cyber Noir"
     },
     {
       "trait_type": "Rarity Tier",

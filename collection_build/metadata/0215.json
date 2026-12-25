@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0215",
   "edition": 215,
-  "dna": "S05-E17-M13-O10-SP08-T06-K07-A02-P14-BG11",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1330,
+  "dna": "S05-E22-M02-O10-SP02-T00-K00-A01-P02-BG17",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1050,
   "image": "ipfs://SURREAL_FUDS_V3/0215.png",
   "attributes": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Toxic Tape Ocean"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "ASCII Bosch × Bloomberg FUD"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

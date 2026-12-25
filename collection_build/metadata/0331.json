@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0331",
   "edition": 331,
-  "dna": "S18-E23-M02-O07-SP00-T03-K00-A06-P05-BG20",
+  "dna": "S17-E21-M02-O09-SP03-T18-K05-A00-P05-BG25",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1340,
+  "rarity_score": 1295,
   "image": "ipfs://SURREAL_FUDS_V3/0331.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Storm Cloud Cotton"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Stitched / Wide Open"
+      "value": "Tear City Snow Globes"
     },
     {
       "trait_type": "Mouth",
@@ -20,23 +20,23 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "Cabal Velvet Robe & Gold Chains"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,7 +44,7 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

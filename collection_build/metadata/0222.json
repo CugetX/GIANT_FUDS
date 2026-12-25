@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0222",
   "edition": 222,
-  "dna": "S02-E21-M03-O09-SP02-T01-K01-A10-P14-BG08",
+  "dna": "S15-E16-M03-O07-SP08-T12-K12-A10-P07-BG20",
   "rarity_tier": "MYTHIC",
-  "rarity_score": 2010,
+  "rarity_score": 2250,
   "image": "ipfs://SURREAL_FUDS_V3/0222.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Tear City Snow Globes"
+      "value": "Saturn Ring Doubt"
     },
     {
       "trait_type": "Mouth",
@@ -20,19 +20,19 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "Wall St Server-Rack Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Liquidation Guillotine Frame"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",

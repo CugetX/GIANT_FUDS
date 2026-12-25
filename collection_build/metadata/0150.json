@@ -1,46 +1,46 @@
 {
   "name": "SURREAL FUD #0150",
   "edition": 150,
-  "dna": "S03-E18-M03-O00-SP00-T08-K00-A01-P02-BG19",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1305,
+  "dna": "S20-E22-M02-O02-SP02-T14-K09-A00-P07-BG19",
+  "rarity_tier": "RARE",
+  "rarity_score": 970,
   "image": "ipfs://SURREAL_FUDS_V3/0150.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Gold Bullion"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Biohazard Containment Tank Pack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

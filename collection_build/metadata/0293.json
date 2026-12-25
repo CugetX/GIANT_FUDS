@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0293",
   "edition": 293,
-  "dna": "S15-E21-M12-O02-SP03-T04-K04-A03-P07-BG13",
+  "dna": "S01-E21-M16-O02-SP06-T01-K06-A02-P12-BG18",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1415,
+  "rarity_score": 1510,
   "image": "ipfs://SURREAL_FUDS_V3/0293.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
@@ -16,7 +16,7 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Eye Teeth Maw"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
@@ -24,27 +24,27 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Magritte Bowler & Apple"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Cabal Golden Puppeteer Cross"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",

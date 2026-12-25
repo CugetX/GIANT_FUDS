@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0864",
   "edition": 864,
-  "dna": "S02-E01-M17-O10-SP00-T05-K04-A01-P10-BG12",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1380,
+  "dna": "S01-E15-M05-O01-SP00-T02-K04-A02-P01-BG23",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1130,
   "image": "ipfs://SURREAL_FUDS_V3/0864.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Heavy Chrome Zipper"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Dalí Clock & Magritte Dome"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Supernova Solar Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Eclipse All-Seeing Eye"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

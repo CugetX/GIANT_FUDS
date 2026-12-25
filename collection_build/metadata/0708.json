@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0708",
   "edition": 708,
-  "dna": "S06-E12-M05-O01-SP00-T03-K01-A04-P10-BG16",
+  "dna": "S13-E19-M16-O08-SP02-T19-K08-A07-P01-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1965,
+  "rarity_score": 1430,
   "image": "ipfs://SURREAL_FUDS_V3/0708.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Lip Gaze"
+      "value": "Spore Lids"
     },
     {
       "trait_type": "Mouth",
-      "value": "Heavy Chrome Zipper"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Eclipse All-Seeing Eye"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

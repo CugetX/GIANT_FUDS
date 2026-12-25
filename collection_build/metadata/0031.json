@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0031",
   "edition": 31,
-  "dna": "S19-E19-M01-O09-SP00-T01-K05-A05-P10-BG18",
+  "dna": "S19-E19-M01-O09-SP00-T02-K08-A05-P10-BG18",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1345,
+  "rarity_score": 1540,
   "image": "ipfs://SURREAL_FUDS_V3/0031.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",

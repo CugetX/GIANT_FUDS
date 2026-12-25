@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0418",
   "edition": 418,
-  "dna": "S20-E01-M18-O00-SP03-T06-K03-A08-P12-BG18",
+  "dna": "S01-E03-M06-O00-SP00-T04-K11-A08-P05-BG18",
   "rarity_tier": "RARE",
-  "rarity_score": 935,
+  "rarity_score": 980,
   "image": "ipfs://SURREAL_FUDS_V3/0418.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Leica Sapphire Camera Lenses"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
@@ -24,15 +24,15 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,7 +40,7 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "CRT Signal & Bars"
     },
     {
       "trait_type": "Collage Backdrop",

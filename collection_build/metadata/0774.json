@@ -1,26 +1,26 @@
 {
   "name": "SURREAL FUD #0774",
   "edition": 774,
-  "dna": "S19-E22-M12-O01-SP00-T03-K04-A05-P11-BG18",
+  "dna": "S13-E15-M17-O03-SP00-T11-K02-A08-P08-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1410,
+  "rarity_score": 1440,
   "image": "ipfs://SURREAL_FUDS_V3/0774.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Swiss Cheese Conspiracy"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Sunny-Side Panic"
+      "value": "Drowning Window"
     },
     {
       "trait_type": "Mouth",
-      "value": "Mutant Eye Teeth Maw"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Diamond Prism Caustics"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "BUY DISABLED // Robinhood Halt"
+      "value": "Baroque Sun × VHS Static"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

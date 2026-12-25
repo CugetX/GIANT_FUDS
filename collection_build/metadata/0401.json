@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #0401",
   "edition": 401,
-  "dna": "S09-E17-M03-O00-SP07-T08-K02-A04-P08-BG15",
+  "dna": "S04-E04-M17-O08-SP02-T16-K02-A04-P10-BG19",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1670,
+  "rarity_score": 1640,
   "image": "ipfs://SURREAL_FUDS_V3/0401.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Ice / Cardboard"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
-      "value": "24K Molten Gold Grill"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Biohazard Terrarium Dome"
     },
     {
       "trait_type": "Back Relic",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Baroque Sun × VHS Static"
+      "value": "Eclipse All-Seeing Eye"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

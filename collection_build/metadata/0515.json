@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0515",
   "edition": 515,
-  "dna": "S08-E13-M17-O01-SP00-T04-K05-A08-P01-BG13",
-  "rarity_tier": "RARE",
-  "rarity_score": 855,
+  "dna": "S04-E18-M17-O10-SP02-T10-K04-A08-P01-BG23",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1235,
   "image": "ipfs://SURREAL_FUDS_V3/0515.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
@@ -20,19 +20,19 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "WAGIE Fast-Food Apron (NGMI)"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Ruisdael Sky × Gold Glitch"
+      "value": "Cabal Vault × Redacted Alpha"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

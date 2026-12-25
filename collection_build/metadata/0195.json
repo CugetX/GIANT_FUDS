@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0195",
   "edition": 195,
-  "dna": "S05-E17-M09-O01-SP07-T01-K04-A02-P02-BG16",
+  "dna": "S20-E17-M09-O00-SP08-T11-K00-A09-P02-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1430,
+  "rarity_score": 1260,
   "image": "ipfs://SURREAL_FUDS_V3/0195.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
@@ -20,23 +20,23 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cabal All-Seeing Pauldrons"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,7 +44,7 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0658",
   "edition": 658,
-  "dna": "S10-E16-M16-O10-SP04-T00-K00-A02-P05-BG15",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1390,
+  "dna": "S20-E20-M16-O03-SP06-T18-K00-A07-P12-BG25",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1035,
   "image": "ipfs://SURREAL_FUDS_V3/0658.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Stained Glass / Newspaper"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Saturn Ring Doubt"
+      "value": "Pitchfork Mob Iris"
     },
     {
       "trait_type": "Mouth",
@@ -20,15 +20,15 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

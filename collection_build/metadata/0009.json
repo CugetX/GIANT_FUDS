@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0009",
   "edition": 9,
-  "dna": "S18-E19-M01-O01-SP08-T06-K01-A07-P05-BG21",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1300,
+  "dna": "S18-E19-M01-O01-SP08-T10-K02-A07-P05-BG21",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1185,
   "image": "ipfs://SURREAL_FUDS_V3/0009.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

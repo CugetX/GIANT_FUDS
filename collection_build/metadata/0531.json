@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0531",
   "edition": 531,
-  "dna": "S16-E18-M18-O03-SP00-T01-K00-A06-P07-BG20",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1000,
+  "dna": "S16-E13-M01-O01-SP03-T10-K08-A05-P06-BG18",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1330,
   "image": "ipfs://SURREAL_FUDS_V3/0531.png",
   "attributes": [
     {
@@ -12,43 +12,43 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "OG Snaggletooth"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Hypno Op-Art Spiral"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

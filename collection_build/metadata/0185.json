@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0185",
   "edition": 185,
-  "dna": "S15-E23-M19-O04-SP00-T01-K03-A06-P12-BG15",
+  "dna": "S13-E00-M19-O02-SP00-T12-K11-A01-P04-BG20",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1245,
+  "rarity_score": 1390,
   "image": "ipfs://SURREAL_FUDS_V3/0185.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Stitched / Wide Open"
+      "value": "Faceless Blank"
     },
     {
       "trait_type": "Mouth",
@@ -20,7 +20,7 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "1929 Dada Newsprint Trench"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Liquidation Guillotine Frame"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "Supernova Solar Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",

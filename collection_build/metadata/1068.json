@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #1068",
   "edition": 1068,
-  "dna": "S05-E09-M10-O03-SP02-T07-K03-A08-P01-BG19",
+  "dna": "S18-E01-M10-O00-SP00-T05-K01-A09-P12-BG24",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1475,
+  "rarity_score": 1570,
   "image": "ipfs://SURREAL_FUDS_V3/1068.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Volcanic Basalt & Magma"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Magritte Cloud Collage"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
@@ -20,31 +20,31 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Dalí Clock & Magritte Dome"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Abyssal Kraken Tentacles"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "BUY DISABLED × Baroque Storm"
     },
     {
       "trait_type": "Rarity Tier",

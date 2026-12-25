@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0463",
   "edition": 463,
-  "dna": "S03-E13-M21-O10-SP04-T00-K06-A00-P07-BG16",
+  "dna": "S03-E13-M00-O08-SP03-T15-K03-A07-P12-BG08",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1295,
+  "rarity_score": 1310,
   "image": "ipfs://SURREAL_FUDS_V3/0463.png",
   "attributes": [
     {
@@ -16,35 +16,35 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "WAGIE Fast-Food Apron (NGMI)"
+      "value": "Sherwood Outlaw Emerald Tunic"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Cabal Secret Alpha Chat"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",

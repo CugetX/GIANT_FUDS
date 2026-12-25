@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0308",
   "edition": 308,
-  "dna": "S01-E13-M19-O01-SP03-T03-K00-A02-P13-BG12",
+  "dna": "S04-E19-M02-O01-SP06-T11-K04-A02-P07-BG25",
   "rarity_tier": "EPIC",
-  "rarity_score": 1050,
+  "rarity_score": 1070,
   "image": "ipfs://SURREAL_FUDS_V3/0308.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Spore Lids"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
@@ -24,15 +24,15 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "God-Candle Spire × Cellarius"
     },
     {
       "trait_type": "Rarity Tier",

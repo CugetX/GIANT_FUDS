@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0318",
   "edition": 318,
-  "dna": "S14-E22-M21-O02-SP00-T11-K08-A06-P07-BG20",
+  "dna": "S04-E22-M02-O00-SP02-T11-K04-A02-P11-BG15",
   "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "rarity_score": 1100,
   "image": "ipfs://SURREAL_FUDS_V3/0318.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Carrara Marble Kintsugi"
     },
     {
       "trait_type": "Eyes",
@@ -16,15 +16,15 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Deadpan Chrome Bar"
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Bare Vinyl"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,19 +32,19 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "BUY DISABLED // Robinhood Halt"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",

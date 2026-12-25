@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0274",
   "edition": 274,
-  "dna": "S01-E18-M18-O00-SP00-T06-K06-A00-P14-BG24",
-  "rarity_tier": "RARE",
-  "rarity_score": 900,
+  "dna": "S01-E01-M21-O05-SP00-T15-K02-A06-P03-BG11",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1130,
   "image": "ipfs://SURREAL_FUDS_V3/0274.png",
   "attributes": [
     {
@@ -12,15 +12,15 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Cabal Radar Satellite Dish"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Brass Astrolabe Sunburst"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BUY DISABLED × Baroque Storm"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

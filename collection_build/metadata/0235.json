@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0235",
   "edition": 235,
-  "dna": "S08-E21-M17-O00-SP00-T04-K05-A05-P13-BG12",
+  "dna": "S02-E18-M17-O09-SP06-T19-K00-A06-P01-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1225,
+  "rarity_score": 1265,
   "image": "ipfs://SURREAL_FUDS_V3/0235.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
-      "value": "Tear City Snow Globes"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
@@ -20,31 +20,31 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Cabal Velvet Robe & Gold Chains"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",

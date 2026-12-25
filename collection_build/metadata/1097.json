@@ -1,34 +1,34 @@
 {
   "name": "SURREAL FUD #1097",
   "edition": 1097,
-  "dna": "S09-E07-M19-O08-SP04-T04-K04-A05-P13-BG25",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1590,
+  "dna": "S06-E13-M00-O02-SP00-T08-K04-A00-P03-BG18",
+  "rarity_tier": "COMMON",
+  "rarity_score": 755,
   "image": "ipfs://SURREAL_FUDS_V3/1097.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Ice / Cardboard"
+      "value": "Delft Porcelain"
     },
     {
       "trait_type": "Eyes",
-      "value": "FUD Pixel-LED Matrix Bar"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "Sherwood Outlaw Emerald Tunic"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "COMMON"
     }
   ]
 }

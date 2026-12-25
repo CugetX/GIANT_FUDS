@@ -1,38 +1,38 @@
 {
   "name": "SURREAL FUD #0579",
   "edition": 579,
-  "dna": "S03-E21-M18-O07-SP04-T02-K08-A07-P09-BG08",
+  "dna": "S15-E18-M15-O01-SP07-T11-K04-A07-P03-BG00",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1950,
+  "rarity_score": 1265,
   "image": "ipfs://SURREAL_FUDS_V3/0579.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Liquid Gold Bullion"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "Tear City Snow Globes"
+      "value": "Panic Sprinters"
     },
     {
       "trait_type": "Mouth",
-      "value": "Rotten Birthday Balloon"
+      "value": "Mutant Hand Escalator"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "BUY-REMOVED Halt Siren"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Studio Olive Charcoal"
     },
     {
       "trait_type": "Rarity Tier",

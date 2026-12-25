@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0012",
   "edition": 12,
-  "dna": "S07-E05-M06-O06-SP03-T02-K04-A07-P09-BG11",
+  "dna": "S07-E05-M06-O06-SP03-T04-K05-A07-P09-BG11",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1395,
+  "rarity_score": 1345,
   "image": "ipfs://SURREAL_FUDS_V3/0012.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",

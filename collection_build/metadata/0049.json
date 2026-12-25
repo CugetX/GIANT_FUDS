@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0049",
   "edition": 49,
-  "dna": "S05-E19-M04-O10-SP08-T00-K05-A04-P05-BG16",
+  "dna": "S05-E19-M04-O10-SP08-T00-K08-A04-P05-BG16",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1475,
+  "rarity_score": 1590,
   "image": "ipfs://SURREAL_FUDS_V3/0049.png",
   "attributes": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",

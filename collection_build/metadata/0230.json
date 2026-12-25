@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0230",
   "edition": 230,
-  "dna": "S08-E02-M02-O01-SP00-T01-K05-A07-P01-BG19",
-  "rarity_tier": "RARE",
-  "rarity_score": 805,
+  "dna": "S15-E05-M02-O06-SP08-T03-K03-A07-P04-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1555,
   "image": "ipfs://SURREAL_FUDS_V3/0230.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Toxic Acid Slime"
+      "value": "Neon Tattoo Latex"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Heavy-Lidded Deadpan"
+      "value": "3D Crystal Hypno Orbs"
     },
     {
       "trait_type": "Mouth",
@@ -20,19 +20,19 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Sherwood Outlaw Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Molten 24K Graffiti Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Amber ASCII Cellarius × BIOS"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

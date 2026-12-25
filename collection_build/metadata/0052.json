@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0052",
   "edition": 52,
-  "dna": "S02-E19-M16-O06-SP06-T07-K05-A06-P13-BG16",
+  "dna": "S02-E19-M16-O06-SP06-T14-K08-A06-P13-BG16",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1525,
+  "rarity_score": 1640,
   "image": "ipfs://SURREAL_FUDS_V3/0052.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",

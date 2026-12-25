@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0345",
   "edition": 345,
-  "dna": "S06-E15-M20-O03-SP08-T00-K01-A07-P05-BG08",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1280,
+  "dna": "S18-E22-M04-O03-SP08-T19-K05-A02-P09-BG18",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1200,
   "image": "ipfs://SURREAL_FUDS_V3/0345.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Storm Cloud Cotton"
     },
     {
       "trait_type": "Eyes",
-      "value": "Drowning Window"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Bare Head"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

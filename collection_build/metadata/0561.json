@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0561",
   "edition": 561,
-  "dna": "S02-E13-M16-O04-SP02-T01-K00-A04-P11-BG15",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1315,
+  "dna": "S17-E22-M00-O04-SP06-T14-K00-A02-P13-BG18",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1030,
   "image": "ipfs://SURREAL_FUDS_V3/0561.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
@@ -24,11 +24,11 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "BUY DISABLED // Robinhood Halt"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0979",
   "edition": 979,
-  "dna": "S01-E19-M21-O06-SP06-T01-K00-A08-P05-BG15",
-  "rarity_tier": "RARE",
-  "rarity_score": 905,
+  "dna": "S01-E21-M16-O02-SP03-T17-K03-A00-P10-BG22",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1410,
   "image": "ipfs://SURREAL_FUDS_V3/0979.png",
   "attributes": [
     {
@@ -12,43 +12,43 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Spore Lids"
+      "value": "Tear City Snow Globes"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Hazard Megaphone Pile"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Eclipse All-Seeing Eye"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Editorial Dada × Fog Zine"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "LEGENDARY"
     }
   ]
 }

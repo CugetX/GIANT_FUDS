@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0022",
   "edition": 22,
-  "dna": "S15-E04-M08-O00-SP03-T02-K06-A01-P05-BG22",
+  "dna": "S15-E04-M08-O00-SP03-T03-K10-A01-P05-BG22",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1735,
+  "rarity_score": 1850,
   "image": "ipfs://SURREAL_FUDS_V3/0022.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "Molten 24K Graffiti Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Surreal Clockwork Metronome Gears"
     },
     {
       "trait_type": "VFX Aura",

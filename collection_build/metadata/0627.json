@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0627",
   "edition": 627,
-  "dna": "S20-E13-M21-O02-SP03-T00-K03-A09-P03-BG10",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1085,
+  "dna": "S17-E12-M14-O02-SP00-T00-K03-A02-P09-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1390,
   "image": "ipfs://SURREAL_FUDS_V3/0627.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Panic Wall"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Lip Gaze"
     },
     {
       "trait_type": "Mouth",
-      "value": "Putrid Pacifier"
+      "value": "Fly Swarm Eye Mouth"
     },
     {
       "trait_type": "Outfit",
@@ -24,7 +24,7 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Cabal 24K Runic Eclipse"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hokusai Wave × Acid Riso"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #1084",
   "edition": 1084,
-  "dna": "S10-E10-M06-O09-SP08-T06-K02-A00-P05-BG22",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1785,
+  "dna": "S13-E04-M06-O01-SP00-T10-K02-A07-P04-BG14",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1035,
   "image": "ipfs://SURREAL_FUDS_V3/1084.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Stained Glass / Newspaper"
+      "value": "Panic Candle"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cabal Emerald Lasers"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
@@ -20,15 +20,15 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Cabal Velvet Robe & Gold Chains"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "WAGIE Apply-Now Fast-Food Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Hiroshige Rain × Cyber Noir"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

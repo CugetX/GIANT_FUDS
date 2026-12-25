@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0030",
   "edition": 30,
-  "dna": "S09-E09-M01-O02-SP04-T04-K05-A07-P01-BG17",
+  "dna": "S09-E09-M01-O02-SP04-T06-K08-A07-P01-BG17",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1330,
+  "rarity_score": 1495,
   "image": "ipfs://SURREAL_FUDS_V3/0030.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Retro CRT Rabbit-Ear Halo"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Illuminati Cabal Cipher Halo"
     },
     {
       "trait_type": "VFX Aura",

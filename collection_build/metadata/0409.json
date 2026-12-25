@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0409",
   "edition": 409,
-  "dna": "S17-E07-M19-O00-SP08-T00-K07-A03-P04-BG16",
+  "dna": "S08-E04-M19-O07-SP05-T00-K12-A00-P09-BG12",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1505,
+  "rarity_score": 1275,
   "image": "ipfs://SURREAL_FUDS_V3/0409.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Toxic Acid Slime"
     },
     {
       "trait_type": "Eyes",
-      "value": "FUD Pixel-LED Matrix Bar"
+      "value": "3D Obsidian-Brow Furious"
     },
     {
       "trait_type": "Mouth",
@@ -20,11 +20,11 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Bare Vinyl"
+      "value": "Wall St Server-Rack Rig"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Marble Kintsugi Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,19 +32,19 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Cabal Neon Laser Rail-Cannons"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",

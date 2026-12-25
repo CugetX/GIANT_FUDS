@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0891",
   "edition": 891,
-  "dna": "S01-E22-M01-O07-SP01-T09-K07-A03-P09-BG18",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1720,
+  "dna": "S01-E22-M21-O01-SP03-T19-K07-A07-P01-BG15",
+  "rarity_tier": "COMMON",
+  "rarity_score": 630,
   "image": "ipfs://SURREAL_FUDS_V3/0891.png",
   "attributes": [
     {
@@ -16,19 +16,19 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "OG Snaggletooth"
+      "value": "Putrid Pacifier"
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Server-Rack Rig"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Toxic Slime Halo & Flies"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Sherwood Emerald Dragon-Fire"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Liquid Mercury Lava Lamp"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "Editorial Dada × Fog Zine"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "COMMON"
     }
   ]
 }

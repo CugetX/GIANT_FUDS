@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0719",
   "edition": 719,
-  "dna": "S15-E13-M20-O10-SP03-T08-K04-A05-P07-BG11",
+  "dna": "S17-E22-M06-O10-SP03-T02-K07-A06-P04-BG20",
   "rarity_tier": "EPIC",
-  "rarity_score": 1120,
+  "rarity_score": 1150,
   "image": "ipfs://SURREAL_FUDS_V3/0719.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Neon Tattoo Latex"
+      "value": "Receipt Ghost"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "Tactical COPIUM Respirator"
     },
     {
       "trait_type": "Outfit",
@@ -28,23 +28,23 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Sherwood Outlaw Archer Cap"
+      "value": "Baroque Kintsugi Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Baroque Cathedral Halo"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Bosch 1500 × VHS Datamosh"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",

@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0066",
   "edition": 66,
-  "dna": "S18-E08-M01-O00-SP05-T07-K04-A05-P10-BG23",
+  "dna": "S18-E08-M01-O00-SP05-T13-K05-A05-P10-BG23",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1425,
+  "rarity_score": 1620,
   "image": "ipfs://SURREAL_FUDS_V3/0066.png",
   "attributes": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Nuclear Cooling Tower Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Sherwood Emerald Longbow"
     },
     {
       "trait_type": "VFX Aura",

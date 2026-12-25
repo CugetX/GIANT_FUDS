@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0471",
   "edition": 471,
-  "dna": "S18-E18-M20-O06-SP04-T11-K02-A07-P14-BG12",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1330,
+  "dna": "S18-E18-M00-O01-SP03-T08-K02-A00-P01-BG13",
+  "rarity_tier": "COMMON",
+  "rarity_score": 770,
   "image": "ipfs://SURREAL_FUDS_V3/0471.png",
   "attributes": [
     {
@@ -16,19 +16,19 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "No Mouth (Blank)"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Wall St Bull-Horn Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "BUY-REMOVED Halt Siren"
+      "value": "Sherwood Outlaw Archer Cap"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "WEN AIRDROP Rug-Pull Chart"
+      "value": "Magritte Clouds & Grid"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Piranesi × Roman Bust Dada"
+      "value": "Ruisdael Sky × Gold Glitch"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "COMMON"
     }
   ]
 }

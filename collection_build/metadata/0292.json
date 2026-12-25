@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0292",
   "edition": 292,
-  "dna": "S01-E21-M16-O02-SP06-T01-K04-A02-P12-BG18",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1315,
+  "dna": "S19-E01-M17-O02-SP03-T00-K11-A07-P03-BG18",
+  "rarity_tier": "RARE",
+  "rarity_score": 825,
   "image": "ipfs://SURREAL_FUDS_V3/0292.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Tear City Snow Globes"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
-      "value": "Hazard Megaphone Pile"
+      "value": "Out-of-Hope Void"
     },
     {
       "trait_type": "Outfit",
@@ -24,23 +24,23 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Cyber FUD Hazard Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cyber-Baroque Plasma Katana"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "High-Voltage Tesla Storm"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

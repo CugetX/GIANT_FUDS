@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #1014",
   "edition": 1014,
-  "dna": "S17-E17-M17-O02-SP06-T04-K02-A08-P01-BG08",
-  "rarity_tier": "RARE",
-  "rarity_score": 990,
+  "dna": "S17-E22-M19-O02-SP06-T14-K07-A00-P02-BG22",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1070,
   "image": "ipfs://SURREAL_FUDS_V3/1014.png",
   "attributes": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "Triple Reptile Stack"
+      "value": "Sunny-Side Panic"
     },
     {
       "trait_type": "Mouth",
-      "value": "Out-of-Hope Void"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
@@ -28,27 +28,27 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "Rising $TEARDROPS"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Sherwood 4663 Circuit × Ruins"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "RARE"
+      "value": "EPIC"
     }
   ]
 }

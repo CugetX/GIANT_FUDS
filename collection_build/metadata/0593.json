@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0593",
   "edition": 593,
-  "dna": "S02-E03-M17-O02-SP02-T04-K00-A07-P01-BG16",
+  "dna": "S20-E01-M17-O02-SP00-T00-K01-A02-P07-BG19",
   "rarity_tier": "RARE",
-  "rarity_score": 940,
+  "rarity_score": 935,
   "image": "ipfs://SURREAL_FUDS_V3/0593.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Obsidian Matte"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Leica Sapphire Camera Lenses"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
@@ -24,27 +24,27 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "1984 Mac Cooling Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "Tin-Foil -99% FUD Ticker"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Magritte Clouds & Grid"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Hokusai × Win95 FUD"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

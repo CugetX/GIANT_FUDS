@@ -1,50 +1,50 @@
 {
   "name": "SURREAL FUD #0240",
   "edition": 240,
-  "dna": "S12-E13-M00-O03-SP01-T01-K05-A00-P05-BG08",
+  "dna": "S20-E14-M13-O05-SP06-T04-K07-A09-P13-BG19",
   "rarity_tier": "LEGENDARY",
-  "rarity_score": 1310,
+  "rarity_score": 1460,
   "image": "ipfs://SURREAL_FUDS_V3/0240.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Knitted Wool / TV Static"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Toxic Tape Ocean"
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "Baroque Louvre Gold Armor"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Baroque 24K Lion Pauldrons"
+      "value": "Server Heat-Sink Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "God-Candle Rocket Jetpack"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Cabal 24K Runic Eclipse"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "CRT Signal & Bars"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cellarius 1660 × Pixel-Sort"
+      "value": "Amber ASCII Cellarius × BIOS"
     },
     {
       "trait_type": "Rarity Tier",

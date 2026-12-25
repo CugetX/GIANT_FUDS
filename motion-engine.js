@@ -5779,6 +5779,19 @@ class SurrealMotionEngine {
     alDx *= armLScale; alDy *= armLScale; alRot *= armLScale;
     arDx *= armRScale; arDy *= armRScale; arRot *= armRScale;
 
+    // Anti-clip headroom guard: keep tall headgear (T01+) and tall skins (S13) strictly inside y >= 0 across ALL idle modes!
+    const hasTallTop = Boolean(
+      (state.hatMeta && state.hatMeta.id && state.hatMeta.id !== "T00") ||
+      (state.skinMeta && state.skinMeta.id === "S13")
+    );
+    if (hasTallTop && inten > 0) {
+      const topLift = (tSy - 1) * 760 - tDy;
+      const maxSafeLift = 8.0;
+      if (topLift > maxSafeLift) {
+        tDy += (topLift - maxSafeLift);
+      }
+    }
+
     const cT = Math.cos(tRot), sT = Math.sin(tRot);
     const xform = (pt) => {
       const vx = (pt[0] - wp[0]) * tSx;
@@ -6560,6 +6573,49 @@ class SurrealMotionEngine {
         ctx.restore();
       });
       ctx.restore();
+    } else if (skinId === "S02") {
+      // OBSIDIAN MATTE: Sleek studio obsidian-bevel specular sheen gliding softly along the monolith!
+      ctx.save();
+      ctx.beginPath(); ctx.roundRect(226, 174, 572, 610, 42); ctx.clip();
+      ctx.globalCompositeOperation = "lighter";
+      const sw = ((t * 0.24) % 1.4) - 0.2;
+      const sx = 220 + sw * 600;
+      const g = ctx.createLinearGradient(sx - 55, 170, sx + 55, 780);
+      g.addColorStop(0, "rgba(180, 220, 255, 0)");
+      g.addColorStop(0.5, "rgba(180, 220, 255, 0.055)");
+      g.addColorStop(1, "rgba(180, 220, 255, 0)");
+      ctx.fillStyle = g;
+      ctx.fillRect(220, 170, 585, 620);
+      ctx.restore();
+    } else if (skinId === "S06") {
+      // DELFT PORCELAIN: Subtle glazed kiln-ceramic specular sparkles on the blue & white porcelain bevels!
+      const p1 = Math.pow(0.5 + 0.5 * Math.sin(t * 1.9), 5);
+      const p2 = Math.pow(0.5 + 0.5 * Math.sin(t * 1.6 + 2.3), 5);
+      this.drawCinemaStarGlint(ctx, 355, 214, 24 * (0.35 + p1), 0.16 + 0.52 * p1, "205, 236, 255", 0.15);
+      this.drawCinemaStarGlint(ctx, 744, 515, 20 * (0.35 + p2), 0.14 + 0.45 * p2, "180, 220, 255", -0.2);
+    } else if (skinId === "S17") {
+      // RECEIPT GHOST: Subtle spectral thermal-paper shimmer & rising ghostly wisps along body edges!
+      ctx.save();
+      ctx.beginPath(); ctx.roundRect(222, 170, 580, 650, 34); ctx.clip();
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = 0; i < 6; i++) {
+        const u = (t * 0.28 + i / 6.0) % 1.0;
+        const gx = 252 + ((i * 89) % 520) + Math.sin(t * 2.0 + i) * 10;
+        const gy = 760 - u * 540;
+        const ga = Math.sin(u * Math.PI) * 0.14;
+        const gr = ctx.createRadialGradient(gx, gy, 2, gx, gy, 26);
+        gr.addColorStop(0, `rgba(195, 252, 255, ${ga.toFixed(3)})`);
+        gr.addColorStop(1, "rgba(160, 235, 255, 0)");
+        ctx.fillStyle = gr;
+        ctx.beginPath(); ctx.arc(gx, gy, 26, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (skinId === "S19") {
+      // SWISS CHEESE CONSPIRACY: Pulsing crimson conspiracy-board thumbtack glints on the left & top wall!
+      const p1 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.5), 4);
+      const p2 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.5 + 2.1), 4);
+      this.drawCinemaStarGlint(ctx, 272, 274, 20 * (0.35 + p1), 0.20 + 0.65 * p1, "255, 95, 110", 0.2);
+      this.drawCinemaStarGlint(ctx, 738, 248, 18 * (0.35 + p2), 0.18 + 0.58 * p2, "255, 224, 115", -0.2);
     }
   }
 
@@ -6860,6 +6916,154 @@ class SurrealMotionEngine {
         ctx.restore();
       });
       this.drawCinemaStarGlint(ctx, sx, sy, 44 * (0.55 + flash * 0.55), 0.88, "255, 70, 75", t * 1.4);
+      ctx.restore();
+    } else if (hatId === "T12") {
+      // LIQUIDATION GUILLOTINE FRAME: Gleaming angled steel blade specular sweep + red LONG 100x liquidation flash!
+      const u = (t * 0.52) % 1.0;
+      const bx = 465 + u * 110;
+      const by = 112 - u * 22;
+      this.drawCinemaStarGlint(ctx, bx, by, 28, Math.sin(u * Math.PI) * 0.88, "230, 248, 255", -0.35);
+      const rp = Math.pow(0.5 + 0.5 * Math.sin(t * 3.4), 5);
+      this.drawCinemaStarGlint(ctx, 526, 168, 18 * (0.35 + rp), 0.20 + 0.72 * rp, "255, 75, 85");
+    } else if (hatId === "T13") {
+      // NUCLEAR COOLING TOWERS: Live billowing radioactive neon-green steam plumes rising from BOTH twin stacks!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const gp = 0.55 + 0.45 * Math.sin(t * 2.9);
+      [[420, 62], [584, 66]].forEach(([tx, ty], idx) => {
+        const rg = ctx.createRadialGradient(tx, ty, 3, tx, ty, 44);
+        rg.addColorStop(0, `rgba(175, 255, 85, ${(0.45 * gp).toFixed(3)})`);
+        rg.addColorStop(1, "rgba(60, 225, 40, 0)");
+        ctx.fillStyle = rg;
+        ctx.beginPath(); ctx.arc(tx, ty, 44, 0, Math.PI * 2); ctx.fill();
+        for (let k = 0; k < 5; k++) {
+          const u = (t * 0.42 + k / 5.0 + idx * 0.23) % 1.0;
+          const sx = tx + Math.sin(t * 2.2 + k * 1.8 + idx) * (6 + u * 18);
+          const sy = Math.max(8, ty - 4 - u * 48);
+          const sr = 8 + u * 20;
+          const sa = Math.sin(u * Math.PI) * 0.24;
+          const sg = ctx.createRadialGradient(sx, sy, 1, sx, sy, sr);
+          sg.addColorStop(0, `rgba(180, 255, 115, ${sa.toFixed(3)})`);
+          sg.addColorStop(1, "rgba(90, 220, 60, 0)");
+          ctx.fillStyle = sg;
+          ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill();
+        }
+      });
+      ctx.restore();
+    } else if (hatId === "T14") {
+      // SURREAL MELT-CANDLE CHANDELIER: 3 live flickering candle flames (amber sides + eerie green center) + crystal glints!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const flames = [[444, 58, "255, 195, 75"], [525, 38, "145, 255, 80"], [602, 62, "255, 190, 72"]];
+      flames.forEach(([fx, fy, col], i) => {
+        const fl = 0.68 + 0.32 * Math.sin(t * (10.5 + i * 2.3) + i * 1.7);
+        const fg = ctx.createRadialGradient(fx, fy, 1, fx, fy, 24 * fl);
+        fg.addColorStop(0, `rgba(255, 255, 230, ${(0.85 * fl).toFixed(3)})`);
+        fg.addColorStop(0.45, `rgba(${col}, ${(0.55 * fl).toFixed(3)})`);
+        fg.addColorStop(1, `rgba(${col}, 0)`);
+        ctx.fillStyle = fg;
+        ctx.beginPath(); ctx.arc(fx, fy, 24 * fl, 0, Math.PI * 2); ctx.fill();
+      });
+      ctx.restore();
+      const cp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.8), 4);
+      this.drawCinemaStarGlint(ctx, 419, 146, 18 * (0.35 + cp), 0.22 + 0.72 * cp, "225, 248, 255");
+      this.drawCinemaStarGlint(ctx, 616, 152, 18 * (0.35 + (1 - cp)), 0.22 + 0.72 * (1 - cp), "225, 248, 255");
+    } else if (hatId === "T15") {
+      // CABAL RADAR SATELLITE DISH: Blinking red spy-beacon + expanding translucent emerald occult signal rings!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const blink = 0.35 + 0.65 * Math.pow(0.5 + 0.5 * Math.sin(t * 5.2), 2);
+      const bg = ctx.createRadialGradient(544, 52, 1, 544, 52, 22);
+      bg.addColorStop(0, `rgba(255, 85, 85, ${(0.95 * blink).toFixed(3)})`);
+      bg.addColorStop(1, "rgba(255, 20, 40, 0)");
+      ctx.fillStyle = bg;
+      ctx.beginPath(); ctx.arc(544, 52, 22, 0, Math.PI * 2); ctx.fill();
+      for (let i = 0; i < 3; i++) {
+        const u = (t * 0.65 + i / 3.0) % 1.0;
+        const rx = 18 + u * 52;
+        const ry = 8 + u * 22;
+        const sa = Math.sin(u * Math.PI) * 0.45;
+        ctx.strokeStyle = `rgba(95, 255, 135, ${sa.toFixed(3)})`;
+        ctx.lineWidth = 2.0 * (1 - u * 0.5);
+        ctx.beginPath();
+        ctx.ellipse(544 + u * 10, Math.max(12, 52 - u * 34), rx, ry, -0.12, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
+    } else if (hatId === "T16") {
+      // BIOHAZARD TERRARIUM DOME: Floating glowing neon-green fungal spores inside the glass + curved glass glint!
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(318, 48, 386, 128, 56);
+      ctx.clip();
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = 0; i < 10; i++) {
+        const u = (t * 0.32 + i / 10.0) % 1.0;
+        const sx = 345 + ((i * 39) % 330) + Math.sin(t * 2.4 + i * 1.9) * 14;
+        const sy = 166 - u * 106;
+        const sa = Math.sin(u * Math.PI) * 0.85;
+        ctx.fillStyle = i % 3 === 0 ? `rgba(255, 215, 70, ${sa.toFixed(3)})` : `rgba(145, 255, 85, ${sa.toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(sx, sy, 2.2 + (i % 2), 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+      const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1), 4);
+      this.drawCinemaStarGlint(ctx, 412, 74, 24 * (0.35 + gp), 0.20 + 0.65 * gp, "230, 255, 240", 0.2);
+    } else if (hatId === "T17") {
+      // DUMPSTER FIRE CROWN: Live roaring fire shimmer + rising glowing orange/gold ember sparks!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const fp = 0.65 + 0.35 * Math.sin(t * 11.5);
+      const fg = ctx.createRadialGradient(514, 72, 4, 514, 72, 62 * fp);
+      fg.addColorStop(0, `rgba(255, 235, 130, ${(0.52 * fp).toFixed(3)})`);
+      fg.addColorStop(0.5, `rgba(255, 105, 20, ${(0.34 * fp).toFixed(3)})`);
+      fg.addColorStop(1, "rgba(255, 40, 0, 0)");
+      ctx.fillStyle = fg;
+      ctx.beginPath(); ctx.arc(514, 72, 62 * fp, 0, Math.PI * 2); ctx.fill();
+      for (let i = 0; i < 8; i++) {
+        const u = (t * 0.72 + i / 8.0) % 1.0;
+        const ex = 472 + ((i * 23) % 86) + Math.sin(t * 6.0 + i * 2.1) * 14;
+        const ey = Math.max(8, 86 - u * 68);
+        const ea = Math.sin(u * Math.PI) * 0.92;
+        ctx.fillStyle = `rgba(255, ${185 + (i % 3) * 25}, 65, ${ea.toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(ex, ey, 1.8 + (1 - u) * 2.2, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (hatId === "T18") {
+      // PAPER-HANDS ORIGAMI BOAT: Drifting 1929 newspaper ash motes + crisp pennant flag specular glint!
+      ctx.save();
+      for (let i = 0; i < 5; i++) {
+        const u = (t * 0.36 + i / 5.0) % 1.0;
+        const px = 390 + ((i * 64) % 240) + Math.sin(t * 2.6 + i * 1.5) * 18;
+        const py = Math.max(10, 145 - u * 110);
+        ctx.fillStyle = `rgba(242, 224, 182, ${(Math.sin(u * Math.PI) * 0.65).toFixed(3)})`;
+        ctx.fillRect(px, py, 3.6, 2.2);
+      }
+      ctx.restore();
+      const fp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.7), 4);
+      this.drawCinemaStarGlint(ctx, 536, 48, 22 * (0.35 + fp), 0.20 + 0.68 * fp, "255, 242, 195");
+    } else if (hatId === "T19") {
+      // TOXIC SLIME HALO & FLIES: Glowing falling radioactive slime drips + live orbiting tiny glossy flies!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const drips = [[362, 134], [520, 140], [666, 138]];
+      drips.forEach(([dx, dy], i) => {
+        const u = (t * 0.45 + i * 0.33) % 1.0;
+        const y = dy + (u < 0.4 ? u * 12 : 4.8 + Math.pow((u - 0.4) / 0.6, 2) * 30);
+        const a = u < 0.85 ? 0.88 : (1 - u) / 0.15 * 0.88;
+        ctx.fillStyle = `rgba(165, 255, 65, ${a.toFixed(3)})`;
+        ctx.beginPath(); ctx.ellipse(dx, y, 3.0, 4.8, 0, 0, Math.PI * 2); ctx.fill();
+      });
+      ctx.restore();
+      ctx.save();
+      for (let i = 0; i < 4; i++) {
+        const ang = t * (2.1 + i * 0.35) + i * 1.57;
+        const fx = 514 + Math.cos(ang) * (205 + Math.sin(t * 4 + i) * 12);
+        const fy = 94 + Math.sin(ang) * (34 + Math.cos(t * 5 + i) * 6);
+        ctx.fillStyle = "rgba(18, 20, 18, 0.88)";
+        ctx.beginPath(); ctx.ellipse(fx, fy, 3.2, 2.0, ang, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "rgba(218, 242, 218, 0.55)";
+        ctx.beginPath(); ctx.ellipse(fx, fy - 2.2, 3.0, 1.1, 0.35, 0, Math.PI * 2); ctx.fill();
+      }
       ctx.restore();
     }
 
@@ -7200,6 +7404,38 @@ class SurrealMotionEngine {
       ctx.fillStyle = "rgba(255, 255, 255, 0.92)";
       ctx.beginPath(); ctx.arc(px - 2.0, py - 2.2, 2.0, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
+    } else if (eyeId === "E01") {
+      // 3D CERAMIC GLASS ALERT: Subtle wet-cornea glossy catchlight glints breathing with life!
+      const p = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1), 4);
+      this.drawCinemaStarGlint(ctx, 474, 326, 16 * (0.4 + p * 0.6), 0.18 + 0.52 * p, "235, 248, 255", 0.2);
+      this.drawCinemaStarGlint(ctx, 668, 328, 16 * (0.4 + p * 0.6), 0.18 + 0.52 * p, "235, 248, 255", -0.2);
+    } else if (eyeId === "E02") {
+      // 3D HEAVY-LIDDED DEADPAN: Slow lazy porcelain-lid specular rim shimmer!
+      const p = Math.pow(0.5 + 0.5 * Math.sin(t * 1.4 + 0.8), 5);
+      this.drawCinemaStarGlint(ctx, 480, 342, 15 * (0.35 + p * 0.65), 0.14 + 0.45 * p, "225, 242, 255", 0.1);
+      this.drawCinemaStarGlint(ctx, 672, 344, 15 * (0.35 + p * 0.65), 0.14 + 0.45 * p, "225, 242, 255", -0.1);
+    } else if (eyeId === "E13") {
+      // ZIPPER PEEK: Metallic glint sliding smoothly along the unzipped teeth + pull-tab shine!
+      const u = 0.5 + 0.5 * Math.sin(t * 1.8);
+      const zx = 435 + u * 280;
+      this.drawCinemaStarGlint(ctx, zx, 294, 22, 0.65, "235, 244, 255", 0.35);
+      const pullP = Math.pow(0.5 + 0.5 * Math.sin(t * 2.6 + 1.2), 4);
+      this.drawCinemaStarGlint(ctx, 738, 342, 20 * (0.4 + pullP), 0.22 + 0.65 * pullP, "255, 245, 220");
+    } else if (eyeId === "E18") {
+      // PANIC SPRINTERS: Tiny cartoon white speed-dust puffs kicking up behind both sprinting eyeball sneakers!
+      ctx.save();
+      [[428, 412], [750, 412]].forEach(([sx, sy], side) => {
+        for (let k = 0; k < 3; k++) {
+          const u = (t * 1.9 + k / 3.0 + side * 0.4) % 1.0;
+          const dx = sx + (side === 0 ? -1 : 1) * (4 + u * 24);
+          const dy = sy - u * 14 + Math.sin(t * 8 + k) * 3;
+          const r = 3.0 + u * 5.5;
+          const a = Math.sin(u * Math.PI) * 0.52;
+          ctx.fillStyle = `rgba(240, 246, 252, ${a.toFixed(3)})`;
+          ctx.beginPath(); ctx.arc(dx, dy, r, 0, Math.PI * 2); ctx.fill();
+        }
+      });
+      ctx.restore();
     }
 
     if (mouthId === "M04") {
@@ -7458,6 +7694,24 @@ class SurrealMotionEngine {
       ctx.fillStyle = "rgba(220, 238, 220, 0.52)";
       ctx.beginPath(); ctx.ellipse(fx, fy - 2.0, 2.8, 1.0, 0.35, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
+    } else if (mouthId === "M01") {
+      // OG SNAGGLETOOTH: Classic periodic cartoon enamel sparkle on the upper snaggletooth!
+      const p = Math.pow(0.5 + 0.5 * Math.sin(t * 2.2), 6);
+      this.drawCinemaStarGlint(ctx, 548, 444, 24 * (0.3 + p * 0.7), 0.14 + 0.78 * p, "255, 255, 245", 0.25);
+    } else if (mouthId === "M02") {
+      // DEADPAN CHROME BAR: Sleek horizontal mirror-chrome specular sweep across the steel bar!
+      const u = (t * 0.55) % 1.0;
+      const sx = 502 + u * 168;
+      const a = Math.sin(u * Math.PI);
+      this.drawCinemaStarGlint(ctx, sx, 464, 22 * (0.4 + a * 0.6), 0.75 * a, "220, 248, 255", 0.3);
+    } else if (mouthId === "M05") {
+      // HEAVY CHROME ZIPPER: Sequential steel zipper-teeth glints + metallic pull-tab shine!
+      const u = (t * 0.62) % 1.0;
+      const sx = 445 + u * 270;
+      const a = Math.sin(u * Math.PI);
+      this.drawCinemaStarGlint(ctx, sx, 468, 20, 0.72 * a, "230, 245, 255", 0.4);
+      const pp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.4 + 1.0), 4);
+      this.drawCinemaStarGlint(ctx, 756, 514, 22 * (0.4 + pp), 0.20 + 0.68 * pp, "240, 250, 255", -0.2);
     }
 
     // 5. OUTFIT HARDWARE LIVING VFX (O03, O05, O06, O07)
@@ -7490,6 +7744,81 @@ class SurrealMotionEngine {
       // BAROQUE ARMOR: Warm gold filigree star glint
       const bp = Math.pow(0.5 + 0.5 * Math.sin(t * 1.9 + 1.4), 5);
       this.drawCinemaStarGlint(ctx, 438, 540, 28 * (0.4 + bp), 0.18 + 0.68 * bp, "255, 232, 138");
+    } else if (outId === "O01") {
+      // WALL ST BLAZER: Crisp gold pocket-watch chain & crimson pocket-square specular glints!
+      const p1 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.2), 5);
+      const p2 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.2 + 2.4), 5);
+      this.drawCinemaStarGlint(ctx, 752, 660, 24 * (0.35 + p1), 0.18 + 0.70 * p1, "255, 228, 128", 0.25);
+      this.drawCinemaStarGlint(ctx, 742, 578, 18 * (0.35 + p2), 0.16 + 0.58 * p2, "255, 110, 125", -0.2);
+    } else if (outId === "O02") {
+      // 24K CUBAN CHAIN & RIG: Cascading diamond-cut Cuban link sparkles + $FUD medallion bling!
+      const u = (t * 0.48) % 1.0;
+      const cx = 250 + u * 520;
+      const cy = 508 + Math.sin(u * Math.PI) * 28;
+      this.drawCinemaStarGlint(ctx, cx, cy, 26, Math.sin(u * Math.PI) * 0.85, "255, 236, 138", 0.2);
+      const mp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.8 + 1.1), 4);
+      this.drawCinemaStarGlint(ctx, 402, 566, 28 * (0.35 + mp), 0.22 + 0.74 * mp, "255, 242, 175", -0.15);
+    } else if (outId === "O04") {
+      // 1929 DADA NEWSPRINT TRENCH: Brass belt-buckle catchlight + subtle vintage newsprint dust motes!
+      const bp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.0 + 0.6), 4);
+      this.drawCinemaStarGlint(ctx, 594, 756, 24 * (0.4 + bp), 0.20 + 0.68 * bp, "255, 225, 145");
+      ctx.save();
+      for (let i = 0; i < 4; i++) {
+        const u = (t * 0.30 + i * 0.25) % 1.0;
+        const px = 290 + ((i * 140) % 450) + Math.sin(t * 1.8 + i) * 12;
+        const py = 740 - u * 160;
+        ctx.fillStyle = `rgba(245, 226, 185, ${(Math.sin(u * Math.PI) * 0.35).toFixed(3)})`;
+        ctx.beginPath(); ctx.arc(px, py, 2.0, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    } else if (outId === "O06") {
+      // 1984 MAC CRT CHASSIS: Blinking green 3.5" floppy drive LED + retro rainbow Apple logo glint!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const on = Math.sin(t * 6.5) > -0.1;
+      const lg = ctx.createRadialGradient(342, 686, 1, 342, 686, 14);
+      lg.addColorStop(0, on ? "rgba(95, 255, 120, 0.85)" : "rgba(255, 190, 45, 0.35)");
+      lg.addColorStop(1, "rgba(0, 0, 0, 0)");
+      ctx.fillStyle = lg;
+      ctx.beginPath(); ctx.arc(342, 686, 14, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      const ap = Math.pow(0.5 + 0.5 * Math.sin(t * 2.4 + 1.5), 4);
+      this.drawCinemaStarGlint(ctx, 354, 752, 18 * (0.35 + ap), 0.20 + 0.65 * ap, "170, 245, 255");
+    } else if (outId === "O08") {
+      // SHERWOOD OUTLAW EMERALD TUNIC: Glowing gold-and-emerald Robinhood chest brooch pulse!
+      const ep = Math.pow(0.5 + 0.5 * Math.sin(t * 2.5), 3);
+      this.drawCinemaStarGlint(ctx, 412, 608, 26 * (0.4 + ep), 0.24 + 0.72 * ep, "175, 255, 95", 0.25);
+    } else if (outId === "O09") {
+      // CABAL VELVET ROBE & GOLD CHAINS: Pulsing emerald occult triangle brooch + golden chain sparkles!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const cp = 0.42 + 0.58 * Math.sin(t * 2.9);
+      const cg = ctx.createRadialGradient(428, 566, 2, 428, 566, 26);
+      cg.addColorStop(0, `rgba(90, 255, 135, ${(0.58 * cp).toFixed(3)})`);
+      cg.addColorStop(1, "rgba(0, 180, 70, 0)");
+      ctx.fillStyle = cg;
+      ctx.beginPath(); ctx.arc(428, 566, 26, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.3 + 1.4), 4);
+      this.drawCinemaStarGlint(ctx, 366, 650, 22 * (0.4 + gp), 0.22 + 0.68 * gp, "255, 224, 110");
+    } else if (outId === "O10") {
+      // WAGIE FAST-FOOD APRON (NGMI): Live rising wavy hot french-fry steam wisps + red NGMI badge sheen!
+      ctx.save();
+      for (let i = 0; i < 6; i++) {
+        const u = (t * 0.42 + i / 6.0) % 1.0;
+        const sx = 398 + ((i * 11) % 34) + Math.sin(t * 3.2 + i * 1.4) * 7;
+        const sy = 696 - u * 86;
+        const sr = 5 + u * 14;
+        const sa = Math.sin(u * Math.PI) * 0.22;
+        const sg = ctx.createRadialGradient(sx, sy, 1, sx, sy, sr);
+        sg.addColorStop(0, `rgba(255, 248, 225, ${sa.toFixed(3)})`);
+        sg.addColorStop(1, "rgba(255, 240, 200, 0)");
+        ctx.fillStyle = sg;
+        ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+      const np = Math.pow(0.5 + 0.5 * Math.sin(t * 3.0), 4);
+      this.drawCinemaStarGlint(ctx, 412, 608, 18 * (0.35 + np), 0.18 + 0.60 * np, "255, 110, 110");
     }
 
     // 6. BACK RELIC LIVING VFX (K01-K04)
@@ -7563,6 +7892,73 @@ class SurrealMotionEngine {
       const hy = 442 + Math.sin(ang) * 315;
       this.drawCinemaStarGlint(ctx, hx, hy, 30, 0.82, "255, 218, 95");
       this.drawCinemaStarGlint(ctx, 490 - Math.cos(ang) * 315, 442 - Math.sin(ang) * 315, 26, 0.76, "75, 255, 145");
+    } else if (backId === "K09") {
+      // BIOHAZARD CONTAINMENT TANK PACK: Live rising glowing bubbles inside BOTH glass tanks + gauge glints!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const gp = 0.45 + 0.55 * Math.sin(t * 2.6);
+      [[154, 520], [824, 525]].forEach(([tx, ty], side) => {
+        const rg = ctx.createRadialGradient(tx, ty, 6, tx, ty, 72);
+        rg.addColorStop(0, `rgba(155, 255, 70, ${(0.28 * gp).toFixed(3)})`);
+        rg.addColorStop(1, "rgba(40, 210, 30, 0)");
+        ctx.fillStyle = rg;
+        ctx.beginPath(); ctx.arc(tx, ty, 72, 0, Math.PI * 2); ctx.fill();
+        for (let i = 0; i < 6; i++) {
+          const u = (t * 0.52 + i / 6.0 + side * 0.3) % 1.0;
+          const bx = tx - 14 + ((i * 13) % 28) + Math.sin(t * 3.2 + i) * 4;
+          const by = 635 - u * 215;
+          const br = 2.4 + (i % 3) * 1.3;
+          const ba = Math.sin(u * Math.PI) * 0.85;
+          ctx.fillStyle = `rgba(210, 255, 130, ${ba.toFixed(3)})`;
+          ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.fill();
+        }
+      });
+      ctx.restore();
+      const m1 = Math.pow(0.5 + 0.5 * Math.sin(t * 2.4), 4);
+      this.drawCinemaStarGlint(ctx, 152, 266, 20 * (0.4 + m1), 0.25 + 0.65 * m1, "255, 232, 145");
+      this.drawCinemaStarGlint(ctx, 824, 272, 20 * (0.4 + (1 - m1)), 0.25 + 0.65 * (1 - m1), "255, 232, 145");
+    } else if (backId === "K10") {
+      // SURREAL CLOCKWORK METRONOME GEARS: Sequential brass tooth specular sparks + swinging pendulum glints!
+      const p1 = Math.pow(0.5 + 0.5 * Math.sin(t * 3.1), 4);
+      const p2 = Math.pow(0.5 + 0.5 * Math.sin(t * 3.1 + 1.9), 4);
+      this.drawCinemaStarGlint(ctx, 186, 232, 28 * (0.35 + p1), 0.25 + 0.72 * p1, "255, 224, 120", t * 0.8);
+      this.drawCinemaStarGlint(ctx, 836, 258, 28 * (0.35 + p2), 0.25 + 0.72 * p2, "255, 205, 105", -t * 0.8);
+      this.drawCinemaStarGlint(ctx, 892, 682, 24 * (0.35 + p1), 0.22 + 0.68 * p1, "255, 236, 155");
+    } else if (backId === "K11") {
+      // TORN 1929 TICKER-TAPE WINGS: Drifting vintage paper ticker confetti & red crash-strip motes off both wingtips!
+      ctx.save();
+      for (let i = 0; i < 8; i++) {
+        const u = (t * 0.36 + i / 8.0) % 1.0;
+        const left = i < 4;
+        const px = (left ? 88 + (i * 22) : 842 + ((i - 4) * 24)) + Math.sin(t * 2.8 + i * 2.1) * 18;
+        const py = 210 + u * 310;
+        const pa = Math.sin(u * Math.PI) * 0.78;
+        ctx.save();
+        ctx.translate(px, py);
+        ctx.rotate(t * 2.2 + i * 1.4);
+        ctx.fillStyle = i % 3 === 0 ? `rgba(232, 56, 62, ${pa.toFixed(3)})` : `rgba(246, 228, 178, ${pa.toFixed(3)})`;
+        ctx.fillRect(-4, -2, 8, 4);
+        ctx.restore();
+      }
+      ctx.restore();
+      const wp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.2), 4);
+      this.drawCinemaStarGlint(ctx, 108, 265, 24 * (0.35 + wp), 0.20 + 0.65 * wp, "255, 225, 130");
+      this.drawCinemaStarGlint(ctx, 916, 268, 24 * (0.35 + (1 - wp)), 0.20 + 0.65 * (1 - wp), "255, 225, 130");
+    } else if (backId === "K12") {
+      // CABAL NEON LASER RAIL-CANNONS: Sequential charging emerald-cyan coil pulses + twin muzzle laser sight glints!
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const u = (t * 1.35) % 1.0;
+      // Left angled barrel traveling energy charge
+      const lx = 225 - u * 130, ly = 258 - u * 135;
+      // Right angled barrel traveling energy charge
+      const rx = 776 + u * 118, ry = 254 - u * 124;
+      this.drawCinemaStarGlint(ctx, lx, ly, 26, Math.sin(u * Math.PI) * 0.90, "80, 255, 210", -0.78);
+      this.drawCinemaStarGlint(ctx, rx, ry, 26, Math.sin(u * Math.PI) * 0.90, "80, 255, 210", 0.78);
+      const mp = 0.55 + 0.45 * Math.sin(t * 5.2);
+      this.drawCinemaStarGlint(ctx, 84, 114, 34 * (0.4 + mp * 0.6), 0.30 + 0.70 * mp, "120, 255, 175", 0.35);
+      this.drawCinemaStarGlint(ctx, 902, 122, 34 * (0.4 + mp * 0.6), 0.30 + 0.70 * mp, "120, 255, 175", -0.35);
+      ctx.restore();
     }
 
     ctx.restore();
@@ -7650,6 +8046,11 @@ class SurrealMotionEngine {
           const ex = isLeft ? 186 : 846, ey = isLeft ? 618 : 614;
           const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.8 + (isLeft ? 0 : 1.2)), 3);
           this.drawCinemaStarGlint(ctx, ex, ey, 28 * (0.45 + gp), 0.25 + 0.72 * gp, "195, 255, 45");
+        } else if (padId === "SP05") {
+          // MARBLE KINTSUGI PAULDRONS: Shimmering molten 24K gold kintsugi crack-vein glints!
+          const kx = isLeft ? 204 : 842, ky = isLeft ? 574 : 576;
+          const gp = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1 + (isLeft ? 0.3 : 2.2)), 4);
+          this.drawCinemaStarGlint(ctx, kx, ky, 26 * (0.4 + gp), 0.22 + 0.72 * gp, "255, 224, 118", isLeft ? 0.25 : -0.25);
         }
         ctx.restore();
       };
@@ -7780,6 +8181,43 @@ class SurrealMotionEngine {
         hctx.shadowBlur = 16;
         hctx.drawImage(state.backImg, 0, 0, S, S);
         hctx.restore();
+      } else if (bAnim === "BIO_TANKS") {
+        // Rhythmic pressurized mutagen tank breathing pulse + eerie radioactive rim glow!
+        const pulse = 1.0 + 0.012 * Math.sin(tFx * 2.8);
+        hctx.save();
+        hctx.translate(510, 485);
+        hctx.scale(pulse, 1.0 + 0.008 * Math.sin(tFx * 2.8));
+        hctx.translate(-510, -485);
+        hctx.shadowColor = "rgba(115, 255, 65, 0.42)";
+        hctx.shadowBlur = 14 + 6 * Math.sin(tFx * 2.8);
+        hctx.drawImage(state.backImg, 0, 0, S, S);
+        hctx.restore();
+      } else if (bAnim === "CLOCKWORK") {
+        // Smooth rhythmic surrealist metronome clockwork oscillation!
+        const tick = Math.sin(tFx * 2.2) * 0.022 + Math.sin(tFx * 6.6) * 0.005;
+        hctx.save();
+        hctx.translate(510, 455);
+        hctx.rotate(tick);
+        hctx.translate(-510, -455);
+        hctx.drawImage(state.backImg, 0, 0, S, S);
+        hctx.restore();
+      } else if (bAnim === "TICKER_WINGS") {
+        // Majestic Dada ticker-tape wing flutter breathing!
+        const fl = 1.0 + 0.028 * Math.sin(tFx * 2.1);
+        hctx.save();
+        hctx.translate(512, 415);
+        hctx.scale(fl, 1.0 + 0.014 * Math.sin(tFx * 2.1));
+        hctx.translate(-512, -415);
+        hctx.drawImage(state.backImg, 0, 0, S, S);
+        hctx.restore();
+      } else if (bAnim === "RAIL_CANNONS") {
+        // Subtle electromagnetic capacitor hum + emerald-cyan energy aura!
+        hctx.save();
+        hctx.translate(0, Math.sin(tFx * 24) * 1.1);
+        hctx.shadowColor = "rgba(55, 255, 185, 0.50)";
+        hctx.shadowBlur = 14 + 6 * Math.sin(tFx * 5.2);
+        hctx.drawImage(state.backImg, 0, 0, S, S);
+        hctx.restore();
       } else {
         hctx.drawImage(state.backImg, 0, 0, S, S);
       }
@@ -7876,7 +8314,7 @@ class SurrealMotionEngine {
     }
     if (state.hatImg) {
       const hId = (state.hatMeta && state.hatMeta.id) || "";
-      // All Wave 1 NB3 In-Situ Hats (T01-T11) include baked physical contact shadows!
+      // All Wave 1 NB3 In-Situ Hats (T01-T19) include baked physical contact shadows!
       const roofSeated = true;
       hctx.save();
       if (state.fxShadow && !roofSeated) {
@@ -7884,6 +8322,15 @@ class SurrealMotionEngine {
         hctx.shadowBlur = 14;
         hctx.shadowOffsetX = 3;
         hctx.shadowOffsetY = 8;
+      }
+      if (hId === "T19") {
+        // Toxic Slime Halo gently levitates above the roof!
+        hctx.translate(0, Math.sin(tFx * 2.4) * 4.5);
+      } else if (hId === "T15") {
+        // Cabal Radar Dish gently scans the skies!
+        hctx.translate(526, 168);
+        hctx.rotate(Math.sin(tFx * 1.35) * 0.036);
+        hctx.translate(-526, -168);
       }
       hctx.drawImage(state.hatImg, 0, 0, S, S);
       hctx.restore();

@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0499",
   "edition": 499,
-  "dna": "S01-E05-M00-O02-SP03-T02-K02-A08-P02-BG22",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1180,
+  "dna": "S09-E13-M18-O02-SP07-T07-K04-A04-P02-BG20",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1595,
   "image": "ipfs://SURREAL_FUDS_V3/0499.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Ice / Cardboard"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Crystal Hypno Orbs"
+      "value": "Zipper Peek"
     },
     {
       "trait_type": "Mouth",
-      "value": "No Mouth (Blank)"
+      "value": "Rotten Birthday Balloon"
     },
     {
       "trait_type": "Outfit",
@@ -24,19 +24,19 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Baroque Kintsugi Crown"
+      "value": "FUD-27 Panoramic Brain Tank"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Diamond Prism Caustics"
+      "value": "Interstellar Black-Hole"
     },
     {
       "trait_type": "Chest Monitor Portal",
@@ -44,11 +44,11 @@
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "1-Bit Mac OS × Turner Fire"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

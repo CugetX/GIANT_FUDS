@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0007",
   "edition": 7,
-  "dna": "S13-E16-M07-O02-SP03-T09-K03-A10-P09-BG16",
+  "dna": "S13-E16-M07-O02-SP03-T17-K03-A10-P09-BG16",
   "rarity_tier": "MYTHIC",
-  "rarity_score": 2235,
+  "rarity_score": 2040,
   "image": "ipfs://SURREAL_FUDS_V3/0007.png",
   "attributes": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Dumpster Fire Crown"
     },
     {
       "trait_type": "Back Relic",

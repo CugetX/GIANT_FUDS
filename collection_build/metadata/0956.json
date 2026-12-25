@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0956",
   "edition": 956,
-  "dna": "S17-E05-M17-O03-SP00-T01-K01-A00-P12-BG25",
+  "dna": "S17-E14-M17-O06-SP07-T04-K00-A00-P04-BG18",
   "rarity_tier": "EPIC",
-  "rarity_score": 1115,
+  "rarity_score": 1065,
   "image": "ipfs://SURREAL_FUDS_V3/0956.png",
   "attributes": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Crystal Hypno Orbs"
+      "value": "Square Pupil Stare"
     },
     {
       "trait_type": "Mouth",
@@ -20,19 +20,19 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Cyber FUD Caution Vest"
+      "value": "1984 Mac CRT Chassis"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "Cabal All-Seeing Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Magritte Bowler & Apple"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Copperplate Seraphim Wings"
+      "value": "Clean Silhouette"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "God-Candle Spire × Cellarius"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",

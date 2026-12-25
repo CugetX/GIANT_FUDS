@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0069",
   "edition": 69,
-  "dna": "S04-E10-M08-O05-SP01-T07-K05-A10-P13-BG21",
+  "dna": "S04-E10-M08-O05-SP01-T13-K11-A10-P09-BG08",
   "rarity_tier": "MYTHIC",
   "rarity_score": 2560,
   "image": "ipfs://SURREAL_FUDS_V3/0069.png",
@@ -28,11 +28,11 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Nuclear Cooling Tower Crown"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Torn 1929 Ticker-Tape Wings"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,11 +40,11 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Chain 4663 RWA × Meme Feed"
+      "value": "Liquid Mercury Lava Lamp"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "Cellarius 1660 × Pixel-Sort"
     },
     {
       "trait_type": "Rarity Tier",

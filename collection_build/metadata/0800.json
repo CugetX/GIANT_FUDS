@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0800",
   "edition": 800,
-  "dna": "S06-E00-M19-O06-SP03-T09-K08-A08-P12-BG22",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1540,
+  "dna": "S02-E00-M20-O01-SP02-T00-K03-A08-P07-BG11",
+  "rarity_tier": "RARE",
+  "rarity_score": 870,
   "image": "ipfs://SURREAL_FUDS_V3/0800.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Obsidian Matte"
     },
     {
       "trait_type": "Eyes",
@@ -16,23 +16,23 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Quarantine Letterbox"
+      "value": "Radioactive Curtain Clam"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Cyber FUD Hazard Pauldrons"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
-      "value": "Cabal All-Seeing Pyramid"
+      "value": "Bare Head"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Illuminati Cabal Cipher Halo"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
@@ -40,15 +40,15 @@
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Cabal Secret Alpha Chat"
+      "value": "FUD -99.9% Crash Ticker"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Sherwood 4663 Circuit × Ruins"
+      "value": "Bosch 1500 × VHS Datamosh"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

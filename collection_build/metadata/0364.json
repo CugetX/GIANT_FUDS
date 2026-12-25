@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0364",
   "edition": 364,
-  "dna": "S17-E01-M03-O02-SP08-T00-K07-A00-P03-BG23",
-  "rarity_tier": "EPIC",
-  "rarity_score": 1065,
+  "dna": "S20-E10-M03-O03-SP01-T00-K10-A07-P04-BG21",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1655,
   "image": "ipfs://SURREAL_FUDS_V3/0364.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Receipt Ghost"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "3D Ceramic Glass Alert"
+      "value": "Cabal Emerald Lasers"
     },
     {
       "trait_type": "Mouth",
@@ -20,11 +20,11 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "24K Cuban Chain & Tactical Rig"
+      "value": "Cyber FUD Caution Vest"
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Sherwood Outlaw Pauldrons"
+      "value": "Baroque 24K Lion Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "God-Candle Rocket Jetpack"
+      "value": "Surreal Clockwork Metronome Gears"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Volcanic Magma Corona"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Live FUD Candles"
+      "value": "ASCII Matrix Rain"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Cabal Vault × Redacted Alpha"
+      "value": "CGA Bayer Turner × ASCII Rain"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "EPIC"
+      "value": "LEGENDARY"
     }
   ]
 }

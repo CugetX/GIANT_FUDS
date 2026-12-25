@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0687",
   "edition": 687,
-  "dna": "S01-E06-M21-O00-SP06-T10-K05-A04-P06-BG14",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1410,
+  "dna": "S19-E01-M21-O00-SP00-T18-K03-A00-P03-BG10",
+  "rarity_tier": "COMMON",
+  "rarity_score": 770,
   "image": "ipfs://SURREAL_FUDS_V3/0687.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Classic Mint Vinyl"
+      "value": "Swiss Cheese Conspiracy"
     },
     {
       "trait_type": "Eyes",
-      "value": "Cyber Neon Visor"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
@@ -24,31 +24,31 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Server Heat-Sink Pauldrons"
+      "value": "Bare Shoulders"
     },
     {
       "trait_type": "Headgear",
-      "value": "WAGIE Apply-Now Fast-Food Cap"
+      "value": "Paper-Hands Origami Boat"
     },
     {
       "trait_type": "Back Relic",
-      "value": "Sherwood Emerald Longbow"
+      "value": "Abyssal Kraken Tentacles"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Interstellar Black-Hole"
+      "value": "Clean Gallery Air"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Hypno Op-Art Spiral"
+      "value": "Live FUD Candles"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "Hiroshige Rain × Cyber Noir"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "COMMON"
     }
   ]
 }

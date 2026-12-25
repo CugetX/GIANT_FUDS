@@ -1,9 +1,9 @@
 {
   "name": "SURREAL FUD #0055",
   "edition": 55,
-  "dna": "S02-E18-M00-O01-SP07-T03-K00-A02-P03-BG20",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1260,
+  "dna": "S02-E18-M00-O01-SP07-T04-K00-A02-P03-BG20",
+  "rarity_tier": "EPIC",
+  "rarity_score": 1015,
   "image": "ipfs://SURREAL_FUDS_V3/0055.png",
   "attributes": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Molten 24K Graffiti Crown"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
@@ -48,7 +48,7 @@
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "EPIC"
     }
   ]
 }

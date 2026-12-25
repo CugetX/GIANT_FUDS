@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0039",
   "edition": 39,
-  "dna": "S08-E17-M01-O03-SP05-T07-K00-A02-P07-BG18",
+  "dna": "S08-E17-M01-O03-SP05-T14-K00-A02-P07-BG18",
   "rarity_tier": "EPIC",
   "rarity_score": 1115,
   "image": "ipfs://SURREAL_FUDS_V3/0039.png",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "FUD-27 Panoramic Brain Tank"
+      "value": "Surreal Melt-Candle Chandelier"
     },
     {
       "trait_type": "Back Relic",

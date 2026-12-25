@@ -1,14 +1,14 @@
 {
   "name": "SURREAL FUD #0309",
   "edition": 309,
-  "dna": "S14-E13-M07-O06-SP03-T06-K00-A06-P04-BG18",
-  "rarity_tier": "LEGENDARY",
-  "rarity_score": 1310,
+  "dna": "S01-E13-M19-O01-SP03-T04-K00-A02-P13-BG12",
+  "rarity_tier": "RARE",
+  "rarity_score": 805,
   "image": "ipfs://SURREAL_FUDS_V3/0309.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Aquarium of Doubt"
+      "value": "Classic Mint Vinyl"
     },
     {
       "trait_type": "Eyes",
@@ -16,11 +16,11 @@
     },
     {
       "trait_type": "Mouth",
-      "value": "Cabal NDA Wax Seal"
+      "value": "Quarantine Letterbox"
     },
     {
       "trait_type": "Outfit",
-      "value": "1984 Mac CRT Chassis"
+      "value": "Wall St Square-Frame Blazer"
     },
     {
       "trait_type": "Shoulderpads",
@@ -28,7 +28,7 @@
     },
     {
       "trait_type": "Headgear",
-      "value": "Retro CRT Rabbit-Ear Halo"
+      "value": "Tin-Foil -99% FUD Ticker"
     },
     {
       "trait_type": "Back Relic",
@@ -36,19 +36,19 @@
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Abyssal Biolum Nebula"
+      "value": "High-Voltage Tesla Storm"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "ASCII Matrix Rain"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "BSOD Panic × Bayer Roman Bust"
+      "value": "Piranesi × Roman Bust Dada"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "LEGENDARY"
+      "value": "RARE"
     }
   ]
 }

@@ -1,22 +1,22 @@
 {
   "name": "SURREAL FUD #0804",
   "edition": 804,
-  "dna": "S06-E13-M20-O04-SP00-T00-K00-A07-P07-BG20",
-  "rarity_tier": "COMMON",
-  "rarity_score": 755,
+  "dna": "S20-E17-M04-O04-SP02-T00-K01-A06-P10-BG10",
+  "rarity_tier": "LEGENDARY",
+  "rarity_score": 1460,
   "image": "ipfs://SURREAL_FUDS_V3/0804.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Panic Wall"
     },
     {
       "trait_type": "Eyes",
-      "value": "Zipper Peek"
+      "value": "Triple Reptile Stack"
     },
     {
       "trait_type": "Mouth",
-      "value": "Radioactive Curtain Clam"
+      "value": "Lit Stogie Cigar Grin"
     },
     {
       "trait_type": "Outfit",
@@ -24,7 +24,7 @@
     },
     {
       "trait_type": "Shoulderpads",
-      "value": "Bare Shoulders"
+      "value": "1984 Mac Cooling Pauldrons"
     },
     {
       "trait_type": "Headgear",
@@ -32,23 +32,23 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Clean Silhouette"
+      "value": "Copperplate Seraphim Wings"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Volcanic Magma Corona"
+      "value": "Abyssal Biolum Nebula"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "FUD -99.9% Crash Ticker"
+      "value": "Eclipse All-Seeing Eye"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "1-Bit Mac OS × Turner Fire"
+      "value": "Hokusai Wave × Acid Riso"
     },
     {
       "trait_type": "Rarity Tier",
-      "value": "COMMON"
+      "value": "LEGENDARY"
     }
   ]
 }

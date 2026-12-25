@@ -1,7 +1,7 @@
 {
   "name": "SURREAL FUD #0016",
   "edition": 16,
-  "dna": "S02-E06-M11-O03-SP00-T00-K06-A07-P04-BG23",
+  "dna": "S02-E06-M11-O03-SP00-T00-K09-A07-P04-BG23",
   "rarity_tier": "LEGENDARY",
   "rarity_score": 1540,
   "image": "ipfs://SURREAL_FUDS_V3/0016.png",
@@ -32,7 +32,7 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Cabal Golden Puppeteer Cross"
+      "value": "Biohazard Containment Tank Pack"
     },
     {
       "trait_type": "VFX Aura",

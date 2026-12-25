@@ -1,18 +1,18 @@
 {
   "name": "SURREAL FUD #0306",
   "edition": 306,
-  "dna": "S06-E18-M02-O01-SP00-T06-K02-A00-P02-BG21",
+  "dna": "S16-E01-M02-O02-SP00-T06-K04-A05-P13-BG18",
   "rarity_tier": "RARE",
-  "rarity_score": 935,
+  "rarity_score": 985,
   "image": "ipfs://SURREAL_FUDS_V3/0306.png",
   "attributes": [
     {
       "trait_type": "Skin",
-      "value": "Delft Porcelain"
+      "value": "Melting Verdigris Clocks"
     },
     {
       "trait_type": "Eyes",
-      "value": "Panic Sprinters"
+      "value": "3D Ceramic Glass Alert"
     },
     {
       "trait_type": "Mouth",
@@ -20,7 +20,7 @@
     },
     {
       "trait_type": "Outfit",
-      "value": "Wall St Square-Frame Blazer"
+      "value": "24K Cuban Chain & Tactical Rig"
     },
     {
       "trait_type": "Shoulderpads",
@@ -32,19 +32,19 @@
     },
     {
       "trait_type": "Back Relic",
-      "value": "Brass Astrolabe Sunburst"
+      "value": "Cyber-Baroque Plasma Katana"
     },
     {
       "trait_type": "VFX Aura",
-      "value": "Clean Gallery Air"
+      "value": "Baroque Cathedral Halo"
     },
     {
       "trait_type": "Chest Monitor Portal",
-      "value": "Rising $TEARDROPS"
+      "value": "Chain 4663 RWA × Meme Feed"
     },
     {
       "trait_type": "Collage Backdrop",
-      "value": "CGA Bayer Turner × ASCII Rain"
+      "value": "BSOD Panic × Bayer Roman Bust"
     },
     {
       "trait_type": "Rarity Tier",
